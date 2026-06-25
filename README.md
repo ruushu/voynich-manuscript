@@ -1,6 +1,6 @@
 # ヴォイニッチ手稿 解読リポジトリ / Voynich Manuscript Decipherment Repository
 
-> 🇯🇵 日本語が第1言語です。English follows each section.
+>  日本語が第1言語です。English follows each section.
 
 未解読写本「**ヴォイニッチ手稿**（Voynich Manuscript / Yale Beinecke MS 408）」を
 **解読する**ことを目的に、高解像度画像・電子翻刻・各国語の研究情報・過去の解読説の分析を
@@ -18,7 +18,7 @@
 |---|---|
 | [`images/`](images/) | **全213カンバスの超高解像度画像**（IIIF `full/max`、native 約2,900×3,800px、計 約535MB）。`manifest.json`（Yale IIIF）、`index.csv`（葉番号↔ファイル対応） |
 | [`data/transcription/`](data/transcription/README.md) | **電子翻刻データ**（EVA / IVTFF 形式）。ZL・GC・高橋・FSG・Currier-D'Imperio・Landini-Stolfi 統合版＋IVTFF公式仕様書 |
-| [`research/`](research/INDEX.md) | **研究ノート**。基礎ドキュメント・各国語Wikipedia分析(15言語)・過去論文/解読説40件の分析・統合インデックス・書誌 |
+| [`research/`](research/INDEX.md) | **研究ノート**。基礎ドキュメント・各国語Wikipedia分析(15言語)・過去論文/解読説/研究者ブログ 70件超の分析・網羅性チェック(gaps-and-todo)・統合インデックス・書誌 |
 | [`scripts/`](scripts/) | 画像ダウンローダ・翻刻取得・セキュリティスキャナ |
 | [`docs/`](docs/SECURITY.md) | セキュリティ方針ほか |
 
