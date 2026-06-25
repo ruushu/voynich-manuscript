@@ -1,0 +1,214 @@
+canvas_index,folio_label,filename,width,height,iiif_service,image_url
+0,[Front cover],000_front_cover.jpg,2931,3865,https://collections.library.yale.edu/iiif/2/1006074,https://collections.library.yale.edu/iiif/2/1006074/full/max/0/default.jpg
+1,[Inside front cover],001_inside_front_cover.jpg,2812,3797,https://collections.library.yale.edu/iiif/2/1006075,https://collections.library.yale.edu/iiif/2/1006075/full/max/0/default.jpg
+2,1r,002_f001r.jpg,2972,3766,https://collections.library.yale.edu/iiif/2/1006076,https://collections.library.yale.edu/iiif/2/1006076/full/max/0/default.jpg
+3,1v,003_f001v.jpg,2804,3797,https://collections.library.yale.edu/iiif/2/1006077,https://collections.library.yale.edu/iiif/2/1006077/full/max/0/default.jpg
+4,2r,004_f002r.jpg,2691,3770,https://collections.library.yale.edu/iiif/2/1006078,https://collections.library.yale.edu/iiif/2/1006078/full/max/0/default.jpg
+5,2v,005_f002v.jpg,2771,3797,https://collections.library.yale.edu/iiif/2/1006079,https://collections.library.yale.edu/iiif/2/1006079/full/max/0/default.jpg
+6,3r,006_f003r.jpg,2691,3770,https://collections.library.yale.edu/iiif/2/1006080,https://collections.library.yale.edu/iiif/2/1006080/full/max/0/default.jpg
+7,3v,007_f003v.jpg,2762,3797,https://collections.library.yale.edu/iiif/2/1006081,https://collections.library.yale.edu/iiif/2/1006081/full/max/0/default.jpg
+8,4r,008_f004r.jpg,2682,3740,https://collections.library.yale.edu/iiif/2/1006082,https://collections.library.yale.edu/iiif/2/1006082/full/max/0/default.jpg
+9,4v,009_f004v.jpg,2768,3797,https://collections.library.yale.edu/iiif/2/1006083,https://collections.library.yale.edu/iiif/2/1006083/full/max/0/default.jpg
+10,5r,010_f005r.jpg,2636,3723,https://collections.library.yale.edu/iiif/2/1006084,https://collections.library.yale.edu/iiif/2/1006084/full/max/0/default.jpg
+11,5v,011_f005v.jpg,2759,3797,https://collections.library.yale.edu/iiif/2/1006085,https://collections.library.yale.edu/iiif/2/1006085/full/max/0/default.jpg
+12,6r,012_f006r.jpg,2662,3727,https://collections.library.yale.edu/iiif/2/1006086,https://collections.library.yale.edu/iiif/2/1006086/full/max/0/default.jpg
+13,6v,013_f006v.jpg,2753,3797,https://collections.library.yale.edu/iiif/2/1006087,https://collections.library.yale.edu/iiif/2/1006087/full/max/0/default.jpg
+14,7r,014_f007r.jpg,2656,3721,https://collections.library.yale.edu/iiif/2/1006088,https://collections.library.yale.edu/iiif/2/1006088/full/max/0/default.jpg
+15,7v,015_f007v.jpg,2806,3797,https://collections.library.yale.edu/iiif/2/1006089,https://collections.library.yale.edu/iiif/2/1006089/full/max/0/default.jpg
+16,8r,016_f008r.jpg,2660,3719,https://collections.library.yale.edu/iiif/2/1006090,https://collections.library.yale.edu/iiif/2/1006090/full/max/0/default.jpg
+17,8v,017_f008v.jpg,2791,3797,https://collections.library.yale.edu/iiif/2/1006091,https://collections.library.yale.edu/iiif/2/1006091/full/max/0/default.jpg
+18,9r,018_f009r.jpg,2691,3737,https://collections.library.yale.edu/iiif/2/1006092,https://collections.library.yale.edu/iiif/2/1006092/full/max/0/default.jpg
+19,9v,019_f009v.jpg,2812,3797,https://collections.library.yale.edu/iiif/2/1006093,https://collections.library.yale.edu/iiif/2/1006093/full/max/0/default.jpg
+20,10r,020_f010r.jpg,2691,3739,https://collections.library.yale.edu/iiif/2/1006094,https://collections.library.yale.edu/iiif/2/1006094/full/max/0/default.jpg
+21,10v,021_f010v.jpg,2839,3797,https://collections.library.yale.edu/iiif/2/1006095,https://collections.library.yale.edu/iiif/2/1006095/full/max/0/default.jpg
+22,11r,022_f011r.jpg,2672,3744,https://collections.library.yale.edu/iiif/2/1006096,https://collections.library.yale.edu/iiif/2/1006096/full/max/0/default.jpg
+23,11v,023_f011v.jpg,2825,3775,https://collections.library.yale.edu/iiif/2/1006097,https://collections.library.yale.edu/iiif/2/1006097/full/max/0/default.jpg
+24,13r,024_f013r.jpg,2601,3723,https://collections.library.yale.edu/iiif/2/1006098,https://collections.library.yale.edu/iiif/2/1006098/full/max/0/default.jpg
+25,13v,025_f013v.jpg,2812,3770,https://collections.library.yale.edu/iiif/2/1006099,https://collections.library.yale.edu/iiif/2/1006099/full/max/0/default.jpg
+26,14r,026_f014r.jpg,2662,3739,https://collections.library.yale.edu/iiif/2/1006100,https://collections.library.yale.edu/iiif/2/1006100/full/max/0/default.jpg
+27,14v,027_f014v.jpg,2812,3772,https://collections.library.yale.edu/iiif/2/1006101,https://collections.library.yale.edu/iiif/2/1006101/full/max/0/default.jpg
+28,15r,028_f015r.jpg,2648,3729,https://collections.library.yale.edu/iiif/2/1006102,https://collections.library.yale.edu/iiif/2/1006102/full/max/0/default.jpg
+29,15v,029_f015v.jpg,2835,3776,https://collections.library.yale.edu/iiif/2/1006103,https://collections.library.yale.edu/iiif/2/1006103/full/max/0/default.jpg
+30,16r,030_f016r.jpg,2658,3758,https://collections.library.yale.edu/iiif/2/1006104,https://collections.library.yale.edu/iiif/2/1006104/full/max/0/default.jpg
+31,16v,031_f016v.jpg,2840,3793,https://collections.library.yale.edu/iiif/2/1006105,https://collections.library.yale.edu/iiif/2/1006105/full/max/0/default.jpg
+32,17r,032_f017r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006106,https://collections.library.yale.edu/iiif/2/1006106/full/max/0/default.jpg
+33,17v,033_f017v.jpg,2843,3775,https://collections.library.yale.edu/iiif/2/1006107,https://collections.library.yale.edu/iiif/2/1006107/full/max/0/default.jpg
+34,18r,034_f018r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006108,https://collections.library.yale.edu/iiif/2/1006108/full/max/0/default.jpg
+35,18v,035_f018v.jpg,2846,3781,https://collections.library.yale.edu/iiif/2/1006109,https://collections.library.yale.edu/iiif/2/1006109/full/max/0/default.jpg
+36,19r,036_f019r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006110,https://collections.library.yale.edu/iiif/2/1006110/full/max/0/default.jpg
+37,19v,037_f019v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006111,https://collections.library.yale.edu/iiif/2/1006111/full/max/0/default.jpg
+38,20r,038_f020r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006112,https://collections.library.yale.edu/iiif/2/1006112/full/max/0/default.jpg
+39,20v,039_f020v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006113,https://collections.library.yale.edu/iiif/2/1006113/full/max/0/default.jpg
+40,21r,040_f021r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006114,https://collections.library.yale.edu/iiif/2/1006114/full/max/0/default.jpg
+41,21v,041_f021v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006115,https://collections.library.yale.edu/iiif/2/1006115/full/max/0/default.jpg
+42,22r,042_f022r.jpg,2649,3743,https://collections.library.yale.edu/iiif/2/1006116,https://collections.library.yale.edu/iiif/2/1006116/full/max/0/default.jpg
+43,22v,043_f022v.jpg,2849,3795,https://collections.library.yale.edu/iiif/2/1006117,https://collections.library.yale.edu/iiif/2/1006117/full/max/0/default.jpg
+44,23r,044_f023r.jpg,2650,3705,https://collections.library.yale.edu/iiif/2/1006118,https://collections.library.yale.edu/iiif/2/1006118/full/max/0/default.jpg
+45,23v,045_f023v.jpg,2849,3780,https://collections.library.yale.edu/iiif/2/1006119,https://collections.library.yale.edu/iiif/2/1006119/full/max/0/default.jpg
+46,24r,046_f024r.jpg,2688,3719,https://collections.library.yale.edu/iiif/2/1006120,https://collections.library.yale.edu/iiif/2/1006120/full/max/0/default.jpg
+47,24v,047_f024v.jpg,2864,3771,https://collections.library.yale.edu/iiif/2/1006121,https://collections.library.yale.edu/iiif/2/1006121/full/max/0/default.jpg
+48,25r,048_f025r.jpg,2709,3743,https://collections.library.yale.edu/iiif/2/1006122,https://collections.library.yale.edu/iiif/2/1006122/full/max/0/default.jpg
+49,25v,049_f025v.jpg,2863,3769,https://collections.library.yale.edu/iiif/2/1006123,https://collections.library.yale.edu/iiif/2/1006123/full/max/0/default.jpg
+50,26r,050_f026r.jpg,2727,3743,https://collections.library.yale.edu/iiif/2/1006124,https://collections.library.yale.edu/iiif/2/1006124/full/max/0/default.jpg
+51,26v,051_f026v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006125,https://collections.library.yale.edu/iiif/2/1006125/full/max/0/default.jpg
+52,27r,052_f027r.jpg,2708,3743,https://collections.library.yale.edu/iiif/2/1006126,https://collections.library.yale.edu/iiif/2/1006126/full/max/0/default.jpg
+53,27v,053_f027v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006127,https://collections.library.yale.edu/iiif/2/1006127/full/max/0/default.jpg
+54,28r,054_f028r.jpg,2727,3743,https://collections.library.yale.edu/iiif/2/1006128,https://collections.library.yale.edu/iiif/2/1006128/full/max/0/default.jpg
+55,28v,055_f028v.jpg,2885,3780,https://collections.library.yale.edu/iiif/2/1006129,https://collections.library.yale.edu/iiif/2/1006129/full/max/0/default.jpg
+56,29r,056_f029r.jpg,2718,3743,https://collections.library.yale.edu/iiif/2/1006130,https://collections.library.yale.edu/iiif/2/1006130/full/max/0/default.jpg
+57,29v,057_f029v.jpg,2876,3777,https://collections.library.yale.edu/iiif/2/1006131,https://collections.library.yale.edu/iiif/2/1006131/full/max/0/default.jpg
+58,30r,058_f030r.jpg,2742,3743,https://collections.library.yale.edu/iiif/2/1006132,https://collections.library.yale.edu/iiif/2/1006132/full/max/0/default.jpg
+59,30v,059_f030v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006133,https://collections.library.yale.edu/iiif/2/1006133/full/max/0/default.jpg
+60,31r,060_f031r.jpg,2717,3743,https://collections.library.yale.edu/iiif/2/1006134,https://collections.library.yale.edu/iiif/2/1006134/full/max/0/default.jpg
+61,31v,061_f031v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006135,https://collections.library.yale.edu/iiif/2/1006135/full/max/0/default.jpg
+62,32r,062_f032r.jpg,2734,3731,https://collections.library.yale.edu/iiif/2/1006136,https://collections.library.yale.edu/iiif/2/1006136/full/max/0/default.jpg
+63,32v,063_f032v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006137,https://collections.library.yale.edu/iiif/2/1006137/full/max/0/default.jpg
+64,33r,064_f033r.jpg,2766,3743,https://collections.library.yale.edu/iiif/2/1006138,https://collections.library.yale.edu/iiif/2/1006138/full/max/0/default.jpg
+65,33v,065_f033v.jpg,2871,3769,https://collections.library.yale.edu/iiif/2/1006139,https://collections.library.yale.edu/iiif/2/1006139/full/max/0/default.jpg
+66,34r,066_f034r.jpg,2777,3743,https://collections.library.yale.edu/iiif/2/1006140,https://collections.library.yale.edu/iiif/2/1006140/full/max/0/default.jpg
+67,34v,067_f034v.jpg,2881,3787,https://collections.library.yale.edu/iiif/2/1006141,https://collections.library.yale.edu/iiif/2/1006141/full/max/0/default.jpg
+68,35r,068_f035r.jpg,2793,3743,https://collections.library.yale.edu/iiif/2/1006142,https://collections.library.yale.edu/iiif/2/1006142/full/max/0/default.jpg
+69,35v,069_f035v.jpg,2853,3769,https://collections.library.yale.edu/iiif/2/1006143,https://collections.library.yale.edu/iiif/2/1006143/full/max/0/default.jpg
+70,36r,070_f036r.jpg,2793,3743,https://collections.library.yale.edu/iiif/2/1006144,https://collections.library.yale.edu/iiif/2/1006144/full/max/0/default.jpg
+71,36v,071_f036v.jpg,2849,3769,https://collections.library.yale.edu/iiif/2/1006145,https://collections.library.yale.edu/iiif/2/1006145/full/max/0/default.jpg
+72,37r,072_f037r.jpg,2793,3743,https://collections.library.yale.edu/iiif/2/1006146,https://collections.library.yale.edu/iiif/2/1006146/full/max/0/default.jpg
+73,37v,073_f037v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006147,https://collections.library.yale.edu/iiif/2/1006147/full/max/0/default.jpg
+74,38r,074_f038r.jpg,2793,3743,https://collections.library.yale.edu/iiif/2/1006148,https://collections.library.yale.edu/iiif/2/1006148/full/max/0/default.jpg
+75,38v,075_f038v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006149,https://collections.library.yale.edu/iiif/2/1006149/full/max/0/default.jpg
+76,39r,076_f039r.jpg,2793,3743,https://collections.library.yale.edu/iiif/2/1006150,https://collections.library.yale.edu/iiif/2/1006150/full/max/0/default.jpg
+77,39v,077_f039v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006151,https://collections.library.yale.edu/iiif/2/1006151/full/max/0/default.jpg
+78,40r,078_f040r.jpg,2793,3734,https://collections.library.yale.edu/iiif/2/1006152,https://collections.library.yale.edu/iiif/2/1006152/full/max/0/default.jpg
+79,40v,079_f040v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006153,https://collections.library.yale.edu/iiif/2/1006153/full/max/0/default.jpg
+80,41r,080_f041r.jpg,2840,3743,https://collections.library.yale.edu/iiif/2/1006154,https://collections.library.yale.edu/iiif/2/1006154/full/max/0/default.jpg
+81,41v,081_f041v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006155,https://collections.library.yale.edu/iiif/2/1006155/full/max/0/default.jpg
+82,42r,082_f042r.jpg,2843,3743,https://collections.library.yale.edu/iiif/2/1006156,https://collections.library.yale.edu/iiif/2/1006156/full/max/0/default.jpg
+83,42v,083_f042v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006157,https://collections.library.yale.edu/iiif/2/1006157/full/max/0/default.jpg
+84,43r,084_f043r.jpg,2837,3751,https://collections.library.yale.edu/iiif/2/1006158,https://collections.library.yale.edu/iiif/2/1006158/full/max/0/default.jpg
+85,43v,085_f043v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006159,https://collections.library.yale.edu/iiif/2/1006159/full/max/0/default.jpg
+86,44r,086_f044r.jpg,2799,3728,https://collections.library.yale.edu/iiif/2/1006160,https://collections.library.yale.edu/iiif/2/1006160/full/max/0/default.jpg
+87,44v,087_f044v.jpg,2882,3769,https://collections.library.yale.edu/iiif/2/1006161,https://collections.library.yale.edu/iiif/2/1006161/full/max/0/default.jpg
+88,45r,088_f045r.jpg,2823,3706,https://collections.library.yale.edu/iiif/2/1006162,https://collections.library.yale.edu/iiif/2/1006162/full/max/0/default.jpg
+89,45v,089_f045v.jpg,2900,3769,https://collections.library.yale.edu/iiif/2/1006163,https://collections.library.yale.edu/iiif/2/1006163/full/max/0/default.jpg
+90,46r,090_f046r.jpg,2865,3719,https://collections.library.yale.edu/iiif/2/1006164,https://collections.library.yale.edu/iiif/2/1006164/full/max/0/default.jpg
+91,46v,091_f046v.jpg,2938,3769,https://collections.library.yale.edu/iiif/2/1006165,https://collections.library.yale.edu/iiif/2/1006165/full/max/0/default.jpg
+92,47r,092_f047r.jpg,2826,3716,https://collections.library.yale.edu/iiif/2/1006166,https://collections.library.yale.edu/iiif/2/1006166/full/max/0/default.jpg
+93,47v,093_f047v.jpg,2932,3769,https://collections.library.yale.edu/iiif/2/1006167,https://collections.library.yale.edu/iiif/2/1006167/full/max/0/default.jpg
+94,48r,094_f048r.jpg,2859,3719,https://collections.library.yale.edu/iiif/2/1006168,https://collections.library.yale.edu/iiif/2/1006168/full/max/0/default.jpg
+95,48v,095_f048v.jpg,2950,3769,https://collections.library.yale.edu/iiif/2/1006169,https://collections.library.yale.edu/iiif/2/1006169/full/max/0/default.jpg
+96,49r,096_f049r.jpg,2837,3762,https://collections.library.yale.edu/iiif/2/1006170,https://collections.library.yale.edu/iiif/2/1006170/full/max/0/default.jpg
+97,49v,097_f049v.jpg,2935,3769,https://collections.library.yale.edu/iiif/2/1006171,https://collections.library.yale.edu/iiif/2/1006171/full/max/0/default.jpg
+98,50r,098_f050r.jpg,2840,3751,https://collections.library.yale.edu/iiif/2/1006172,https://collections.library.yale.edu/iiif/2/1006172/full/max/0/default.jpg
+99,50v,099_f050v.jpg,2942,3769,https://collections.library.yale.edu/iiif/2/1006173,https://collections.library.yale.edu/iiif/2/1006173/full/max/0/default.jpg
+100,51r,100_f051r.jpg,2835,3764,https://collections.library.yale.edu/iiif/2/1006174,https://collections.library.yale.edu/iiif/2/1006174/full/max/0/default.jpg
+101,51v,101_f051v.jpg,2927,3769,https://collections.library.yale.edu/iiif/2/1006175,https://collections.library.yale.edu/iiif/2/1006175/full/max/0/default.jpg
+102,52r,102_f052r.jpg,2826,3757,https://collections.library.yale.edu/iiif/2/1006176,https://collections.library.yale.edu/iiif/2/1006176/full/max/0/default.jpg
+103,52v,103_f052v.jpg,2935,3769,https://collections.library.yale.edu/iiif/2/1006177,https://collections.library.yale.edu/iiif/2/1006177/full/max/0/default.jpg
+104,53r,104_f053r.jpg,2793,3707,https://collections.library.yale.edu/iiif/2/1006178,https://collections.library.yale.edu/iiif/2/1006178/full/max/0/default.jpg
+105,53v,105_f053v.jpg,2940,3769,https://collections.library.yale.edu/iiif/2/1006179,https://collections.library.yale.edu/iiif/2/1006179/full/max/0/default.jpg
+106,54r,106_f054r.jpg,2793,3718,https://collections.library.yale.edu/iiif/2/1006180,https://collections.library.yale.edu/iiif/2/1006180/full/max/0/default.jpg
+107,54v,107_f054v.jpg,2999,3769,https://collections.library.yale.edu/iiif/2/1006181,https://collections.library.yale.edu/iiif/2/1006181/full/max/0/default.jpg
+108,55r,108_f055r.jpg,2793,3738,https://collections.library.yale.edu/iiif/2/1006182,https://collections.library.yale.edu/iiif/2/1006182/full/max/0/default.jpg
+109,55v,109_f055v.jpg,2979,3769,https://collections.library.yale.edu/iiif/2/1006183,https://collections.library.yale.edu/iiif/2/1006183/full/max/0/default.jpg
+110,56r,110_f056r.jpg,2793,3707,https://collections.library.yale.edu/iiif/2/1006184,https://collections.library.yale.edu/iiif/2/1006184/full/max/0/default.jpg
+111,56v,111_f056v.jpg,2979,3769,https://collections.library.yale.edu/iiif/2/1006185,https://collections.library.yale.edu/iiif/2/1006185/full/max/0/default.jpg
+112,57r,112_f057r.jpg,2823,3733,https://collections.library.yale.edu/iiif/2/1006186,https://collections.library.yale.edu/iiif/2/1006186/full/max/0/default.jpg
+113,57v,113_f057v.jpg,3028,3769,https://collections.library.yale.edu/iiif/2/1006187,https://collections.library.yale.edu/iiif/2/1006187/full/max/0/default.jpg
+114,58r,114_f058r.jpg,2793,3749,https://collections.library.yale.edu/iiif/2/1006188,https://collections.library.yale.edu/iiif/2/1006188/full/max/0/default.jpg
+115,58v,115_f058v.jpg,2986,3769,https://collections.library.yale.edu/iiif/2/1006189,https://collections.library.yale.edu/iiif/2/1006189/full/max/0/default.jpg
+116,65r,116_f065r.jpg,2793,3707,https://collections.library.yale.edu/iiif/2/1006190,https://collections.library.yale.edu/iiif/2/1006190/full/max/0/default.jpg
+117,65v,117_f065v.jpg,3010,3769,https://collections.library.yale.edu/iiif/2/1006191,https://collections.library.yale.edu/iiif/2/1006191/full/max/0/default.jpg
+118,66r,118_f066r.jpg,2793,3707,https://collections.library.yale.edu/iiif/2/1006192,https://collections.library.yale.edu/iiif/2/1006192/full/max/0/default.jpg
+119,66v,119_f066v.jpg,2997,3769,https://collections.library.yale.edu/iiif/2/1006193,https://collections.library.yale.edu/iiif/2/1006193/full/max/0/default.jpg
+120,67r,120_f067r.jpg,4972,3738,https://collections.library.yale.edu/iiif/2/1006194,https://collections.library.yale.edu/iiif/2/1006194/full/max/0/default.jpg
+121,67v,121_f067v.jpg,5059,3753,https://collections.library.yale.edu/iiif/2/1006195,https://collections.library.yale.edu/iiif/2/1006195/full/max/0/default.jpg
+122,68r,122_f068r.jpg,7993,3828,https://collections.library.yale.edu/iiif/2/1006196,https://collections.library.yale.edu/iiif/2/1006196/full/max/0/default.jpg
+123,68v,123_f068v.jpg,8135,3843,https://collections.library.yale.edu/iiif/2/1006197,https://collections.library.yale.edu/iiif/2/1006197/full/max/0/default.jpg
+124,69r,124_f069r.jpg,2793,3763,https://collections.library.yale.edu/iiif/2/1006198,https://collections.library.yale.edu/iiif/2/1006198/full/max/0/default.jpg
+125,69v and 70r,125_69v_and_70r.jpg,8886,3876,https://collections.library.yale.edu/iiif/2/1006199,https://collections.library.yale.edu/iiif/2/1006199/full/max/0/default.jpg
+126,70v (part),126_70v_part.jpg,3945,3772,https://collections.library.yale.edu/iiif/2/1006200,https://collections.library.yale.edu/iiif/2/1006200/full/max/0/default.jpg
+127,70v (part),127_70v_part.jpg,2979,3700,https://collections.library.yale.edu/iiif/2/1006201,https://collections.library.yale.edu/iiif/2/1006201/full/max/0/default.jpg
+128,71r,128_f071r.jpg,2793,3762,https://collections.library.yale.edu/iiif/2/1006202,https://collections.library.yale.edu/iiif/2/1006202/full/max/0/default.jpg
+129,71v and 72r,129_71v_and_72r.jpg,8865,3018,https://collections.library.yale.edu/iiif/2/1006203,https://collections.library.yale.edu/iiif/2/1006203/full/max/0/default.jpg
+130,72v (part),130_72v_part.jpg,5976,3794,https://collections.library.yale.edu/iiif/2/1006204,https://collections.library.yale.edu/iiif/2/1006204/full/max/0/default.jpg
+131,72v (part),131_72v_part.jpg,2979,3712,https://collections.library.yale.edu/iiif/2/1006205,https://collections.library.yale.edu/iiif/2/1006205/full/max/0/default.jpg
+132,73r,132_f073r.jpg,2834,3761,https://collections.library.yale.edu/iiif/2/1006206,https://collections.library.yale.edu/iiif/2/1006206/full/max/0/default.jpg
+133,73v,133_f073v.jpg,2979,3724,https://collections.library.yale.edu/iiif/2/1006207,https://collections.library.yale.edu/iiif/2/1006207/full/max/0/default.jpg
+134,75r,134_f075r.jpg,2852,3759,https://collections.library.yale.edu/iiif/2/1006208,https://collections.library.yale.edu/iiif/2/1006208/full/max/0/default.jpg
+135,75v,135_f075v.jpg,2868,3735,https://collections.library.yale.edu/iiif/2/1006209,https://collections.library.yale.edu/iiif/2/1006209/full/max/0/default.jpg
+136,76r,136_f076r.jpg,2793,3769,https://collections.library.yale.edu/iiif/2/1006210,https://collections.library.yale.edu/iiif/2/1006210/full/max/0/default.jpg
+137,76v,137_f076v.jpg,2823,3712,https://collections.library.yale.edu/iiif/2/1006211,https://collections.library.yale.edu/iiif/2/1006211/full/max/0/default.jpg
+138,77r,138_f077r.jpg,2793,3752,https://collections.library.yale.edu/iiif/2/1006212,https://collections.library.yale.edu/iiif/2/1006212/full/max/0/default.jpg
+139,77v,139_f077v.jpg,2861,3697,https://collections.library.yale.edu/iiif/2/1006213,https://collections.library.yale.edu/iiif/2/1006213/full/max/0/default.jpg
+140,78r,140_f078r.jpg,2793,3761,https://collections.library.yale.edu/iiif/2/1006214,https://collections.library.yale.edu/iiif/2/1006214/full/max/0/default.jpg
+141,78v,141_f078v.jpg,2841,3706,https://collections.library.yale.edu/iiif/2/1006215,https://collections.library.yale.edu/iiif/2/1006215/full/max/0/default.jpg
+142,79r,142_f079r.jpg,2784,3755,https://collections.library.yale.edu/iiif/2/1006216,https://collections.library.yale.edu/iiif/2/1006216/full/max/0/default.jpg
+143,79v,143_f079v.jpg,2811,3714,https://collections.library.yale.edu/iiif/2/1006217,https://collections.library.yale.edu/iiif/2/1006217/full/max/0/default.jpg
+144,80r,144_f080r.jpg,2793,3733,https://collections.library.yale.edu/iiif/2/1006218,https://collections.library.yale.edu/iiif/2/1006218/full/max/0/default.jpg
+145,80v,145_f080v.jpg,2837,3712,https://collections.library.yale.edu/iiif/2/1006219,https://collections.library.yale.edu/iiif/2/1006219/full/max/0/default.jpg
+146,81r,146_f081r.jpg,2776,3737,https://collections.library.yale.edu/iiif/2/1006220,https://collections.library.yale.edu/iiif/2/1006220/full/max/0/default.jpg
+147,81v,147_f081v.jpg,2835,3705,https://collections.library.yale.edu/iiif/2/1006221,https://collections.library.yale.edu/iiif/2/1006221/full/max/0/default.jpg
+148,82r,148_f082r.jpg,2753,3745,https://collections.library.yale.edu/iiif/2/1006222,https://collections.library.yale.edu/iiif/2/1006222/full/max/0/default.jpg
+149,82v,149_f082v.jpg,2821,3709,https://collections.library.yale.edu/iiif/2/1006223,https://collections.library.yale.edu/iiif/2/1006223/full/max/0/default.jpg
+150,83r,150_f083r.jpg,2753,3745,https://collections.library.yale.edu/iiif/2/1006224,https://collections.library.yale.edu/iiif/2/1006224/full/max/0/default.jpg
+151,83v,151_f083v.jpg,2858,3693,https://collections.library.yale.edu/iiif/2/1006225,https://collections.library.yale.edu/iiif/2/1006225/full/max/0/default.jpg
+152,84r,152_f084r.jpg,2753,3745,https://collections.library.yale.edu/iiif/2/1006226,https://collections.library.yale.edu/iiif/2/1006226/full/max/0/default.jpg
+153,84v,153_f084v.jpg,2838,3697,https://collections.library.yale.edu/iiif/2/1006227,https://collections.library.yale.edu/iiif/2/1006227/full/max/0/default.jpg
+154,85r (part) (part of 85-86 foldout),154_85r_part_part_of_85_86_foldout.jpg,2775,3745,https://collections.library.yale.edu/iiif/2/1006228,https://collections.library.yale.edu/iiif/2/1006228/full/max/0/default.jpg
+155,85r (part) 86v (part) (part of 85-86 foldout),155_85r_part_86v_part_part_of_85_86_foldout.jpg,7754,3890,https://collections.library.yale.edu/iiif/2/1006229,https://collections.library.yale.edu/iiif/2/1006229/full/max/0/default.jpg
+156,86v (part) (part of 85-86 foldout),156_86v_part_part_of_85_86_foldout.jpg,4897,3788,https://collections.library.yale.edu/iiif/2/1006230,https://collections.library.yale.edu/iiif/2/1006230/full/max/0/default.jpg
+157,85v and 86r (foldout),157_85v_and_86r_foldout.jpg,7925,7268,https://collections.library.yale.edu/iiif/2/1006231,https://collections.library.yale.edu/iiif/2/1006231/full/max/0/default.jpg
+158,87r,158_f087r.jpg,2753,3745,https://collections.library.yale.edu/iiif/2/1006232,https://collections.library.yale.edu/iiif/2/1006232/full/max/0/default.jpg
+159,87v,159_f087v.jpg,2893,3697,https://collections.library.yale.edu/iiif/2/1043429,https://collections.library.yale.edu/iiif/2/1043429/full/max/0/default.jpg
+160,88r,160_f088r.jpg,2714,3735,https://collections.library.yale.edu/iiif/2/1037112,https://collections.library.yale.edu/iiif/2/1037112/full/max/0/default.jpg
+161,88v and 89r,161_88v_and_89r.jpg,9078,3777,https://collections.library.yale.edu/iiif/2/1006233,https://collections.library.yale.edu/iiif/2/1006233/full/max/0/default.jpg
+162,89v (part),162_89v_part.jpg,4204,3809,https://collections.library.yale.edu/iiif/2/1006234,https://collections.library.yale.edu/iiif/2/1006234/full/max/0/default.jpg
+163,89v (part) and 90r,163_89v_part_and_90r.jpg,7796,3761,https://collections.library.yale.edu/iiif/2/1006235,https://collections.library.yale.edu/iiif/2/1006235/full/max/0/default.jpg
+164,90r,164_f090r.jpg,2737,3752,https://collections.library.yale.edu/iiif/2/1006236,https://collections.library.yale.edu/iiif/2/1006236/full/max/0/default.jpg
+165,90v (part),165_90v_part.jpg,2838,3697,https://collections.library.yale.edu/iiif/2/1006237,https://collections.library.yale.edu/iiif/2/1006237/full/max/0/default.jpg
+166,93r,166_f093r.jpg,2718,3758,https://collections.library.yale.edu/iiif/2/1006238,https://collections.library.yale.edu/iiif/2/1006238/full/max/0/default.jpg
+167,93v,167_f093v.jpg,2838,3697,https://collections.library.yale.edu/iiif/2/1006239,https://collections.library.yale.edu/iiif/2/1006239/full/max/0/default.jpg
+168,94r,168_f094r.jpg,2728,3754,https://collections.library.yale.edu/iiif/2/1006240,https://collections.library.yale.edu/iiif/2/1006240/full/max/0/default.jpg
+169,94v and 95r,169_94v_and_95r.jpg,7642,3801,https://collections.library.yale.edu/iiif/2/1006241,https://collections.library.yale.edu/iiif/2/1006241/full/max/0/default.jpg
+170,95v (part),170_95v_part.jpg,2731,3750,https://collections.library.yale.edu/iiif/2/1006242,https://collections.library.yale.edu/iiif/2/1006242/full/max/0/default.jpg
+171,95v,171_f095v.jpg,2838,3697,https://collections.library.yale.edu/iiif/2/1006243,https://collections.library.yale.edu/iiif/2/1006243/full/max/0/default.jpg
+172,96r,172_f096r.jpg,2699,3745,https://collections.library.yale.edu/iiif/2/1006244,https://collections.library.yale.edu/iiif/2/1006244/full/max/0/default.jpg
+173,96v,173_f096v.jpg,2858,3697,https://collections.library.yale.edu/iiif/2/1006245,https://collections.library.yale.edu/iiif/2/1006245/full/max/0/default.jpg
+174,99r,174_f099r.jpg,2702,3765,https://collections.library.yale.edu/iiif/2/1006246,https://collections.library.yale.edu/iiif/2/1006246/full/max/0/default.jpg
+175,99v,175_f099v.jpg,2802,3697,https://collections.library.yale.edu/iiif/2/1006247,https://collections.library.yale.edu/iiif/2/1006247/full/max/0/default.jpg
+176,100r,176_f100r.jpg,2676,3756,https://collections.library.yale.edu/iiif/2/1006248,https://collections.library.yale.edu/iiif/2/1006248/full/max/0/default.jpg
+177,100v and 101r,177_100v_and_101r.jpg,7486,3715,https://collections.library.yale.edu/iiif/2/1006249,https://collections.library.yale.edu/iiif/2/1006249/full/max/0/default.jpg
+178,101v (part),178_101v_part.jpg,2698,3779,https://collections.library.yale.edu/iiif/2/1006250,https://collections.library.yale.edu/iiif/2/1006250/full/max/0/default.jpg
+179,101v (part) and 102r,179_101v_part_and_102r.jpg,8176,3864,https://collections.library.yale.edu/iiif/2/1006251,https://collections.library.yale.edu/iiif/2/1006251/full/max/0/default.jpg
+180,102v (part),180_102v_part.jpg,2981,3795,https://collections.library.yale.edu/iiif/2/1006252,https://collections.library.yale.edu/iiif/2/1006252/full/max/0/default.jpg
+181,102v (part),181_102v_part.jpg,2838,3697,https://collections.library.yale.edu/iiif/2/1006253,https://collections.library.yale.edu/iiif/2/1006253/full/max/0/default.jpg
+182,103r,182_f103r.jpg,2688,3805,https://collections.library.yale.edu/iiif/2/1006254,https://collections.library.yale.edu/iiif/2/1006254/full/max/0/default.jpg
+183,103v,183_f103v.jpg,2762,3697,https://collections.library.yale.edu/iiif/2/1006255,https://collections.library.yale.edu/iiif/2/1006255/full/max/0/default.jpg
+184,104r,184_f104r.jpg,2677,3811,https://collections.library.yale.edu/iiif/2/1006256,https://collections.library.yale.edu/iiif/2/1006256/full/max/0/default.jpg
+185,104v,185_f104v.jpg,2744,3704,https://collections.library.yale.edu/iiif/2/1006257,https://collections.library.yale.edu/iiif/2/1006257/full/max/0/default.jpg
+186,105r,186_f105r.jpg,2662,3771,https://collections.library.yale.edu/iiif/2/1006258,https://collections.library.yale.edu/iiif/2/1006258/full/max/0/default.jpg
+187,105v,187_f105v.jpg,2663,3701,https://collections.library.yale.edu/iiif/2/1006259,https://collections.library.yale.edu/iiif/2/1006259/full/max/0/default.jpg
+188,106r,188_f106r.jpg,2635,3787,https://collections.library.yale.edu/iiif/2/1006260,https://collections.library.yale.edu/iiif/2/1006260/full/max/0/default.jpg
+189,106v,189_f106v.jpg,2670,3697,https://collections.library.yale.edu/iiif/2/1006261,https://collections.library.yale.edu/iiif/2/1006261/full/max/0/default.jpg
+190,107r,190_f107r.jpg,2641,3787,https://collections.library.yale.edu/iiif/2/1006262,https://collections.library.yale.edu/iiif/2/1006262/full/max/0/default.jpg
+191,107v,191_f107v.jpg,2689,3697,https://collections.library.yale.edu/iiif/2/1006263,https://collections.library.yale.edu/iiif/2/1006263/full/max/0/default.jpg
+192,108r,192_f108r.jpg,2641,3787,https://collections.library.yale.edu/iiif/2/1006264,https://collections.library.yale.edu/iiif/2/1006264/full/max/0/default.jpg
+193,108v,193_f108v.jpg,2649,3706,https://collections.library.yale.edu/iiif/2/1006265,https://collections.library.yale.edu/iiif/2/1006265/full/max/0/default.jpg
+194,111r,194_f111r.jpg,2622,3783,https://collections.library.yale.edu/iiif/2/1006266,https://collections.library.yale.edu/iiif/2/1006266/full/max/0/default.jpg
+195,111v,195_f111v.jpg,2666,3697,https://collections.library.yale.edu/iiif/2/1006267,https://collections.library.yale.edu/iiif/2/1006267/full/max/0/default.jpg
+196,112r,196_f112r.jpg,2602,3787,https://collections.library.yale.edu/iiif/2/1006268,https://collections.library.yale.edu/iiif/2/1006268/full/max/0/default.jpg
+197,112v,197_f112v.jpg,2664,3697,https://collections.library.yale.edu/iiif/2/1006269,https://collections.library.yale.edu/iiif/2/1006269/full/max/0/default.jpg
+198,113r,198_f113r.jpg,2582,3787,https://collections.library.yale.edu/iiif/2/1006270,https://collections.library.yale.edu/iiif/2/1006270/full/max/0/default.jpg
+199,113v,199_f113v.jpg,2666,3697,https://collections.library.yale.edu/iiif/2/1006271,https://collections.library.yale.edu/iiif/2/1006271/full/max/0/default.jpg
+200,114r,200_f114r.jpg,2599,3787,https://collections.library.yale.edu/iiif/2/1006272,https://collections.library.yale.edu/iiif/2/1006272/full/max/0/default.jpg
+201,114v,201_f114v.jpg,2671,3697,https://collections.library.yale.edu/iiif/2/1006273,https://collections.library.yale.edu/iiif/2/1006273/full/max/0/default.jpg
+202,115r,202_f115r.jpg,2584,3786,https://collections.library.yale.edu/iiif/2/1006274,https://collections.library.yale.edu/iiif/2/1006274/full/max/0/default.jpg
+203,115v,203_f115v.jpg,2676,3697,https://collections.library.yale.edu/iiif/2/1006275,https://collections.library.yale.edu/iiif/2/1006275/full/max/0/default.jpg
+204,116r,204_f116r.jpg,2559,3787,https://collections.library.yale.edu/iiif/2/1006276,https://collections.library.yale.edu/iiif/2/1006276/full/max/0/default.jpg
+205,116v,205_f116v.jpg,2686,3697,https://collections.library.yale.edu/iiif/2/1006277,https://collections.library.yale.edu/iiif/2/1006277/full/max/0/default.jpg
+206,[Back flyleaf recto],206_back_flyleaf_recto.jpg,2570,3787,https://collections.library.yale.edu/iiif/2/1037113,https://collections.library.yale.edu/iiif/2/1037113/full/max/0/default.jpg
+207,[Back flyleaf verso-inside back cover],207_back_flyleaf_verso_inside_back_cover.jpg,5342,3822,https://collections.library.yale.edu/iiif/2/1006278,https://collections.library.yale.edu/iiif/2/1006278/full/max/0/default.jpg
+208,[Head],208_head.jpg,2829,1221,https://collections.library.yale.edu/iiif/2/11868207,https://collections.library.yale.edu/iiif/2/11868207/full/max/0/default.jpg
+209,[Tail],209_tail.jpg,2875,1237,https://collections.library.yale.edu/iiif/2/11868208,https://collections.library.yale.edu/iiif/2/11868208/full/max/0/default.jpg
+210,[Fore-edge],210_fore_edge.jpg,1255,3838,https://collections.library.yale.edu/iiif/2/11868209,https://collections.library.yale.edu/iiif/2/11868209/full/max/0/default.jpg
+211,[Spine],211_spine.jpg,1030,3833,https://collections.library.yale.edu/iiif/2/11868210,https://collections.library.yale.edu/iiif/2/11868210/full/max/0/default.jpg
+212,[Back cover],212_back_cover.jpg,2889,3861,https://collections.library.yale.edu/iiif/2/1006279,https://collections.library.yale.edu/iiif/2/1006279/full/max/0/default.jpg

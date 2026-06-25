@@ -1,0 +1,35 @@
+# --- 機密・ローカル専用（絶対に公開しない） ---
+.secrets-denylist.txt
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*.json
+.aws/
+.ssh/
+
+# --- OS / エディタ ---
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- 作業中の一時物 ---
+logs/
+*.log
+*.part
+node_modules/

@@ -1,0 +1,191 @@
+[[Soubor:Voynich Manuscript (1).jpg|náhled|Voynichův rukopis]]
+'''Voynichův rukopis''' ([vojnyčův]) je pozdně středověká [[ilustrace|ilustrovaná]] kniha, napsaná neznámým [[písmo|písmem]] v neznámém [[Jazyk (lingvistika)|jazyce]]. Podle [[Radiokarbonová metoda datování|radiokarbonové datace (C14)]] byla napsána někdy mezi léty [[1404]]–[[1438]]. Kniha je pojmenována po [[Wilfrid Voynich|Wilfridovi Michaelu Voynichovi]] (Wojniczovi, Vojničovi), [[Spojené státy americké|americkém]] obchodníkovi [[Poláci|polsko]]-[[Litevci|litevského]] původu, jenž rukopis získal v [[Itálie|Itálii]] v roce [[1912]]. Od roku 1969 je text ve vlastnictví [[Yaleova univerzita|Yaleovy univerzity]] pod označením MS 408.
+
+Rukopis je předmětem zájmu mnoha vědců různých disciplín, především [[kryptologie|kryptologů]]. Má souvislost i s českým prostředím (prvními známými vlastníky byli učenci z [[Praha|Prahy]]), a je dokonce možné, že tu byl i sepsán.
+
+== Popis ==
+[[Soubor:Voynich Manuscript (173).jpg|náhled|Botanické ilustrace]]
+[[Soubor:Voynich Manuscript (158).jpg|náhled|Speciální list rukopisu]]
+
+Kniha patrně měla asi 272 stran v 17 arších, dochovalo se jich ale jen 240. Text je psán na [[pergamen]]u neznámým [[písmo|písmem]] (o 20–30 znacích s jednoduchou [[interpunkce|interpunkcí]]) a neznámým jazykem. Celá kniha má asi 35 000 slov, přičemž jednotlivé znaky po sobě nenásledují náhodně, ale lze v nich vysledovat jisté zákonitosti, což svědčí o existenci [[pravopis]]ných a [[Gramatika|gramatických]] pravidel. [[Statistika|Statistická]] analýza textu svědčí o tom, že pro použitý jazyk platí [[Zipfův zákon]], průměrná délka každého slova je zhruba shodná s [[latina|latinou]] a [[angličtina|angličtinou]]. Jazyk použitý ve Voynichově manuskriptu je zřejmě odlišný od evropských jazyků, nicméně některé znaky svědčí o podobnosti s jazyky [[semitské jazyky|semitskými]]. Podle ilustrací se kniha dělí na několik částí, je pravděpodobné, že jde o [[traktát]] či traktáty z několika oblastí:
+* '''[[Botanika|Botanická]] část'''. Ilustrace obsahují obrázky běžně vypadajících [[Evropa|evropských]] [[Rostliny|rostlin]]. Většina z nich je ale identifikovatelná jen obtížně, některé dodnes nebyly identifikovány.
+* '''[[Astronomie|Astronomická]] část'''. Ilustrace obsahují astronomické [[diagram]]y, [[astrologie|astrologické]] diagramy a [[symbol]]y, náčrty [[zvěrokruh]]u. K některým diagramům jsou dopsány názvy měsíců v roce latinkou, a to v románském jazyce, snad v [[katalánština|katalánštině]] či [[okcitánština|okcitánštině]].  Je ale možné, že latinkou psané pasáže byly doplněny až později.<ref>{{Citace elektronického periodika
+ | titul = Voynich Manuscript: Months
+ | periodikum = inamidst.com
+ | url = http://inamidst.com/voynich/months
+ | datum přístupu = 2016-09-08
+}}</ref>
+* '''[[Biologie|Biologická]] část'''. Ilustrace zobrazují většinou miniatury nahých [[žena|žen]], koupajících se v jakýchsi podivných útvarech, některé z nich připomínají tělesné [[orgán]]y. Některé z žen mají [[Koruna (klenot)|koruny]].
+* '''[[Kosmologie|Kosmologická]] část'''. Ilustrace vzdáleně připomínají [[mapa|mapy]] jakési podivné krajiny či kosmologické náčrtky. Zobrazeny jsou [[hrad]]y, snad [[sopka|sopky]].
+* '''[[Farmakologie|Farmakologická]] část'''. Ilustrace zobrazují části rostlin ([[kořen]]y, [[list]]y). Snad jde o farmaceutické recepty, čemuž může nasvědčovat i to, že text je v této části rozdělen na krátké odstavce.
+* '''Recepty''' (?). Bez ilustrací, text je rozdělen na krátké odstavce, oddělené odrážkami ve tvaru [[květ]]u či [[hvězda|hvězdy]].
+
+== Historie ==
+Text je dosud nerozluštěn, jeho historie je velmi kusá. Jedním ze způsobů, jak určit dobu vzniku knihy, je podle stylu [[účes]]ů, [[oděv]]ů a hradů zobrazených na ilustracích; byla použita i [[radiokarbonová metoda datování]]. Doba vzniku je tak, jak uvedeno výše, kladena do období let [[1404]]–[[1438]].
+
+Prvním doloženým vlastníkem byl v [[Praha|Praze]] žijící [[alchymie|alchymista]] ''Georgius Barschius'',<ref>[http://www.voynich.net/neal/marci_1662_transcription.html M. Marci – 1662 – přepis] {{Wayback|url=http://www.voynich.net/neal/marci_1662_transcription.html |date=20120607201536 }}</ref> žijící na počátku [[17. století]]. Studoval na [[Univerzita La Sapienza|univerzitě La Sapienza]] v Itálii,<ref>[http://www.spirit.cz/index.php?option=com_content&id=676:voynichv-rukopis--eska-stopa Voynichův rukopis – česká stopa]</ref> pravděpodobně nebyl katolík.<ref>[http://hurontaria.baf.cz/BETA/rukopis0a.pdf Rukopis z Prahy]</ref> Tento alchymista ale očividně nevěděl, jak knihu rozluštit, protože o ní prohlásil, že mu „jen neužitečně zabírá prostor v knihovně“. Po jeho smrti roku [[1662]] rukopis získal [[lékař]] a [[rektor]] [[Univerzita Karlova|Karlovy univerzity]], učenec [[Jan Marcus Marci]], který knihu zaslal učenému [[Athanasius Kircher|jezuitovi Athanasiu Kircherovi]], odborníku na [[koptština|koptštinu]]. Není známo, jaké informace Kircher o manuskriptu zjistil. Rukopis byl uložen v knihovně [[Papežská univerzita Gregoriana|Papežské univerzity Gregoriany]].
+
+Po následujících 200 let o knize nejsou žádné záznamy, nese však [[ex libris]] jezuitského učence [[Peter Jan Beckx|Petera Jana Beckxe]] ([[1795]]–[[1887]]), kromě jiného rektora zmíněné univerzity, což může svědčit o tom, že se kniha přesunula do jeho soukromé knihovny, z níž ji v roce [[1866]] vykoupil [[Tovaryšstvo Ježíšovo|jezuitský řád]].
+
+V roce [[1912]] byla kniha odkoupena již zmiňovaným knihkupcem Voynichem, po jehož smrti ji zdědila jeho manželka, která zemřela v roce [[1960]] a odkázala manuskript své přítelkyni Anne Nillové. Ta ho v roce [[1961]] prodala antikváři Hansi Krausovi, jenž ho v roce [[1969]] prodal [[Yaleova univerzita|Yaleově univerzitě]].
+
+== Autor ==
+Autor manuskriptu není znám, přestože o něm existuje mnoho dohadů. Podle Jana Marka Marciho se rukopis vyskytoval na dvoře [[Rudolf II.|Rudolfa II.]], který věřil, že jeho autorem je [[Anglie|anglický]] teolog a badatel [[Roger Bacon]] ([[1214]]–[[1294]]). Není vyloučeno, že Rudolfu II. rukopis dal alchymista [[John Dee]] či jeho známější kolega a spolupracovník [[Edward Kelley]], který je kromě jiného prvním, kdo zaznamenal [[enochiánštia|enochiánštinu]], údajný jazyk andělů. [[Edit Sherwoodová]] například uváděla jako autora dokonce [[Leonardo da Vinci|Leonarda da Vinci]], tato teorie však nyní odporuje zjištěným skutečnostem, mimo jiné proto, že da Vinci byl [[Leváctví|levák]], kdežto text psal pravák. Autorství da Vinciho také vylučuje [[Radiokarbonová metoda datování|radiokarbonová datace]], kladoucí vznik manuskriptu do let 1404–1438 a vylučující tak i jiné domnělé autory. Český záhadolog [[Arnošt Vašíček]] považuje za autora [[Angelo z Florencie|Angela z Florencie]], což byl důvěrník [[Lucemburkové|Lucemburků]], jenž se zajímal o [[Botanika|botaniku]] a [[Astrologie|astrologii]].<ref>{{Citace elektronické monografie
+ | příjmení = Kuchyňová
+ | jméno = Zdeňka
+ | titul = Záhadolog Vašíček tvrdí, že odhalil tajemství Voynichova rukopisu
+ | url = http://www.radio.cz/cz/rubrika/ceskenej/zahadolog-vasicek-tvrdi-ze-odhalil-tajemstvi-voynichova-rukopisu
+ | vydavatel = Radio.cz
+ | místo = 
+ | datum vydání = 
+ | datum přístupu = 2016-09-08
+}}</ref>
+
+Další teorií je, že Voynichův manuskript je podvrh beze smyslu, vytvořený jedním z majitelů.
+
+Fotografická kopie první strany rukopisu od Voyniche ukazuje latinkou psanou poznámku, která byla později vymazána. Text může být čten jako jméno ''Jacobj à Tepenecz'', což by mohlo odkazovat k osobě lékaře [[Jakub Horčický z Tepence|Jakuba Horčického z Tepence]], známějšího pod jménem Jacobus Sinapius, osobního lékaře Rudolfa II. a správce jeho [[botanická zahrada|botanické zahrady]]. Voynich se ale domníval, že Horčický nebyl autorem Voynichova manuskriptu, ale pouze jeho vlastníkem. Barschovy dopisy naznačují, že autorem rukopisu byl orientalista [[Andreas Mueller]] a že jde o nesrozumitelný podvrh. Právník [[Rafael Soběhrd Mnišovský]], přítel [[Jan Marcus Marci|Jana Marka Marciho]], v roce [[1618]] tvrdil, že objevil nerozluštitelnou [[šifra|šifru]], což může vést k domněnce, že Rafael Mnišovský napsal Voynichův manuskript jako názorný příklad této své šifry. Pro tuto teorii není žádný důkaz, nicméně některé skutečnosti mohou naznačovat, že Mnišovského z podvrhu podezříval již Marci.
+
+Amatérský [[kryptografie|kryptograf]] [[Leonell Strong]] se domníval, že Voynichův manuskript je „zvláštní dvojitý systém aritmetických postupů s mnohonásobnou abecedou“ a že text napsal anglický [[botanika|botanik]] [[Anthony Ascham]].
+
+Programátor [[Nick Pelling]] přišel s teorií, že autorem je [[Itálie|italský]] [[architektura|architekt]] [[Filarete]], že se jedná o jedno z jeho děl z oblasti [[inženýrství]] a že byl určen [[Osmané|Osmanským]] [[Turecko|Turkům]]. Jeho teorie je ale založena spíše na podružných indiciích.
+
+[[H. R. SantaColoma]] publikoval teorii, podle níž Voynichův manuskript souvisí s počátkem vynálezu [[mikroskop]]u, jeho autorem je podle této teorie holandský vynálezce a přední alchymista na dvoře Rudolfa II. [[Cornelius Drebbel]].
+
+Kryptolog amerického námořnictva [[Prescott Currier]] přišel s teorií, že Voynichův manuskript je dílem dvou či více autorů, z nichž každý užíval jiný [[Nářečí|dialekt]], [[Jazyk (lingvistika)|jazyk]] či [[pravopis]], nicméně používali stejné písmo.
+
+== Obsah rukopisu ==
+
+Stejně jako u teorií o autorovi rukopisu je mnoho teorií o jeho obsahu a účelu.
+
+Na první pohled by se mohlo jednat o středověký [[lékopis]]. Jiné tvrzení hovoří pro soupis zakázaných rostlin pozdního [[středověk]]u.<ref>{{Citace elektronického periodika
+ | příjmení = Hoskovec
+ | jméno = Ladislav
+ | titul = Tajemství Voynichova rukopisu definitivně odhaleno!
+ | periodikum = botany.cz
+ | vydavatel = 
+ | url = http://botany.cz/cs/tajemstvi-voynichova-rukopisu-definitivne-odhaleno/
+ | datum vydání = 2013-04-01
+ | datum přístupu = 2016-09-08
+}}</ref>
+
+První část je zcela nepochybně [[herbář]], ale jen několik rostlin může být zcela určitě identifikováno. Brumbaugh věřil, že jedna z ilustrací zobrazuje [[Slunečnice|slunečnici]], tedy rostlinu, vyskytující se v [[Amerika|Americe]], která tehdy ještě nebyla známa. Měřítko udávající velikost kresby však není jasné, stejně tak může jít o [[Kopretina bílá|kopretinu]], [[heřmánek pravý|heřmánek]] či téměř jakoukoli jinou rostlinu z čeledi [[Hvězdnicovité|hvězdnicovitých]]. Tato biologická tematika by sice mohla souviset s [[alchymie|alchymistickým]] obsahem, ovšem alchymistické knihy obvykle obsahují speciální symboly a určitý tradiční okruh obrazců, které se ve Voynichově manuskriptu nevyskytují.
+
+Expert na [[herbář]]e [[Sergio Toresella]] tvrdí, že šlo o tzv. alchymistický herbář – knihu, kterou užívali šarlatáni k oklamání zákazníků, aby působili dojmem odborníka. Tyto herbáře ale většinou byly psány obvyklým jazykem (zpravidla [[italština|italsky]]) a běžnou abecedou, šlo by tedy o alchymistický herbář silně netypický.
+
+Je také možné, že by šlo o astronomický či astrologický text či kombinaci, jakýsi sborník [[traktát]]ů z různých oborů (o čemž svědčí široký okruh témat ilustrací).
+
+== Jazyk manuskriptu ==
+[[Soubor:Voynich manuscript excerpt.svg|náhled|Tajemné písmo rukopisu]]
+
+Téměř stejné množství teorií je o jazyku, jímž je text napsán. Mnoho teorií tvrdí, že jde o [[Falzum (diplomatika)|falzum]] bez obsahu a smyslu.
+
+Kryptografové americké [[Národní bezpečnostní agentura|NSA]], pracující s rukopisem v padesátých letech, se přikláněli k názoru, že jde o složitou [[šifra|šifru]], využívající [[substituční šifra|polyalfabetickou substituční šifru]], které byly v té době oblíbené. Krom toho [[Roger Bacon]], jeden z možných autorů manuskriptu, byl odborníkem na šifry. V předpokládané době napsání byl mezi evropskými vzdělanci o šifry mimořádný zájem. Proti této teorii hovoří fakt, že manuskript dodržuje [[Zipfův zákon]],<ref>{{Citace elektronického periodika
+ | příjmení = Lázňovský
+ | jméno = Matouš
+ | titul = Nejzáhadnější rukopis světa údajně dává smysl. Luštění už trvá století
+ | periodikum = iDNES.cz
+ | vydavatel = 
+ | url = http://technet.idnes.cz/vojnicuv-rukopis-0z7-/veda.aspx?c=A130701_171454_veda_mla
+ | datum vydání = 2013-07-03
+ | datum přístupu = 2016-09-08
+}}</ref> což u většiny šifer není možné.
+
+[[James Finn]] v knize ''Pandora's Hope'' ([[2004]]) tvrdí, že jde o vizuálně zakódovanou [[hebrejština|hebrejštinu]]. Jakmile jednou, podle této teorie, bude manuskript přesně přepsán s použitím tzv. [[European Voynich Alphabet]], tedy evropské Voynichovy abecedy, bude možno mnoho slov číst jako hebrejštinu. Tomu odpovídá i nález, který udělala [[umělá inteligence]] mezi 400 jazyky a zjistila největší podobnost s hebrejštinou.<ref>https://phys.org/news/2018-01-ai-uncover-mystery-voynich-manuscript.html – Using AI to uncover the mystery of Voynich manuscript</ref>
+
+Jeden z prvních pokusů o rozluštění rukopisu z roku [[1921]], vedený Williamem Newboldem z [[Pensylvánská univerzita|Pensylvánské univerzity]], tvrdí, že viditelný text je sám o sobě nesmyslný, ale smysl mu dodávají při zvětšení patrné drobné značky, založené na starobylém řeckém [[těsnopis]]u.
+
+Další teorií je, že manuskript je zaznamenán pomocí [[steganografie]], tj. text je nesmyslný sám o sobě, byť význam nesou určité detaily (například druhé písmeno každého slova, počet písmen v řádku a podobně). Některé teorie naznačují, že by se mohlo jednat o [[Cardanova mřížka|Cardanovu mřížku]].
+
+Jazykovědec [[Jacques Guy]] tvrdí, že Voynichův manuskript je psán exotickým, avšak přirozeným jazykem, ovšem umělou abecedou. Slovní struktura je dle něj podobná [[sinotibetské jazyky|sinotibetským jazykům]], [[austroasijské jazyky|austroasijským jazykům]] a [[Tajské jazyky|tajským jazykům]].
+
+Teorie o tom, že jde o živý orientální jazyk, zapisovaný novým písmem, je poměrně pravděpodobná. Tehdejší cestovatelé (zejména [[misie|misionáři]]) cestující do [[Asie]] totiž považovali tamní písma za příliš složitá, což vedlo k tomu, že se mnohdy pokoušeli vytvořit pro daný jazyk nové, fonetické písmo, většinou založené na [[latinka|latince]], byť to není pravidlem. Autorem by pak mohl být evropský misionář žijící v Asii (což by mohlo souviset s tím, že text byl dlouhou dobu v držení jezuitského řádu, který se misií hojně zúčastňoval) či naopak v Evropě žijící Asiat, vychovaný nějakou misií. Hlavním argumentem pro tuto teorii jsou statistické výzkumy textu (zjevná absence některých jevů typických pro evropské jazyky, jako jsou [[Člen (mluvnice)|členy]], dále výsledky statistických výzkumů vykazují značnou podobnost s obdobnými výsledky na [[čínština|čínštině]]). Dále pro tuto teorii mohou mluvit dva velké červené symboly na titulní straně (podobný zvyk existoval v [[Čína|Číně]]) a některé astronomické obrazce, které údajně obsahují prvky typické pro [[čínský kalendář]].
+
+V roce [[2003]] oznámil [[Zbigniew Banasik]], že text je psán [[Mandžuština|mandžusky]] a navrhl přepis titulní strany do latinky s překladem mandžuských slov do [[angličtina|angličtiny]]. Jeho doslovný překlad není příliš srozumitelný, avšak zdá se, že jde o prolog a začátek jakéhosi lékařského receptáře.
+
+Další teorie hovoří o možné [[glosolálie|glosolálii]] (tedy mluvení či psaní nesrozumitelným jazykem), kresbě provedené [[spiritismus|spiritistickým]] médiem (stává se, že médium napíše text v neznámém písmu).
+
+[[Leo Levitov]] tvrdí, že jde o [[umělý jazyk]], vzniklý kombinací staré [[vlámština|vlámštiny]], staré [[francouzština|francouzštiny]] a [[němčina|staré hornoněmčiny]]. Jde dle něj o [[liturgie|liturgickou]] příručku sekty [[Kataři|albigenských]].
+
+Švýcarský skladatel [[Hanspeter Kyburz]] četl Voynichův manuskript jako [[hudba|hudební]] záznam a založil na něm jedno ze svých hudebních děl.
+
+Roku [[2014]] profesor [[Stephen Bax]]<ref>{{Citace elektronického periodika
+ | příjmení = 
+ | jméno = 
+ | titul = Podařilo se rozluštit prvních pár slov 600 let starého tajuplného rukopisu
+ | url = https://www.novinky.cz/veda-skoly/328367-podarilo-se-rozlustit-prvnich-par-slov-600-let-stareho-tajuplneho-rukopisu.html
+ | periodikum = Novinky.cz
+ | odkaz na periodikum = Novinky.cz
+ | vydavatel = Borgis
+ | datum vydání = 
+ | datum přístupu = 2016-09-08
+ | jazyk = cs-CZ
+}}</ref> pravděpodobně dekódoval 14<ref>{{Citace elektronické monografie
+ | příjmení = Škopek
+ | jméno = Pavel
+ | titul = Vojničův rukopis poodhalil svá tajemství
+ | url = http://21stoleti.cz/2014/02/21/vojnicuv-rukopis-poodhalil-sva-tajemstvi/
+ | vydavatel = 21stoleti.cz
+ | místo = 
+ | datum vydání = 
+ | datum přístupu = 2016-09-08
+}}</ref> symbolů písma (přepis: k, y, d, r, m, n, sh, s, o, a, in, iin, e, ee).<ref>http://stephenbax.net/wp-content/uploads/2014/01/Voynich-a-provisional-partial-decoding-BAX.pdf – A proposed partial decoding of the Voynich script</ref>
+
+Roku 2014 se objevila teorie Arthura Tuckera a Rexforda Talberta, kteří opírají svoje tvrzení o [[Aztékové|Aztéky]] a jazyk [[nahuatl]].<ref>{{Citace elektronické monografie
+ | příjmení = Drahný
+ | jméno = Stanislav
+ | titul = Nová teorie o původu záhadné knihy: Vytvořili Vojničův rukopis Aztékové?
+ | url = http://www.reflex.cz/clanek/veda/54545/nova-teorie-o-puvodu-zahadne-knihy-vytvorili-vojnicuv-rukopis-aztekove.html
+ | vydavatel = Reflex.cz
+ | místo = 
+ | datum vydání = 
+ | datum přístupu = 2016-09-08
+}}</ref>
+
+Na konci léta [[2016]] přišla se smělým prohlášením o částečném rozluštění textu Češka z Nové Paky [[Irena Hanzíková]].<ref>{{Citace elektronického periodika
+ | příjmení = Cinger
+ | jméno = František
+ | titul = Irena Hanzíková prý rozluštila stránky nejzáhadnější knihy světa
+ | url = https://www.novinky.cz/kultura/414072-irena-hanzikova-pry-rozlustila-stranky-nejzahadnejsi-knihy-sveta.html
+ | periodikum = Novinky.cz
+ | odkaz na periodikum = Novinky.cz
+ | vydavatel = Borgis
+ | datum vydání = 
+ | datum přístupu = 2016-09-08
+ | jazyk = cs-CZ
+}}</ref> Rukopis sama označuje jako „knihu života“. Všechny stránky, které se jí údajně podařilo přeložit (konkrétně se má jednat o stránky od 16 r do 49 v), už byly dokonce opatřeny notářským zápisem. Podle Hanzíkové je text napsán [[Staročeština|staročeštinou]] a šifra, kterou je zakódován, se průběžně mění. Konkrétní postup dekódování však odmítá prozradit, jako důkaz překladu zveřejňuje jen úryvky, např. začátek jedné věty ze strany 49: „Vedle cti doutná zlomyslnost, prospěch má sestru zradu, cílem je poznat svět, přesto svítit do tmy...“ V červnu 2017 pak po přeložení už zhruba třetiny textu přišla s tvrzením, že autorem rukopisu je moravský šlechtic [[Jiří III. z Lichtenštejna]], původem z [[Mikulov]]a. Ten žil v letech 1360 až 1419, v roce 1390 se stal biskupem ve městě [[Trento|Tridentu]].<ref>{{Citace elektronického periodika
+ | příjmení = Cinger
+ | jméno = František
+ | titul = Autorem Voynichova rukopisu psaného neznámým jazykem je Jiří III. z Lichtenštejna
+ | url = https://www.novinky.cz/kultura/440892-autorem-voynichova-rukopisu-psaneho-neznamym-jazykem-je-jiri-iii-z-lichtenstejna.html
+ | periodikum = Novinky.cz
+ | odkaz na periodikum = Novinky.cz
+ | vydavatel = Borgis
+ | datum vydání = 
+ | datum přístupu = 2017-06-18
+ | jazyk = cs-CZ
+}}</ref>
+
+== Odkazy ==
+=== Reference ===
+<references />
+
+=== Externí odkazy ===
+* {{Commonscat}}
+* [http://www.cadpress.sk/voynich.htm Voynichův rukopis – kompletní vydání s úvodní studií v češtině]
+* [https://web.archive.org/web/20110812100319/http://beinecke.library.yale.edu/digitallibrary/voynich.html Voynichův manuskript]
+* [http://voynichcentral.com/ Voynich Central]
+* [http://www.voynich.nu/index.html Velmi obsáhlé stránky o Voynichově manuskriptu]
+* [http://www.iliteratura.cz/Clanek/28321/karpenko-vladimir-purs-ivo-eds-alchymie-a-rudolf-ii Voynichův rukopis v rudolfínské Praze]
+* [http://www.youtube.com/watch?v=JgALlSPlZC8 The Book That Can't Be Read]
+* [http://archive.org/stream/TheVoynichManuscript/Voynich_Manuscript#page/n1/mode/2up Kompletní scan Voynichova rukopisu]
+* [http://zlatodej.blog.cz/rubrika/voynichuv-rukopis-voynich-manuscript-deciphered Blog člověka, který se domnívá, že Voynichův rukopis rozluštil] {{Wayback|url=http://zlatodej.blog.cz/rubrika/voynichuv-rukopis-voynich-manuscript-deciphered |date=20160829073310 }}
+* [https://ed.ted.com/lessons/the-world-s-most-mysterious-book-stephen-bax The world’s most mysterious book – Stephen Bax] – video o knize {{en}}
+* [https://www.voynichuvrukopis.cz/uvod Stránky o Voynichově rukopisu od Ireny Hanzíkové] {{Wayback|url=https://www.voynichuvrukopis.cz/uvod |date=20200329080255 }}
+{{Autoritní data}}
+
+{{Portály|Literatura}}
+
+[[Kategorie:Kryptografie]]
+[[Kategorie:Rukopisy]]
+[[Kategorie:Nerozluštěná písma]]
+[[Kategorie:Knihy z 15. století]]

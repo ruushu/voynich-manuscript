@@ -1,0 +1,2292 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 164905,
+        "ns": 0,
+        "title": "Voynichin käsikirjoitus",
+        "revisions": [
+          {
+            "revid": 23079083,
+            "parentid": 20725100,
+            "user": "Ipr1Bot",
+            "timestamp": "2025-02-28T20:38:40Z",
+            "size": 34909,
+            "comment": "Muutetaan taikalinkki ISBN-mallineelle"
+          },
+          {
+            "revid": 20725100,
+            "parentid": 20690841,
+            "user": "Arla",
+            "timestamp": "2022-08-18T12:58:44Z",
+            "size": 34905,
+            "comment": "w, yl. wikiluokitus"
+          },
+          {
+            "revid": 20690841,
+            "parentid": 20688968,
+            "user": "Miihkali",
+            "timestamp": "2022-08-05T09:11:53Z",
+            "size": 34956,
+            "comment": "/* Sivujärjestys */ Kh."
+          },
+          {
+            "revid": 20688968,
+            "parentid": 20635262,
+            "user": "Valiviivaton",
+            "timestamp": "2022-08-04T11:26:26Z",
+            "size": 34963,
+            "comment": ""
+          },
+          {
+            "revid": 20635262,
+            "parentid": 20262189,
+            "user": "Thi",
+            "timestamp": "2022-07-24T20:10:14Z",
+            "size": 34962,
+            "comment": "fix"
+          },
+          {
+            "revid": 20262189,
+            "parentid": 20240346,
+            "user": "PtG",
+            "timestamp": "2022-01-28T20:29:02Z",
+            "size": 35150,
+            "comment": "hyvä"
+          },
+          {
+            "revid": 20240346,
+            "parentid": 20240261,
+            "user": "Miihkali",
+            "timestamp": "2022-01-18T10:08:37Z",
+            "size": 35159,
+            "comment": "/* Huijaus */ Lisäys."
+          },
+          {
+            "revid": 20240261,
+            "parentid": 20209843,
+            "user": "Miihkali",
+            "timestamp": "2022-01-18T09:30:29Z",
+            "size": 35074,
+            "comment": "Kh, laaj."
+          },
+          {
+            "revid": 20209843,
+            "parentid": 20209829,
+            "user": "Toivo ja Toivo",
+            "timestamp": "2022-01-04T10:02:15Z",
+            "size": 34559,
+            "comment": "/* Tunnetut omistajat */ kh, vuosiluku"
+          },
+          {
+            "revid": 20209829,
+            "parentid": 20208589,
+            "user": "Toivo ja Toivo",
+            "timestamp": "2022-01-04T09:57:09Z",
+            "size": 34547,
+            "comment": "/* Tunnetut omistajat */ Minulla on tällainen versio"
+          },
+          {
+            "revid": 20208589,
+            "parentid": 20207695,
+            "user": "Miihkali",
+            "timestamp": "2022-01-03T18:29:29Z",
+            "size": 34378,
+            "comment": "/* Kääntäminen */ Väliotsikointia."
+          },
+          {
+            "revid": 20207695,
+            "parentid": 20206338,
+            "user": "Miihkali",
+            "timestamp": "2022-01-03T11:51:30Z",
+            "size": 34355,
+            "comment": "/* Kuvaus kirjasta */ Järjestys."
+          },
+          {
+            "revid": 20206338,
+            "parentid": 20206336,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T19:08:53Z",
+            "size": 34362,
+            "comment": "Visuaalisen muokkaimen lisäämät nowiki-tägit pois."
+          },
+          {
+            "revid": 20206336,
+            "parentid": 20206209,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T19:08:24Z",
+            "size": 34379,
+            "comment": "Laaj."
+          },
+          {
+            "revid": 20206209,
+            "parentid": 20206182,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:54:32Z",
+            "size": 30080,
+            "comment": "/* Kääntäminen */ Laaj."
+          },
+          {
+            "revid": 20206182,
+            "parentid": 20206166,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:35:12Z",
+            "size": 29767,
+            "comment": "/* Tuntematon kirjoitus */ Translitteraatio ja aakkoset."
+          },
+          {
+            "revid": 20206166,
+            "parentid": 20206162,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:21:49Z",
+            "size": 28825,
+            "comment": "/* Tekijä */ Järjestys."
+          },
+          {
+            "revid": 20206162,
+            "parentid": 20206160,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:20:57Z",
+            "size": 28846,
+            "comment": "/* Tekijä */ Kh."
+          },
+          {
+            "revid": 20206160,
+            "parentid": 20206154,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:20:12Z",
+            "size": 28847,
+            "comment": "/* Kääntäminen */ Ororor."
+          },
+          {
+            "revid": 20206154,
+            "parentid": 20206142,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:11:20Z",
+            "size": 28233,
+            "comment": "Johdannon parantelua."
+          },
+          {
+            "revid": 20206142,
+            "parentid": 20206116,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T17:05:01Z",
+            "size": 28156,
+            "comment": "Johdannon korjailua."
+          },
+          {
+            "revid": 20206116,
+            "parentid": 20206110,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:45:19Z",
+            "size": 26655,
+            "comment": "/* Syntyvaiheet */ Kh."
+          },
+          {
+            "revid": 20206110,
+            "parentid": 20206108,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:43:28Z",
+            "size": 26604,
+            "comment": "/* Aikajana */ Täsm."
+          },
+          {
+            "revid": 20206108,
+            "parentid": 20206100,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:42:32Z",
+            "size": 26594,
+            "comment": "/* Tunnetut omistajat */ Lisäys."
+          },
+          {
+            "revid": 20206100,
+            "parentid": 20206096,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:37:18Z",
+            "size": 26626,
+            "comment": "/* Ajoitus */ Järjestys."
+          },
+          {
+            "revid": 20206096,
+            "parentid": 20206092,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:35:08Z",
+            "size": 26625,
+            "comment": "/* Syntyvaiheet */ Kh."
+          },
+          {
+            "revid": 20206092,
+            "parentid": 20206091,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:33:51Z",
+            "size": 26636,
+            "comment": "/* Sivujärjestys */ Kh."
+          },
+          {
+            "revid": 20206091,
+            "parentid": 20206082,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:33:38Z",
+            "size": 26646,
+            "comment": "/* Sivujärjestys */ Täsm."
+          },
+          {
+            "revid": 20206082,
+            "parentid": 20205984,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T16:27:44Z",
+            "size": 26633,
+            "comment": "Laajennettu."
+          },
+          {
+            "revid": 20205984,
+            "parentid": 20205807,
+            "user": "4shadoww",
+            "timestamp": "2022-01-02T15:32:58Z",
+            "size": 16062,
+            "comment": "/* Kuvaus kirjasta */"
+          },
+          {
+            "revid": 20205807,
+            "parentid": 20205804,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T14:18:51Z",
+            "size": 16069,
+            "comment": "/* Kuvaus kirjasta */ Sivumäärästä on erimielisyyttä."
+          },
+          {
+            "revid": 20205804,
+            "parentid": 20205797,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T14:15:38Z",
+            "size": 16063,
+            "comment": "/* Tutkimus */ Kh."
+          },
+          {
+            "revid": 20205797,
+            "parentid": 20205790,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T14:12:11Z",
+            "size": 16022,
+            "comment": "/* Käsikirjoituksen vaiheet */ Kh, täsm."
+          },
+          {
+            "revid": 20205790,
+            "parentid": 20205780,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T14:07:19Z",
+            "size": 16011,
+            "comment": "/* Kuvaus kirjasta */ Toistoa pois."
+          },
+          {
+            "revid": 20205780,
+            "parentid": 20204180,
+            "user": "Miihkali",
+            "timestamp": "2022-01-02T14:01:22Z",
+            "size": 16014,
+            "comment": "Kh."
+          },
+          {
+            "revid": 20204180,
+            "parentid": 20204178,
+            "user": "Miihkali",
+            "timestamp": "2022-01-01T19:20:58Z",
+            "size": 16023,
+            "comment": "/* Tutkimus */ Kh."
+          },
+          {
+            "revid": 20204178,
+            "parentid": 20204032,
+            "user": "Miihkali",
+            "timestamp": "2022-01-01T19:20:29Z",
+            "size": 16019,
+            "comment": "Laaj."
+          },
+          {
+            "revid": 20204032,
+            "parentid": 20203429,
+            "user": "Miihkali",
+            "timestamp": "2022-01-01T18:04:45Z",
+            "size": 9714,
+            "comment": "Laaj."
+          },
+          {
+            "revid": 20203429,
+            "parentid": 20201272,
+            "user": "PtG",
+            "timestamp": "2022-01-01T13:18:54Z",
+            "size": 8138,
+            "comment": "kh + w"
+          },
+          {
+            "revid": 20201272,
+            "parentid": 20201245,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T10:09:05Z",
+            "size": 8096,
+            "comment": "Kh."
+          },
+          {
+            "revid": 20201245,
+            "parentid": 20201244,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:52:24Z",
+            "size": 8094,
+            "comment": "Järjestys."
+          },
+          {
+            "revid": 20201244,
+            "parentid": 20201236,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:51:45Z",
+            "size": 8092,
+            "comment": "Typo."
+          },
+          {
+            "revid": 20201236,
+            "parentid": 20201227,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:48:55Z",
+            "size": 8093,
+            "comment": "Kh, johdannon korjaus."
+          },
+          {
+            "revid": 20201227,
+            "parentid": 20201223,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:46:19Z",
+            "size": 8009,
+            "comment": "+1 Johdanto."
+          },
+          {
+            "revid": 20201223,
+            "parentid": 20201213,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:44:52Z",
+            "size": 7917,
+            "comment": "{{Laatuarviointi}}"
+          },
+          {
+            "revid": 20201213,
+            "parentid": 20201140,
+            "user": "Miihkali",
+            "timestamp": "2021-12-31T09:40:36Z",
+            "size": 7888,
+            "comment": "Lähteetön tieto pois."
+          },
+          {
+            "revid": 20201140,
+            "parentid": 18522414,
+            "user": "Kekkone",
+            "timestamp": "2021-12-31T08:41:15Z",
+            "size": 27960,
+            "comment": "neutraalimmaksi"
+          },
+          {
+            "revid": 18522414,
+            "parentid": 18522409,
+            "user": "Linkkerpar",
+            "timestamp": "2019-11-08T00:55:38Z",
+            "size": 28068,
+            "comment": "Kuvarivissä \"thumb\" ja \"pienoiskuva\", toinen pois turhana."
+          },
+          {
+            "revid": 18522409,
+            "parentid": 18519384,
+            "user": "Linkkerpar",
+            "timestamp": "2019-11-08T00:46:49Z",
+            "size": 28074,
+            "comment": "Kuvakoorin korjaus, joidenkin risojen linkkien päivys webarchivesta, viitemallineita, en-wiki linkin poisto tekstistä ja muuta viilausta."
+          },
+          {
+            "revid": 18519384,
+            "parentid": 17438215,
+            "user": "131.228.2.20",
+            "anon": true,
+            "timestamp": "2019-11-06T12:55:47Z",
+            "size": 27598,
+            "comment": "kh"
+          },
+          {
+            "revid": 17438215,
+            "parentid": 16874079,
+            "user": "JouniJokela",
+            "timestamp": "2018-07-15T18:50:31Z",
+            "size": 27619,
+            "comment": "/* Kirjoittaja */"
+          },
+          {
+            "revid": 16874079,
+            "parentid": 16826144,
+            "user": "Huhdanjo",
+            "timestamp": "2017-11-04T06:58:29Z",
+            "size": 26294,
+            "comment": "/* Käsikirjoituksen vaiheet */ täsmennys paikkakuntaan"
+          },
+          {
+            "revid": 16826144,
+            "parentid": 16826140,
+            "user": "Kotivalo",
+            "timestamp": "2017-10-12T14:28:36Z",
+            "size": 26286,
+            "comment": "/* Kirjan kuvitus */ w"
+          },
+          {
+            "revid": 16826140,
+            "parentid": 16378471,
+            "user": "Kotivalo",
+            "timestamp": "2017-10-12T14:26:57Z",
+            "size": 26259,
+            "comment": "/* Astrologinen kasvio */ w"
+          },
+          {
+            "revid": 16378471,
+            "parentid": 15911661,
+            "user": "Toveri",
+            "timestamp": "2017-03-28T10:42:47Z",
+            "size": 26215,
+            "comment": "Arabialainen kirjaimisto"
+          },
+          {
+            "revid": 15911661,
+            "parentid": 15911368,
+            "user": "Mwåc8m",
+            "timestamp": "2016-08-26T06:19:40Z",
+            "size": 26213,
+            "comment": "kh ja turhien tyhjien rivien poistoa"
+          },
+          {
+            "revid": 15911368,
+            "parentid": 15911366,
+            "user": "El Rayno",
+            "timestamp": "2016-08-25T21:43:40Z",
+            "size": 26525,
+            "comment": "/* Alkemia */"
+          },
+          {
+            "revid": 15911366,
+            "parentid": 15911362,
+            "user": "El Rayno",
+            "timestamp": "2016-08-25T21:41:47Z",
+            "size": 26526,
+            "comment": "/* Auringonkukat */ - > –"
+          },
+          {
+            "revid": 15911362,
+            "parentid": 15903359,
+            "user": "El Rayno",
+            "timestamp": "2016-08-25T21:37:15Z",
+            "size": 26525,
+            "comment": "/* Jan Marci */ minor fixes"
+          },
+          {
+            "revid": 15903359,
+            "parentid": 15903355,
+            "user": "El Rayno",
+            "timestamp": "2016-08-22T13:37:11Z",
+            "size": 26519,
+            "comment": "minorfix: viite"
+          },
+          {
+            "revid": 15903355,
+            "parentid": 15903334,
+            "user": "El Rayno",
+            "timestamp": "2016-08-22T13:35:06Z",
+            "size": 26523,
+            "comment": "Uusi näköispainos tulossa, Yale antoi luvan 2016."
+          },
+          {
+            "revid": 15903334,
+            "parentid": 15903284,
+            "user": "El Rayno",
+            "timestamp": "2016-08-22T13:25:44Z",
+            "size": 25918,
+            "comment": "/* Aiheesta muualla */ Voynichin käsikirjoitus verkossa"
+          },
+          {
+            "revid": 15903284,
+            "parentid": 15436217,
+            "user": "El Rayno",
+            "timestamp": "2016-08-22T13:16:29Z",
+            "size": 25818,
+            "comment": "Kielenhuoltoa."
+          },
+          {
+            "revid": 15436217,
+            "parentid": 15436203,
+            "user": "Mwåc8m",
+            "timestamp": "2016-01-05T02:14:35Z",
+            "size": 25862,
+            "comment": ""
+          },
+          {
+            "revid": 15436203,
+            "parentid": 15436202,
+            "user": "88.115.216.63",
+            "anon": true,
+            "timestamp": "2016-01-05T01:58:29Z",
+            "size": 25877,
+            "comment": "/* Kirjan kuvitus */"
+          },
+          {
+            "revid": 15436202,
+            "parentid": 14817409,
+            "user": "88.115.216.63",
+            "anon": true,
+            "timestamp": "2016-01-05T01:58:09Z",
+            "size": 25876,
+            "comment": "/* Kirjan kuvitus */"
+          },
+          {
+            "revid": 14817409,
+            "parentid": 14650186,
+            "user": "K9re11",
+            "timestamp": "2015-04-09T08:58:08Z",
+            "size": 25874,
+            "comment": "/* Kirjoitus */"
+          },
+          {
+            "revid": 14650186,
+            "parentid": 14558139,
+            "user": "ZacheBot",
+            "timestamp": "2015-02-04T07:33:05Z",
+            "size": 25871,
+            "comment": "Botti lisäsi luokkaan [[:Category:Seulonnan_keskeiset_artikkelit|Seulonnan_keskeiset_artikkelit]]"
+          },
+          {
+            "revid": 14558139,
+            "parentid": 14482704,
+            "user": "Palosirkka",
+            "timestamp": "2015-01-04T16:00:27Z",
+            "size": 25829,
+            "comment": "Link FA Wikidataan"
+          },
+          {
+            "revid": 14482704,
+            "parentid": 14290432,
+            "user": "88.195.251.106",
+            "anon": true,
+            "timestamp": "2014-12-01T04:49:29Z",
+            "size": 25868,
+            "comment": "/* Roger Bacon */"
+          },
+          {
+            "revid": 14290432,
+            "parentid": 14280966,
+            "user": "Dexbot",
+            "timestamp": "2014-09-09T02:13:38Z",
+            "size": 25891,
+            "comment": "Removing Link GA template ([[d:Wikidata:Development plan#Badges|handled by wikidata]])"
+          },
+          {
+            "revid": 14280966,
+            "parentid": 13404321,
+            "user": "Dexbot",
+            "timestamp": "2014-09-08T15:16:40Z",
+            "size": 25906,
+            "comment": "Removing Link FA template ([[d:Wikidata:Development plan#Badges|handled by wikidata]])"
+          },
+          {
+            "revid": 13404321,
+            "parentid": 13404316,
+            "user": "88.192.17.153",
+            "anon": true,
+            "timestamp": "2013-07-21T09:56:33Z",
+            "size": 25969,
+            "comment": ""
+          },
+          {
+            "revid": 13404316,
+            "parentid": 13272821,
+            "user": "88.192.17.153",
+            "anon": true,
+            "timestamp": "2013-07-21T09:54:32Z",
+            "size": 26089,
+            "comment": ""
+          },
+          {
+            "revid": 13272821,
+            "parentid": 12844172,
+            "user": "SilvonenBot",
+            "timestamp": "2013-05-22T04:36:06Z",
+            "size": 26027,
+            "comment": "Botti: [[es:Manuscrito Voynich]] on entinen suositeltu artikkeli"
+          },
+          {
+            "revid": 12844172,
+            "parentid": 12651060,
+            "user": "Addbot",
+            "timestamp": "2013-03-10T13:57:43Z",
+            "size": 26041,
+            "comment": "[[Käyttäjä:Addbot|Botti]] poisti 45 [[Wikipedia:Wikidata|Wikidatan]] sivulle [[d:q179492]] siirrettyä kielilinkkiä"
+          },
+          {
+            "revid": 12651060,
+            "parentid": 12291615,
+            "user": "YFdyh-bot",
+            "timestamp": "2013-02-02T11:18:08Z",
+            "size": 27426,
+            "comment": "r2.7.3) (Botti lisäsi: [[kk:Войнич қолжазбасы]]"
+          },
+          {
+            "revid": 12291615,
+            "parentid": 12117118,
+            "user": "MerlIwBot",
+            "timestamp": "2012-11-02T01:00:32Z",
+            "size": 27385,
+            "comment": "Botti lisäsi: [[hy:Վոյնիչի ձեռագիր]]"
+          },
+          {
+            "revid": 12117118,
+            "parentid": 11857339,
+            "user": "MerlIwBot",
+            "timestamp": "2012-09-15T11:56:16Z",
+            "size": 27348,
+            "comment": "Botti lisäsi: [[vep:Voiničan käzikirjutuz]]"
+          },
+          {
+            "revid": 11857339,
+            "parentid": 11574896,
+            "user": "89.27.36.41",
+            "anon": true,
+            "timestamp": "2012-07-11T05:28:30Z",
+            "size": 27316,
+            "comment": "/* Roger Bacon */ en.wikissä sitaatti ko. henkilöltä: \"On this point I suspend judgement\""
+          },
+          {
+            "revid": 11574896,
+            "parentid": 11129637,
+            "user": "Dinamik-bot",
+            "timestamp": "2012-05-02T16:04:19Z",
+            "size": 27326,
+            "comment": "r2.6.5) (Botti lisäsi: [[bn:ভয়নেচ পাণ্ডুলিপি]]"
+          },
+          {
+            "revid": 11129637,
+            "parentid": 11127748,
+            "user": "WikitanvirBot",
+            "timestamp": "2012-01-09T23:40:32Z",
+            "size": 27269,
+            "comment": "r2.7.1) (Botti muokkasi: [[az:Voyniç əlyazması]]"
+          },
+          {
+            "revid": 11127748,
+            "parentid": 10971292,
+            "user": "Luckas-bot",
+            "timestamp": "2012-01-09T14:15:08Z",
+            "size": 27268,
+            "comment": "r2.7.1) (Botti lisäsi: [[az:Voynic əlyazması]]"
+          },
+          {
+            "revid": 10971292,
+            "parentid": 10859614,
+            "user": "Luckas-bot",
+            "timestamp": "2011-11-29T14:53:13Z",
+            "size": 27242,
+            "comment": "r2.7.1) (Botti lisäsi: [[ms:Manuskrip Voynich]]"
+          },
+          {
+            "revid": 10859614,
+            "parentid": 10852674,
+            "user": "Abc10",
+            "timestamp": "2011-10-29T19:58:44Z",
+            "size": 27217,
+            "comment": "/* Katso myös */"
+          },
+          {
+            "revid": 10852674,
+            "parentid": 10568559,
+            "user": "ChuispastonBot",
+            "timestamp": "2011-10-27T23:56:44Z",
+            "size": 27203,
+            "comment": "r2.7.1) (Botti lisäsi: [[simple:Voynich manuscript]]"
+          },
+          {
+            "revid": 10568559,
+            "parentid": 10236845,
+            "user": "Luckas-bot",
+            "timestamp": "2011-08-19T11:20:42Z",
+            "size": 27173,
+            "comment": "r2.7.1) (Botti lisäsi: [[ku:Destnivîsara Voynich]]"
+          },
+          {
+            "revid": 10236845,
+            "parentid": 10015613,
+            "user": "Alcedo-fi",
+            "timestamp": "2011-05-29T01:39:51Z",
+            "size": 27144,
+            "comment": "päivitys: uusi radiohiiliajoitus +lähde, ei lähteetön"
+          },
+          {
+            "revid": 10015613,
+            "parentid": 9245854,
+            "user": "MystBot",
+            "timestamp": "2011-04-05T14:48:32Z",
+            "size": 26240,
+            "comment": "r2.7.1) (Botti muokkasi: [[th:ข้อเขียนวอยนิช]]"
+          },
+          {
+            "revid": 9245854,
+            "parentid": 9245198,
+            "user": "Anr",
+            "timestamp": "2010-10-26T12:02:36Z",
+            "size": 26240,
+            "comment": "rv. lähteetön lisäys, googlella ei löytynyt tuon nimisestä henkilöstä mitään tähän liittyvää"
+          },
+          {
+            "revid": 9245198,
+            "parentid": 9087345,
+            "user": "87.93.99.30",
+            "anon": true,
+            "timestamp": "2010-10-26T09:11:47Z",
+            "size": 26676,
+            "comment": "/* Kirjoittaja */"
+          },
+          {
+            "revid": 9087345,
+            "parentid": 9041075,
+            "user": "ArthurBot",
+            "timestamp": "2010-09-22T12:55:02Z",
+            "size": 26240,
+            "comment": "Botti lisäsi: [[uk:Рукопис Войнича]]"
+          },
+          {
+            "revid": 9041075,
+            "parentid": 8749876,
+            "user": "CommonsDelinker",
+            "timestamp": "2010-09-12T21:29:53Z",
+            "size": 26203,
+            "comment": "Botti korvasi tiedoston F75r.jpg tiedostolla Voynich_Manuscript_(135).jpg. Korvaamista pyysi käyttäjä [[:commons:User:Túrelio|Túrelio]]. Syy: exact or scaled-down duplicate."
+          },
+          {
+            "revid": 8749876,
+            "parentid": 8749749,
+            "user": "LucienBOT",
+            "timestamp": "2010-07-10T12:09:59Z",
+            "size": 26183,
+            "comment": "Botti lisäsi: [[gl:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 8749749,
+            "parentid": 8748262,
+            "user": "89.132.168.209",
+            "anon": true,
+            "timestamp": "2010-07-10T11:34:00Z",
+            "size": 26157,
+            "comment": "it was a false link, of course"
+          },
+          {
+            "revid": 8748262,
+            "parentid": 8748260,
+            "user": "Luckas-bot",
+            "timestamp": "2010-07-09T22:57:03Z",
+            "size": 26230,
+            "comment": "Botti lisäsi: [[gl:Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz]]"
+          },
+          {
+            "revid": 8748260,
+            "parentid": 8604132,
+            "user": "Luckas-bot",
+            "timestamp": "2010-07-09T22:55:35Z",
+            "size": 26183,
+            "comment": "Botti lisäsi: [[gl:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 8604132,
+            "parentid": 8571076,
+            "user": "SilvonenBot",
+            "timestamp": "2010-06-08T07:27:09Z",
+            "size": 26156,
+            "comment": "Botti: [[hu:Voynich-kézirat]] on suositeltu artikkeli"
+          },
+          {
+            "revid": 8571076,
+            "parentid": 8570328,
+            "user": "VolkovBot",
+            "timestamp": "2010-06-01T18:48:01Z",
+            "size": 26141,
+            "comment": "Botti muokkasi: [[la:Codex Voynich]]"
+          },
+          {
+            "revid": 8570328,
+            "parentid": 8286904,
+            "user": "SieBot",
+            "timestamp": "2010-06-01T16:46:39Z",
+            "size": 26157,
+            "comment": "Botti muokkasi: [[la:Chirographus Vilfridi Voynich]]"
+          },
+          {
+            "revid": 8286904,
+            "parentid": 8072766,
+            "user": "Ashoka",
+            "timestamp": "2010-04-06T14:57:50Z",
+            "size": 26157,
+            "comment": "Ä"
+          },
+          {
+            "revid": 8072766,
+            "parentid": 8070643,
+            "user": "SieBot",
+            "timestamp": "2010-02-23T01:25:34Z",
+            "size": 26128,
+            "comment": "Botti muokkasi: [[lt:Voiničiaus rankraštis]]"
+          },
+          {
+            "revid": 8070643,
+            "parentid": 7315547,
+            "user": "Idioma-bot",
+            "timestamp": "2010-02-22T15:21:28Z",
+            "size": 26128,
+            "comment": "Botti lisäsi: [[lt:Voinyčiaus rankraštis]]"
+          },
+          {
+            "revid": 7315547,
+            "parentid": 7284907,
+            "user": "Xqbot",
+            "timestamp": "2009-09-13T00:52:31Z",
+            "size": 26097,
+            "comment": "Botti muokkasi: [[fa:دست‌نوشته‌های ووینیچ]]"
+          },
+          {
+            "revid": 7284907,
+            "parentid": 7107388,
+            "user": "Amirobot",
+            "timestamp": "2009-09-05T21:28:43Z",
+            "size": 26093,
+            "comment": "Botti  lisäsi: [[fa:دست نوشته‌های وینیش]]"
+          },
+          {
+            "revid": 7107388,
+            "parentid": 7107244,
+            "user": "Ulrika",
+            "timestamp": "2009-07-30T20:14:02Z",
+            "size": 26048,
+            "comment": "otetaan myöhemmin lisätyt arvailut pois, lisätty pari lähdettä jotka löytyivät en.wikipediasta, tämä on siis käännös en.wikin versiosta marraskuu 2006"
+          },
+          {
+            "revid": 7107244,
+            "parentid": 7107226,
+            "user": "101090ABC",
+            "timestamp": "2009-07-30T19:31:45Z",
+            "size": 26233,
+            "comment": "/* Auringonkukat */  {{kenen mukaan}}"
+          },
+          {
+            "revid": 7107226,
+            "parentid": 7024210,
+            "user": "Elo",
+            "timestamp": "2009-07-30T19:25:54Z",
+            "size": 26217,
+            "comment": "kh"
+          },
+          {
+            "revid": 7024210,
+            "parentid": 6761837,
+            "user": "Xqbot",
+            "timestamp": "2009-07-13T10:38:48Z",
+            "size": 26215,
+            "comment": "Botti lisäsi: [[th:ข้อเขียนวอยนิค]]"
+          },
+          {
+            "revid": 6761837,
+            "parentid": 6704515,
+            "user": "ArthurBot",
+            "timestamp": "2009-05-22T03:51:12Z",
+            "size": 26165,
+            "comment": "Botti  muokkasi: [[he:כתב יד וויניץ']]"
+          },
+          {
+            "revid": 6704515,
+            "parentid": 6206857,
+            "user": "SieBot",
+            "timestamp": "2009-05-11T00:04:26Z",
+            "size": 26164,
+            "comment": "Commons -> commonscat"
+          },
+          {
+            "revid": 6206857,
+            "parentid": 6060292,
+            "user": "ArthurBot",
+            "timestamp": "2009-02-01T06:43:11Z",
+            "size": 26170,
+            "comment": "Botti  muokkasi: [[ar:مخطوطة فوينيتش]]"
+          },
+          {
+            "revid": 6060292,
+            "parentid": 5975863,
+            "user": "SilvonenBot",
+            "timestamp": "2009-01-04T06:55:53Z",
+            "size": 26168,
+            "comment": "Botti  lisäsi: [[ar:مخطوطة فوينيخ]]"
+          },
+          {
+            "revid": 5975863,
+            "parentid": 5875262,
+            "user": "Haltiamieli",
+            "timestamp": "2008-12-17T01:32:49Z",
+            "size": 26135,
+            "comment": "eip' ole enää suositeltu enkkuwikissä"
+          },
+          {
+            "revid": 5875262,
+            "parentid": 5872314,
+            "user": "Louperibot",
+            "timestamp": "2008-11-26T14:29:22Z",
+            "size": 26150,
+            "comment": "Botti  muokkasi: [[he:כתב יד וויניך]]"
+          },
+          {
+            "revid": 5872314,
+            "parentid": 5750612,
+            "user": "Sardur",
+            "timestamp": "2008-11-25T23:05:11Z",
+            "size": 26157,
+            "comment": "/* Aiheesta muualla */ label withdrawn"
+          },
+          {
+            "revid": 5750612,
+            "parentid": 5598404,
+            "user": "Zorrobot",
+            "timestamp": "2008-11-02T01:45:09Z",
+            "size": 26172,
+            "comment": "Botti  lisäsi: [[no:Voynich-manuskriptet]]"
+          },
+          {
+            "revid": 5598404,
+            "parentid": 5469365,
+            "user": "TXiKiBoT",
+            "timestamp": "2008-10-04T11:59:04Z",
+            "size": 26144,
+            "comment": "Botti  lisäsi: [[sr:Војнићев рукопис]]"
+          },
+          {
+            "revid": 5469365,
+            "parentid": 5411498,
+            "user": "Lab-ot",
+            "timestamp": "2008-09-16T18:40:58Z",
+            "size": 26104,
+            "comment": "[[Käyttäjä:Lab-ot|Botti]] aikamerkitsi lähdepyynnön."
+          },
+          {
+            "revid": 5411498,
+            "parentid": 5309112,
+            "user": "SieBot",
+            "timestamp": "2008-09-06T06:24:38Z",
+            "size": 26043,
+            "comment": "Botti  muokkasi: [[cs:Vojničův rukopis]]"
+          },
+          {
+            "revid": 5309112,
+            "parentid": 5051451,
+            "user": "SilvonenBot",
+            "timestamp": "2008-08-19T06:32:44Z",
+            "size": 26045,
+            "comment": "Botti: [[eo:Voynich-manuskripto]] on suositeltu artikkeli"
+          },
+          {
+            "revid": 5051451,
+            "parentid": 5048720,
+            "user": "MelancholieBot",
+            "timestamp": "2008-07-04T00:35:53Z",
+            "size": 26030,
+            "comment": "Bot: [[is:Voynich-handritið]] is a good article"
+          },
+          {
+            "revid": 5048720,
+            "parentid": 5042802,
+            "user": "Duke",
+            "timestamp": "2008-07-03T14:59:10Z",
+            "size": 26015,
+            "comment": "/* Aiheesta muualla */  toimimaton linkki. artikkeli ois HS:n arkistoissa mutta vaatii kirjautumisen"
+          },
+          {
+            "revid": 5042802,
+            "parentid": 5042793,
+            "user": "ML",
+            "timestamp": "2008-07-02T12:55:04Z",
+            "size": 26181,
+            "comment": ""
+          },
+          {
+            "revid": 5042793,
+            "parentid": 4949743,
+            "user": "130.234.68.211",
+            "anon": true,
+            "timestamp": "2008-07-02T12:53:50Z",
+            "size": 26161,
+            "comment": ""
+          },
+          {
+            "revid": 4949743,
+            "parentid": 4929432,
+            "user": "MelancholieBot",
+            "timestamp": "2008-06-15T09:28:14Z",
+            "size": 26130,
+            "comment": "Botti  muokkasi: [[la:Manuscriptum Vilfridi Voynich]]"
+          },
+          {
+            "revid": 4929432,
+            "parentid": 4760840,
+            "user": "Alphaios",
+            "timestamp": "2008-06-11T13:05:00Z",
+            "size": 26127,
+            "comment": "[[Luokka:Mysteerit]]"
+          },
+          {
+            "revid": 4760840,
+            "parentid": 4760828,
+            "user": "88.195.85.6",
+            "anon": true,
+            "timestamp": "2008-05-10T15:22:36Z",
+            "size": 26106,
+            "comment": ""
+          },
+          {
+            "revid": 4760828,
+            "parentid": 4158207,
+            "user": "88.195.85.6",
+            "anon": true,
+            "timestamp": "2008-05-10T15:20:35Z",
+            "size": 25973,
+            "comment": ""
+          },
+          {
+            "revid": 4158207,
+            "parentid": 3763653,
+            "user": "PixelBot",
+            "timestamp": "2008-01-21T23:36:40Z",
+            "size": 25790,
+            "comment": "Botti  lisäsi: [[id:Manuskrip Voynich]]"
+          },
+          {
+            "revid": 3763653,
+            "parentid": 3754100,
+            "user": "Alphaios",
+            "timestamp": "2007-11-07T07:52:32Z",
+            "size": 25765,
+            "comment": "{{Lähteetön}}"
+          },
+          {
+            "revid": 3754100,
+            "parentid": 3704221,
+            "user": "82.141.101.3",
+            "anon": true,
+            "timestamp": "2007-11-05T12:50:01Z",
+            "size": 25749,
+            "comment": "lisäsin englanninkielisen wikin sivuilta maininnan ductukseen"
+          },
+          {
+            "revid": 3704221,
+            "parentid": 3589527,
+            "user": "Petri Krohn",
+            "timestamp": "2007-10-27T14:14:54Z",
+            "size": 25685,
+            "comment": "/* Käsikirjoituksen vaiheet */ linkki: [[Kaarlen yliopisto]]"
+          },
+          {
+            "revid": 3589527,
+            "parentid": 3311125,
+            "user": "Ficbot",
+            "timestamp": "2007-10-06T12:52:49Z",
+            "size": 25681,
+            "comment": "Botti  lisäsi: [[ro:Manuscrisul lui Voynich]]"
+          },
+          {
+            "revid": 3311125,
+            "parentid": 3311090,
+            "user": "ML",
+            "timestamp": "2007-08-13T21:30:11Z",
+            "size": 25650,
+            "comment": "/* Kirjoitus */ näille oli ew:ssä lähdepyynnöt"
+          },
+          {
+            "revid": 3311090,
+            "parentid": 3311087,
+            "user": "ML",
+            "timestamp": "2007-08-13T21:23:43Z",
+            "size": 25630,
+            "comment": "/* Kirjoitus */"
+          },
+          {
+            "revid": 3311087,
+            "parentid": 3263772,
+            "user": "ML",
+            "timestamp": "2007-08-13T21:22:38Z",
+            "size": 25630,
+            "comment": "aakkosto ei ole sama kuin kirjoitus"
+          },
+          {
+            "revid": 3263772,
+            "parentid": 3093048,
+            "user": "SieBot",
+            "timestamp": "2007-08-03T14:04:28Z",
+            "size": 25641,
+            "comment": "Botti  muokkasi: [[hr:Voynichev rukopis]]"
+          },
+          {
+            "revid": 3093048,
+            "parentid": 2967501,
+            "user": "JAnDbot",
+            "timestamp": "2007-07-01T13:39:10Z",
+            "size": 25642,
+            "comment": "Botti  lisäsi: [[cs:Voynichův manuskript]]"
+          },
+          {
+            "revid": 2967501,
+            "parentid": 2919564,
+            "user": "BotMultichill",
+            "timestamp": "2007-06-05T20:48:55Z",
+            "size": 25613,
+            "comment": "Botti  lisäsi: [[he:כתב היד של וויניך]]"
+          },
+          {
+            "revid": 2919564,
+            "parentid": 2800321,
+            "user": "Rei-bot",
+            "timestamp": "2007-05-27T20:38:11Z",
+            "size": 25574,
+            "comment": "Botti  lisäsi: [[tr:Voynich elyazması]]"
+          },
+          {
+            "revid": 2800321,
+            "parentid": 2669990,
+            "user": "Louperibot",
+            "timestamp": "2007-05-07T14:29:55Z",
+            "size": 25548,
+            "comment": "Botti  lisäsi: [[ca:Manuscrit Voynich]], [[et:Voynichi käsikiri]], [[sl:Vojničev rokopis]]"
+          },
+          {
+            "revid": 2669990,
+            "parentid": 2487241,
+            "user": "Rei-bot",
+            "timestamp": "2007-04-15T00:03:43Z",
+            "size": 25472,
+            "comment": "Botti  lisäsi: [[eo:Voynich-manuskripto]]"
+          },
+          {
+            "revid": 2487241,
+            "parentid": 2482668,
+            "user": "Bot-Schafter",
+            "timestamp": "2007-03-10T17:08:58Z",
+            "size": 25437,
+            "comment": "Suositeltu artikkeli -tähti: [[nl:Voynichmanuscript]]"
+          },
+          {
+            "revid": 2482668,
+            "parentid": 2427634,
+            "user": "Bot-Schafter",
+            "timestamp": "2007-03-09T21:53:23Z",
+            "size": 25423,
+            "comment": "Suositeltu artikkeli -tähti: [[es:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 2427634,
+            "parentid": 2419701,
+            "user": "Bot-Schafter",
+            "timestamp": "2007-02-27T14:00:47Z",
+            "size": 25409,
+            "comment": "Suositeltu artikkeli -tähti: [[el:Χειρόγραφο Βόινιτς]]"
+          },
+          {
+            "revid": 2419701,
+            "parentid": 2325688,
+            "user": "213.216.249.234",
+            "anon": true,
+            "timestamp": "2007-02-26T02:25:10Z",
+            "size": 25400,
+            "comment": ""
+          },
+          {
+            "revid": 2325688,
+            "parentid": 2325653,
+            "user": "IA",
+            "timestamp": "2007-02-07T12:56:56Z",
+            "size": 25400,
+            "comment": "/* Mikroskooppi ja kaukoputki */"
+          },
+          {
+            "revid": 2325653,
+            "parentid": 2173638,
+            "user": "IA",
+            "timestamp": "2007-02-07T12:50:08Z",
+            "size": 25404,
+            "comment": "/* Mikroskooppi ja kaukoputki */ muokkaus"
+          },
+          {
+            "revid": 2173638,
+            "parentid": 2173537,
+            "user": "Ulrika",
+            "timestamp": "2007-01-10T08:38:35Z",
+            "size": 25406,
+            "comment": "omat teoriat pois; lähteitä pyydettä kirjoitustyön aikana, mutta kirjoittaja ei reagoinut"
+          },
+          {
+            "revid": 2173537,
+            "parentid": 2173472,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:58:54Z",
+            "size": 25859,
+            "comment": "/* Mikroskooppi ja kaukoputki */"
+          },
+          {
+            "revid": 2173472,
+            "parentid": 2173468,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:28:22Z",
+            "size": 25622,
+            "comment": "/* Alkemistinen kasvio */"
+          },
+          {
+            "revid": 2173468,
+            "parentid": 2173463,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:26:57Z",
+            "size": 25602,
+            "comment": "/* Alkemia */"
+          },
+          {
+            "revid": 2173463,
+            "parentid": 2173457,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:25:23Z",
+            "size": 25606,
+            "comment": "/* Auringonkukat */"
+          },
+          {
+            "revid": 2173457,
+            "parentid": 2173456,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:21:52Z",
+            "size": 25576,
+            "comment": "/* Auringonkukat */"
+          },
+          {
+            "revid": 2173456,
+            "parentid": 2173439,
+            "user": "Ulrika",
+            "timestamp": "2007-01-10T07:21:38Z",
+            "size": 25338,
+            "comment": "/* Kirjan tarkoitus */ oletus vai tieto?"
+          },
+          {
+            "revid": 2173439,
+            "parentid": 2173429,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T07:10:07Z",
+            "size": 25352,
+            "comment": "/* Kirjan tarkoitus */"
+          },
+          {
+            "revid": 2173429,
+            "parentid": 2161991,
+            "user": "88.112.22.113",
+            "anon": true,
+            "timestamp": "2007-01-10T06:59:35Z",
+            "size": 25037,
+            "comment": "/* Käsikirjoituksen vaiheet */"
+          },
+          {
+            "revid": 2161991,
+            "parentid": 2139429,
+            "user": "Thijs!bot",
+            "timestamp": "2007-01-07T16:25:16Z",
+            "size": 25041,
+            "comment": "Botti  lisäsi: [[la:Codex manuscriptus Voynich]]"
+          },
+          {
+            "revid": 2139429,
+            "parentid": 2109907,
+            "user": "Juha Kämäräinen",
+            "timestamp": "2007-01-03T14:19:58Z",
+            "size": 25007,
+            "comment": "/* Aiheesta muualla */ viitteen täsmennys"
+          },
+          {
+            "revid": 2109907,
+            "parentid": 2074031,
+            "user": "84.251.249.250",
+            "anon": true,
+            "timestamp": "2006-12-28T22:54:31Z",
+            "size": 24927,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 2074031,
+            "parentid": 2067801,
+            "user": "130.234.5.138",
+            "anon": true,
+            "timestamp": "2006-12-20T15:03:04Z",
+            "size": 24928,
+            "comment": "/* Kirjoitus */"
+          },
+          {
+            "revid": 2067801,
+            "parentid": 1980917,
+            "user": "Thule",
+            "timestamp": "2006-12-18T23:52:08Z",
+            "size": 24934,
+            "comment": "/* Aiheesta muualla */"
+          },
+          {
+            "revid": 1980917,
+            "parentid": 1980699,
+            "user": "Ulrika",
+            "timestamp": "2006-11-30T11:59:04Z",
+            "size": 24963,
+            "comment": "/* Katso myös */  muutin Wikipedian käytännön mukaiseksi"
+          },
+          {
+            "revid": 1980699,
+            "parentid": 1976493,
+            "user": "Kaldur",
+            "timestamp": "2006-11-30T11:02:47Z",
+            "size": 24990,
+            "comment": "/* John Dee */ typo"
+          },
+          {
+            "revid": 1976493,
+            "parentid": 1882762,
+            "user": "Thijs!bot",
+            "timestamp": "2006-11-29T17:36:37Z",
+            "size": 24991,
+            "comment": "Botti  lisäsi: [[el:Χειρόγραφο Βόινιτς]], [[pt:Manuscrito Voynich]] muokkasi: [[hu:Voynich-kézirat]]"
+          },
+          {
+            "revid": 1882762,
+            "parentid": 1857558,
+            "user": "Miihkali",
+            "timestamp": "2006-11-12T16:22:59Z",
+            "size": 24922,
+            "comment": "/* Kasvio */ typo"
+          },
+          {
+            "revid": 1857558,
+            "parentid": 1850483,
+            "user": "Miihkali",
+            "timestamp": "2006-11-06T18:15:04Z",
+            "size": 24917,
+            "comment": "/* Aiheesta muualla */ katso myös"
+          },
+          {
+            "revid": 1850483,
+            "parentid": 1850478,
+            "user": "Miihkali",
+            "timestamp": "2006-11-05T09:57:39Z",
+            "size": 24786,
+            "comment": "/* Alkemia */ fix"
+          },
+          {
+            "revid": 1850478,
+            "parentid": 1845270,
+            "user": "Miihkali",
+            "timestamp": "2006-11-05T09:57:08Z",
+            "size": 24762,
+            "comment": "/* Alkemia */ ..."
+          },
+          {
+            "revid": 1845270,
+            "parentid": 1845268,
+            "user": "Ulrika",
+            "timestamp": "2006-11-04T09:14:33Z",
+            "size": 24681,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1845268,
+            "parentid": 1845044,
+            "user": "Ulrika",
+            "timestamp": "2006-11-04T09:14:02Z",
+            "size": 24680,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1845044,
+            "parentid": 1845040,
+            "user": "Green Bonsai",
+            "timestamp": "2006-11-04T08:36:59Z",
+            "size": 24570,
+            "comment": "rv"
+          },
+          {
+            "revid": 1845040,
+            "parentid": 1845001,
+            "user": "62.248.159.133",
+            "anon": true,
+            "timestamp": "2006-11-04T08:36:35Z",
+            "size": 0,
+            "comment": ""
+          },
+          {
+            "revid": 1845001,
+            "parentid": 1844992,
+            "user": "Miihkali",
+            "timestamp": "2006-11-04T08:33:18Z",
+            "size": 24570,
+            "comment": "mitä saatanaa? vandalismia"
+          },
+          {
+            "revid": 1844992,
+            "parentid": 1844989,
+            "user": "62.248.157.133",
+            "anon": true,
+            "timestamp": "2006-11-04T08:32:03Z",
+            "size": 0,
+            "comment": ""
+          },
+          {
+            "revid": 1844989,
+            "parentid": 1844936,
+            "user": "Miihkali",
+            "timestamp": "2006-11-04T08:31:55Z",
+            "size": 24570,
+            "comment": "/* Kirjoittaja */ linkit"
+          },
+          {
+            "revid": 1844936,
+            "parentid": 1844917,
+            "user": "Green Bonsai",
+            "timestamp": "2006-11-04T08:26:36Z",
+            "size": 24558,
+            "comment": "rv"
+          },
+          {
+            "revid": 1844917,
+            "parentid": 1844866,
+            "user": "62.248.153.133",
+            "anon": true,
+            "timestamp": "2006-11-04T08:25:02Z",
+            "size": 0,
+            "comment": ""
+          },
+          {
+            "revid": 1844866,
+            "parentid": 1844472,
+            "user": "Miihkali",
+            "timestamp": "2006-11-04T08:16:28Z",
+            "size": 24558,
+            "comment": "/* Mikroskooppi ja kaukoputki */ ehkei nyt niin selvästi"
+          },
+          {
+            "revid": 1844472,
+            "parentid": 1840474,
+            "user": "Ulrika",
+            "timestamp": "2006-11-04T03:37:46Z",
+            "size": 24568,
+            "comment": "kh"
+          },
+          {
+            "revid": 1840474,
+            "parentid": 1840452,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T06:18:24Z",
+            "size": 24639,
+            "comment": "/* Kirjan tarkoitus */ kh; vielä kesken"
+          },
+          {
+            "revid": 1840452,
+            "parentid": 1840450,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T05:49:40Z",
+            "size": 24834,
+            "comment": "/* Useita tekijöitä */"
+          },
+          {
+            "revid": 1840450,
+            "parentid": 1840449,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T05:48:21Z",
+            "size": 24842,
+            "comment": "/* Anthony Ascham */"
+          },
+          {
+            "revid": 1840449,
+            "parentid": 1840401,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T05:46:34Z",
+            "size": 24842,
+            "comment": "/* Raphael Mnihovsky */"
+          },
+          {
+            "revid": 1840401,
+            "parentid": 1840391,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T05:00:13Z",
+            "size": 24845,
+            "comment": "/* Jan Marci */"
+          },
+          {
+            "revid": 1840391,
+            "parentid": 1840390,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T04:49:40Z",
+            "size": 24854,
+            "comment": "/* Jacobus Sinapius */"
+          },
+          {
+            "revid": 1840390,
+            "parentid": 1840389,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T04:47:34Z",
+            "size": 24853,
+            "comment": "/* Wilfrid Voynich */"
+          },
+          {
+            "revid": 1840389,
+            "parentid": 1839079,
+            "user": "Ulrika",
+            "timestamp": "2006-11-03T04:45:58Z",
+            "size": 24852,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1839079,
+            "parentid": 1838568,
+            "user": "83.102.37.207",
+            "anon": true,
+            "timestamp": "2006-11-02T19:36:55Z",
+            "size": 24925,
+            "comment": "kh:ta Kelleyhin saakka; jatkoa seuraa"
+          },
+          {
+            "revid": 1838568,
+            "parentid": 1838127,
+            "user": "Miihkali",
+            "timestamp": "2006-11-02T18:05:32Z",
+            "size": 24880,
+            "comment": "/* Alkemia */ typo"
+          },
+          {
+            "revid": 1838127,
+            "parentid": 1825779,
+            "user": "Miihkali",
+            "timestamp": "2006-11-02T16:20:19Z",
+            "size": 24881,
+            "comment": "/* Kirjan tarkoitus */ tehty puuttuvat kappaleet"
+          },
+          {
+            "revid": 1825779,
+            "parentid": 1820641,
+            "user": "Miihkali",
+            "timestamp": "2006-10-30T17:57:57Z",
+            "size": 23130,
+            "comment": "/* Kirjoitus */"
+          },
+          {
+            "revid": 1820641,
+            "parentid": 1820599,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T16:02:44Z",
+            "size": 23129,
+            "comment": "no jaa ei siinä niin paljon muokkauksia tullut mutta käännän englannista kovin hitaasti"
+          },
+          {
+            "revid": 1820599,
+            "parentid": 1820594,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T15:56:13Z",
+            "size": 23218,
+            "comment": "/* Mikroskooppi ja kaukoputki */ piste"
+          },
+          {
+            "revid": 1820594,
+            "parentid": 1820589,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T15:55:51Z",
+            "size": 23217,
+            "comment": "/* Kirjan tarkoitus */ kasvioppi ---> kasvio"
+          },
+          {
+            "revid": 1820589,
+            "parentid": 1820577,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T15:54:31Z",
+            "size": 23227,
+            "comment": "/* Mikroskooppi tai kaukoputki */ .."
+          },
+          {
+            "revid": 1820577,
+            "parentid": 1820041,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T15:52:35Z",
+            "size": 23228,
+            "comment": "/* Mikroskooppi tai teleskooppi */ luotu kappale"
+          },
+          {
+            "revid": 1820041,
+            "parentid": 1820032,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:54:41Z",
+            "size": 22416,
+            "comment": "/* Aiheesta muualla */ commons"
+          },
+          {
+            "revid": 1820032,
+            "parentid": 1820005,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:52:45Z",
+            "size": 22377,
+            "comment": "oho, kuvan kanssa sähläilyt pois :x"
+          },
+          {
+            "revid": 1820005,
+            "parentid": 1819994,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:45:49Z",
+            "size": 22205,
+            "comment": "/* Auringonkukat */ ko. kuva takaisin"
+          },
+          {
+            "revid": 1819994,
+            "parentid": 1819991,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:44:06Z",
+            "size": 22090,
+            "comment": "/* Kirjan kuvitus */ kuva pois..."
+          },
+          {
+            "revid": 1819991,
+            "parentid": 1819989,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:43:48Z",
+            "size": 22146,
+            "comment": "/* Kirjan tarkoitus */ fix"
+          },
+          {
+            "revid": 1819989,
+            "parentid": 1819753,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T13:43:25Z",
+            "size": 22148,
+            "comment": "/* Kasvitiede */ luotu"
+          },
+          {
+            "revid": 1819753,
+            "parentid": 1819694,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T12:55:23Z",
+            "size": 20594,
+            "comment": "otsikointia... lähden tekemään niihin sitten täytettä"
+          },
+          {
+            "revid": 1819694,
+            "parentid": 1726390,
+            "user": "Miihkali",
+            "timestamp": "2006-10-29T12:42:19Z",
+            "size": 20147,
+            "comment": "työn alla..."
+          },
+          {
+            "revid": 1726390,
+            "parentid": 1717188,
+            "user": "Aahonen",
+            "timestamp": "2006-10-09T09:03:48Z",
+            "size": 20058,
+            "comment": "/* Käsikirjoituksen vaiheet */"
+          },
+          {
+            "revid": 1717188,
+            "parentid": 1717168,
+            "user": "Ulrika",
+            "timestamp": "2006-10-07T12:24:20Z",
+            "size": 20059,
+            "comment": "/* Useita tekijöitä */ kh"
+          },
+          {
+            "revid": 1717168,
+            "parentid": 1717146,
+            "user": "Ulrika",
+            "timestamp": "2006-10-07T12:16:15Z",
+            "size": 20005,
+            "comment": "/* Anthony Ascham */ kh"
+          },
+          {
+            "revid": 1717146,
+            "parentid": 1717045,
+            "user": "Ulrika",
+            "timestamp": "2006-10-07T12:09:10Z",
+            "size": 19992,
+            "comment": "/* Raphael Mnihovsky */ typo"
+          },
+          {
+            "revid": 1717045,
+            "parentid": 1702392,
+            "user": "Miihkali",
+            "timestamp": "2006-10-07T11:40:10Z",
+            "size": 19993,
+            "comment": "/* Kirjoittaja */ kaksi kandidaattia lisää, en wikin pohjalta"
+          },
+          {
+            "revid": 1702392,
+            "parentid": 1694611,
+            "user": "Ulrika",
+            "timestamp": "2006-10-03T18:07:30Z",
+            "size": 18371,
+            "comment": "/* Raphael Mnihovsky */ poistin virheellisen luokan; artikkeli ei käsittele o:ta; itse kirjoituksen sisältöä ei tiedetä, eli sikälikin luokka oli väärä"
+          },
+          {
+            "revid": 1694611,
+            "parentid": 1694558,
+            "user": "Alphaios",
+            "timestamp": "2006-10-01T20:20:47Z",
+            "size": 18393,
+            "comment": ""
+          },
+          {
+            "revid": 1694558,
+            "parentid": 1694487,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T20:07:37Z",
+            "size": 18371,
+            "comment": "/* Raphael Mnihovsky */"
+          },
+          {
+            "revid": 1694487,
+            "parentid": 1694451,
+            "user": "Alphaios",
+            "timestamp": "2006-10-01T19:58:58Z",
+            "size": 18393,
+            "comment": "+luokat"
+          },
+          {
+            "revid": 1694451,
+            "parentid": 1694183,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T19:51:24Z",
+            "size": 18337,
+            "comment": "asiaan liittymätön luokka pois, pelkkä spekulointia. ei mainittu artikkelissa."
+          },
+          {
+            "revid": 1694183,
+            "parentid": 1694114,
+            "user": "Alphaios",
+            "timestamp": "2006-10-01T18:47:56Z",
+            "size": 18359,
+            "comment": "/* Raphael Mnihovsky */"
+          },
+          {
+            "revid": 1694114,
+            "parentid": 1694109,
+            "user": "ML",
+            "timestamp": "2006-10-01T18:35:06Z",
+            "size": 18337,
+            "comment": "rv, ei liity luokkaan mitenkään"
+          },
+          {
+            "revid": 1694109,
+            "parentid": 1692470,
+            "user": "Alphaios",
+            "timestamp": "2006-10-01T18:34:07Z",
+            "size": 18359,
+            "comment": "Luokka:Okkultismi"
+          },
+          {
+            "revid": 1692470,
+            "parentid": 1692454,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T12:52:37Z",
+            "size": 18337,
+            "comment": "/* Raphael Mnihovsky */"
+          },
+          {
+            "revid": 1692454,
+            "parentid": 1692286,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T12:49:34Z",
+            "size": 18341,
+            "comment": "/* Jan Marci */ kh ym."
+          },
+          {
+            "revid": 1692286,
+            "parentid": 1692191,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T12:24:32Z",
+            "size": 18316,
+            "comment": "/* Käsikirjoituksen vaiheet */"
+          },
+          {
+            "revid": 1692191,
+            "parentid": 1692173,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T12:13:44Z",
+            "size": 18271,
+            "comment": "/* Jacobus Sinapius */"
+          },
+          {
+            "revid": 1692173,
+            "parentid": 1691678,
+            "user": "Ulrika",
+            "timestamp": "2006-10-01T12:10:57Z",
+            "size": 18279,
+            "comment": "/* Wilfrid Voynich */ kh"
+          },
+          {
+            "revid": 1691678,
+            "parentid": 1690983,
+            "user": "Miihkali",
+            "timestamp": "2006-10-01T10:33:58Z",
+            "size": 18309,
+            "comment": "/* Kirjoittaja */ Raphael Mnihovsky"
+          },
+          {
+            "revid": 1690983,
+            "parentid": 1690978,
+            "user": "Miihkali",
+            "timestamp": "2006-10-01T08:00:16Z",
+            "size": 17514,
+            "comment": "/* Käsikirjoituksen vaiheet */ kuva"
+          },
+          {
+            "revid": 1690978,
+            "parentid": 1678769,
+            "user": "Miihkali",
+            "timestamp": "2006-10-01T07:59:05Z",
+            "size": 17448,
+            "comment": "/* Kirjoittaja */ jan marci"
+          },
+          {
+            "revid": 1678769,
+            "parentid": 1678697,
+            "user": "ML",
+            "timestamp": "2006-09-28T12:40:56Z",
+            "size": 15639,
+            "comment": ""
+          },
+          {
+            "revid": 1678697,
+            "parentid": 1676379,
+            "user": "Miihkali",
+            "timestamp": "2006-09-28T12:19:06Z",
+            "size": 15526,
+            "comment": "kuvista paksuntaminen pois"
+          },
+          {
+            "revid": 1676379,
+            "parentid": 1676318,
+            "user": "Ulrika",
+            "timestamp": "2006-09-27T20:36:09Z",
+            "size": 15562,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1676318,
+            "parentid": 1675873,
+            "user": "Ulrika",
+            "timestamp": "2006-09-27T20:22:21Z",
+            "size": 15562,
+            "comment": "/* Jacobus Sinapius */ kh"
+          },
+          {
+            "revid": 1675873,
+            "parentid": 1675870,
+            "user": "Miihkali",
+            "timestamp": "2006-09-27T18:36:39Z",
+            "size": 15579,
+            "comment": "/* Edward Kelley */ kuvan fiksi"
+          },
+          {
+            "revid": 1675870,
+            "parentid": 1675865,
+            "user": "Miihkali",
+            "timestamp": "2006-09-27T18:36:19Z",
+            "size": 15574,
+            "comment": "/* Edward Kelley */ toisto pois"
+          },
+          {
+            "revid": 1675865,
+            "parentid": 1675702,
+            "user": "Miihkali",
+            "timestamp": "2006-09-27T18:35:19Z",
+            "size": 15577,
+            "comment": "[[Luokka:Kirjoitus]]"
+          },
+          {
+            "revid": 1675702,
+            "parentid": 1675687,
+            "user": "Mikko Paananen",
+            "timestamp": "2006-09-27T18:17:42Z",
+            "size": 15556,
+            "comment": "/* Käsikirjoituksen vaiheet */ Viktor Emanuel II"
+          },
+          {
+            "revid": 1675687,
+            "parentid": 1675635,
+            "user": "Mikko Paananen",
+            "timestamp": "2006-09-27T18:16:19Z",
+            "size": 15557,
+            "comment": "parit linkit oikein"
+          },
+          {
+            "revid": 1675635,
+            "parentid": 1675627,
+            "user": "Ulrika",
+            "timestamp": "2006-09-27T18:05:01Z",
+            "size": 15548,
+            "comment": "/* Wilfrid Voynich */"
+          },
+          {
+            "revid": 1675627,
+            "parentid": 1675617,
+            "user": "Ulrika",
+            "timestamp": "2006-09-27T18:03:40Z",
+            "size": 15566,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1675617,
+            "parentid": 1675337,
+            "user": "Ulrika",
+            "timestamp": "2006-09-27T18:01:55Z",
+            "size": 15562,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 1675337,
+            "parentid": 1666886,
+            "user": "62.73.61.31",
+            "anon": true,
+            "timestamp": "2006-09-27T17:19:50Z",
+            "size": 15516,
+            "comment": "/* Kirjoittaja */ jacobus"
+          },
+          {
+            "revid": 1666886,
+            "parentid": 1666884,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T16:13:50Z",
+            "size": 14068,
+            "comment": "/* Wilfrid Voynich */ oho"
+          },
+          {
+            "revid": 1666884,
+            "parentid": 1666883,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T16:13:21Z",
+            "size": 14066,
+            "comment": "/* Wilfrid Voynich */ typo"
+          },
+          {
+            "revid": 1666883,
+            "parentid": 1666870,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T16:13:05Z",
+            "size": 14065,
+            "comment": "/* Kirjoittaja */ Wilfrid Voynich"
+          },
+          {
+            "revid": 1666870,
+            "parentid": 1665986,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T16:08:21Z",
+            "size": 13551,
+            "comment": "/* Kirjoittaja */ edward kelley"
+          },
+          {
+            "revid": 1665986,
+            "parentid": 1665975,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T12:51:01Z",
+            "size": 12650,
+            "comment": "/* John Dee */ typo"
+          },
+          {
+            "revid": 1665975,
+            "parentid": 1664988,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T12:50:08Z",
+            "size": 12649,
+            "comment": "/* Kirjoittaja */ John Dee"
+          },
+          {
+            "revid": 1664988,
+            "parentid": 1664963,
+            "user": "Ulrika",
+            "timestamp": "2006-09-25T07:25:20Z",
+            "size": 11569,
+            "comment": "/* Roger Bacon */ kh"
+          },
+          {
+            "revid": 1664963,
+            "parentid": 1664954,
+            "user": "Ulrika",
+            "timestamp": "2006-09-25T07:16:03Z",
+            "size": 11535,
+            "comment": "/* Kirjoitus */"
+          },
+          {
+            "revid": 1664954,
+            "parentid": 1664789,
+            "user": "Ulrika",
+            "timestamp": "2006-09-25T07:11:06Z",
+            "size": 11543,
+            "comment": "kh"
+          },
+          {
+            "revid": 1664789,
+            "parentid": 1664680,
+            "user": "Bapil",
+            "timestamp": "2006-09-25T06:25:44Z",
+            "size": 11755,
+            "comment": "/* Roger Bacon */ fix"
+          },
+          {
+            "revid": 1664680,
+            "parentid": 1664621,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T05:45:09Z",
+            "size": 11756,
+            "comment": "/* Kirjoittaja */  luotu"
+          },
+          {
+            "revid": 1664621,
+            "parentid": 1663275,
+            "user": "Miihkali",
+            "timestamp": "2006-09-25T05:14:28Z",
+            "size": 10522,
+            "comment": "/* Kirjoitus */ korjaus"
+          },
+          {
+            "revid": 1663275,
+            "parentid": 1663125,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T17:06:30Z",
+            "size": 10581,
+            "comment": "/* Historia */ laajennusta"
+          },
+          {
+            "revid": 1663125,
+            "parentid": 1663084,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T16:39:47Z",
+            "size": 8929,
+            "comment": "/* Historia */ laajennettu"
+          },
+          {
+            "revid": 1663084,
+            "parentid": 1662930,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T16:29:53Z",
+            "size": 8429,
+            "comment": "/* Historia */  onpas hidasta. laajennusta"
+          },
+          {
+            "revid": 1662930,
+            "parentid": 1662925,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T16:04:42Z",
+            "size": 7754,
+            "comment": "/* Historia */ oho :)"
+          },
+          {
+            "revid": 1662925,
+            "parentid": 1662823,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T16:04:24Z",
+            "size": 8324,
+            "comment": "/* Historia */ luotu"
+          },
+          {
+            "revid": 1662823,
+            "parentid": 1662511,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T15:48:06Z",
+            "size": 7082,
+            "comment": "/* Kirjoitus */ laajennusta"
+          },
+          {
+            "revid": 1662511,
+            "parentid": 1662466,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T14:53:26Z",
+            "size": 5602,
+            "comment": "/* Kirjan kuvitukset */ pientä laajennusat"
+          },
+          {
+            "revid": 1662466,
+            "parentid": 1567735,
+            "user": "Miihkali",
+            "timestamp": "2006-09-24T14:47:48Z",
+            "size": 5501,
+            "comment": "kuvaa isonnettu että näkee kirjaimet. lisää kuvitusta"
+          },
+          {
+            "revid": 1567735,
+            "parentid": 1413685,
+            "user": "Thijs!bot",
+            "timestamp": "2006-09-01T01:31:55Z",
+            "size": 5352,
+            "comment": "Botti  lisäsi: [[pl:Manuskrypt Voynicha]]"
+          },
+          {
+            "revid": 1413685,
+            "parentid": 1360209,
+            "user": "YurikBot",
+            "timestamp": "2006-07-25T07:10:20Z",
+            "size": 5325,
+            "comment": "Botti  lisäsi: [[hu:Voynich kézirat]]"
+          },
+          {
+            "revid": 1360209,
+            "parentid": 1265267,
+            "user": "Hautala",
+            "timestamp": "2006-07-11T19:54:05Z",
+            "size": 5301,
+            "comment": "/* Kirjan kuvitukset */ lukuun ottamatta"
+          },
+          {
+            "revid": 1265267,
+            "parentid": 1245229,
+            "user": "Quadriplegia",
+            "timestamp": "2006-06-17T04:04:34Z",
+            "size": 5300,
+            "comment": "kh"
+          },
+          {
+            "revid": 1245229,
+            "parentid": 1238358,
+            "user": "80.223.230.149",
+            "anon": true,
+            "timestamp": "2006-06-12T14:57:04Z",
+            "size": 5299,
+            "comment": ""
+          },
+          {
+            "revid": 1238358,
+            "parentid": 1238354,
+            "user": "Samulili",
+            "timestamp": "2006-06-10T22:14:11Z",
+            "size": 5298,
+            "comment": "Käyttäjän [[Toiminnot:Contributions/84.251.252.142|84.251.252.142]] ([[Keskustelu_käyttäjästä:84.251.252.142|keskustelu]]) muokkaukset kumottiin ja sivu palautettiin viimeisimpään käyttäjän Den tekemään versioon."
+          },
+          {
+            "revid": 1238354,
+            "parentid": 1187137,
+            "user": "84.251.252.142",
+            "anon": true,
+            "timestamp": "2006-06-10T22:12:40Z",
+            "size": 5328,
+            "comment": "/* Kirjan kuvitukset */"
+          },
+          {
+            "revid": 1187137,
+            "parentid": 1154109,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-29T14:20:06Z",
+            "size": 5298,
+            "comment": "Lisää kirjoituksesta"
+          },
+          {
+            "revid": 1154109,
+            "parentid": 1145487,
+            "user": "YurikBot",
+            "timestamp": "2006-05-21T10:18:45Z",
+            "size": 4180,
+            "comment": "Botti  lisäsi: [[hr:Voynich manuskript]]"
+          },
+          {
+            "revid": 1145487,
+            "parentid": 1145408,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-19T08:10:23Z",
+            "size": 4154,
+            "comment": "Kirjoituksesta"
+          },
+          {
+            "revid": 1145408,
+            "parentid": 1130376,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-19T07:54:00Z",
+            "size": 3386,
+            "comment": "Kirjan kuvituksesta"
+          },
+          {
+            "revid": 1130376,
+            "parentid": 1101224,
+            "user": "YurikBot",
+            "timestamp": "2006-05-15T08:39:38Z",
+            "size": 3082,
+            "comment": "Botti  lisäsi: [[is:Voynich-handritið]]"
+          },
+          {
+            "revid": 1101224,
+            "parentid": 1101105,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-08T20:01:31Z",
+            "size": 3056,
+            "comment": "kirjan kuvituksesta"
+          },
+          {
+            "revid": 1101105,
+            "parentid": 1092305,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-08T19:22:25Z",
+            "size": 2160,
+            "comment": "lisää tekstiä"
+          },
+          {
+            "revid": 1092305,
+            "parentid": 1092299,
+            "user": "Alfred Dengan",
+            "timestamp": "2006-05-06T16:24:30Z",
+            "size": 1762,
+            "comment": "/* Kirjan kuvitukset */ kh"
+          },
+          {
+            "revid": 1092299,
+            "parentid": 1092089,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-06T16:23:06Z",
+            "size": 1763,
+            "comment": ""
+          },
+          {
+            "revid": 1092089,
+            "parentid": 1092087,
+            "user": "Alfred Dengan",
+            "timestamp": "2006-05-06T15:24:21Z",
+            "size": 1015,
+            "comment": "linkin korjaus"
+          },
+          {
+            "revid": 1092087,
+            "parentid": 1092084,
+            "user": "Alfred Dengan",
+            "timestamp": "2006-05-06T15:23:55Z",
+            "size": 1015,
+            "comment": "Commons-kuva"
+          },
+          {
+            "revid": 1092084,
+            "parentid": 1092071,
+            "user": "Argus",
+            "timestamp": "2006-05-06T15:23:27Z",
+            "size": 971,
+            "comment": "luokka"
+          },
+          {
+            "revid": 1092071,
+            "parentid": 1092066,
+            "user": "Alfred Dengan",
+            "timestamp": "2006-05-06T15:21:02Z",
+            "size": 954,
+            "comment": "interwiki"
+          },
+          {
+            "revid": 1092066,
+            "parentid": 0,
+            "user": "Den~fiwiki",
+            "timestamp": "2006-05-06T15:19:51Z",
+            "size": 542,
+            "comment": ""
+          }
+        ]
+      }
+    ]
+  }
+}

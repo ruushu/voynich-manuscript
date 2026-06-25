@@ -1,0 +1,2837 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "pages": [
+      {
+        "pageid": 224641,
+        "ns": 0,
+        "title": "Voynichmanuscript",
+        "revisions": [
+          {
+            "revid": 71420088,
+            "parentid": 69967706,
+            "user": "Redaktor GLAM",
+            "timestamp": "2026-06-17T11:02:05Z",
+            "size": 42497,
+            "comment": "Higher resolution version of image"
+          },
+          {
+            "revid": 69967706,
+            "parentid": 69878196,
+            "user": "StrepuBot",
+            "timestamp": "2025-10-04T08:31:51Z",
+            "size": 42482,
+            "comment": "Gesproken Wikipedia verwijderd ([[Wikipedia:Opinielokaal/Ingesproken artikelen (2)|peiling]], [[Speciaal:Diff/69909337#Verwijdering links naar gesproken artikelteksten|botverzoek]])"
+          },
+          {
+            "revid": 69878196,
+            "parentid": 69596321,
+            "user": "~2025-59886-3",
+            "temp": true,
+            "timestamp": "2025-09-13T17:43:50Z",
+            "size": 42548,
+            "comment": "geintegreerd vervangen door geintrigeerd, omdat dit de Nederlandstalige term is voor wat hier bedoeld wordt"
+          },
+          {
+            "revid": 69596321,
+            "parentid": 69581275,
+            "user": "Rots61",
+            "timestamp": "2025-07-12T13:40:50Z",
+            "size": 42548,
+            "comment": ""
+          },
+          {
+            "revid": 69581275,
+            "parentid": 69577543,
+            "user": "RomaineBot",
+            "timestamp": "2025-07-08T22:23:49Z",
+            "size": 42603,
+            "comment": "Invulling parameters sjabloon"
+          },
+          {
+            "revid": 69577543,
+            "parentid": 69391732,
+            "user": "SpamHunters",
+            "timestamp": "2025-07-08T09:25:53Z",
+            "size": 42575,
+            "comment": ""
+          },
+          {
+            "revid": 69391732,
+            "parentid": 69228358,
+            "user": "Jeroen N",
+            "timestamp": "2025-05-31T09:31:53Z",
+            "size": 42419,
+            "comment": "-review +etalageverwijdering"
+          },
+          {
+            "revid": 69228358,
+            "parentid": 68881997,
+            "user": "Jeroen N",
+            "timestamp": "2025-04-26T13:07:19Z",
+            "size": 42406,
+            "comment": "+review"
+          },
+          {
+            "revid": 68881997,
+            "parentid": 68140604,
+            "user": "185.2.55.38",
+            "anon": true,
+            "timestamp": "2025-02-11T12:49:09Z",
+            "size": 42395,
+            "comment": "/* Exotische natuurlijke taal */"
+          },
+          {
+            "revid": 68140604,
+            "parentid": 67920292,
+            "user": "TheBartgry",
+            "timestamp": "2024-09-19T23:00:12Z",
+            "size": 42396,
+            "comment": ""
+          },
+          {
+            "revid": 67920292,
+            "parentid": 65513849,
+            "user": "Włodzimierz Lewoniewski (UEP)",
+            "timestamp": "2024-08-04T09:22:17Z",
+            "size": 42403,
+            "comment": "Nieuwe gegevens over de bron - doi:10.1080/02639904.2019.1599566"
+          },
+          {
+            "revid": 65513849,
+            "parentid": 64989974,
+            "user": "InternetArchiveBot",
+            "timestamp": "2023-08-29T01:27:03Z",
+            "size": 42386,
+            "comment": "1 (onbereikbare) link(s) aangepast en 0 gemarkeerd als onbereikbaar) #IABot (v2.0.9.5"
+          },
+          {
+            "revid": 64989974,
+            "parentid": 62642363,
+            "user": "Apdency",
+            "timestamp": "2023-08-07T16:26:21Z",
+            "size": 42343,
+            "comment": "Het is de Yale-universiteit, niet de \"Universiteit van Yale\""
+          },
+          {
+            "revid": 62642363,
+            "parentid": 62592947,
+            "user": "Ursulbrun",
+            "timestamp": "2022-08-20T14:24:51Z",
+            "size": 42387,
+            "comment": "/* Externe links */ niet een link naar het manuscript, dat is de link erboven"
+          },
+          {
+            "revid": 62592947,
+            "parentid": 62592943,
+            "user": "Karmakolle",
+            "timestamp": "2022-08-11T11:09:40Z",
+            "size": 42569,
+            "comment": "/* Literatuur */"
+          },
+          {
+            "revid": 62592943,
+            "parentid": 60160777,
+            "user": "Karmakolle",
+            "timestamp": "2022-08-11T11:09:18Z",
+            "size": 42568,
+            "comment": "/* Externe links */"
+          },
+          {
+            "revid": 60160777,
+            "parentid": 60160577,
+            "user": "ContextCreator",
+            "timestamp": "2021-10-17T17:39:35Z",
+            "size": 42474,
+            "comment": "Versie 60160559 van [[Special:Contributions/2A00:23C7:FB83:1200:8128:ECBB:8ADC:2CF4|2A00:23C7:FB83:1200:8128:ECBB:8ADC:2CF4]] ([[User talk:2A00:23C7:FB83:1200:8128:ECBB:8ADC:2CF4|overleg]]) ongedaan gemaakt. [[WP:BTNI]]"
+          },
+          {
+            "revid": 60160577,
+            "parentid": 60160559,
+            "user": "2A00:23C7:FB83:1200:8128:ECBB:8ADC:2CF4",
+            "anon": true,
+            "timestamp": "2021-10-17T17:20:58Z",
+            "size": 42463,
+            "comment": "/* Anthony Ascham */"
+          },
+          {
+            "revid": 60160559,
+            "parentid": 58571398,
+            "user": "2A00:23C7:FB83:1200:8128:ECBB:8ADC:2CF4",
+            "anon": true,
+            "timestamp": "2021-10-17T17:19:05Z",
+            "size": 42463,
+            "comment": ""
+          },
+          {
+            "revid": 58571398,
+            "parentid": 57485600,
+            "user": "StrepuBot",
+            "timestamp": "2021-03-24T16:00:05Z",
+            "size": 42474,
+            "comment": "Overbodige Wrapper(s) verwijderd"
+          },
+          {
+            "revid": 57485600,
+            "parentid": 56612851,
+            "user": "Wikiwernerbot",
+            "timestamp": "2020-11-07T17:40:38Z",
+            "size": 42505,
+            "comment": "https://taaladvies.net/taal/advies/vraag/238/: één van → een van met [[Project:AWB|AWB]]"
+          },
+          {
+            "revid": 56612851,
+            "parentid": 55818096,
+            "user": "Handige Harrie",
+            "timestamp": "2020-06-24T16:14:25Z",
+            "size": 42499,
+            "comment": "anglicisme - curs"
+          },
+          {
+            "revid": 55818096,
+            "parentid": 55818092,
+            "user": "94.111.29.116",
+            "anon": true,
+            "timestamp": "2020-03-10T03:38:25Z",
+            "size": 42575,
+            "comment": "/* Verschillende auteurs */"
+          },
+          {
+            "revid": 55818092,
+            "parentid": 55490178,
+            "user": "94.111.29.116",
+            "anon": true,
+            "timestamp": "2020-03-10T03:35:54Z",
+            "size": 42574,
+            "comment": "/* Verschillende auteurs */"
+          },
+          {
+            "revid": 55490178,
+            "parentid": 55490177,
+            "user": "91.180.199.229",
+            "anon": true,
+            "timestamp": "2020-01-20T03:44:17Z",
+            "size": 42575,
+            "comment": ""
+          },
+          {
+            "revid": 55490177,
+            "parentid": 55441118,
+            "user": "91.180.199.229",
+            "anon": true,
+            "timestamp": "2020-01-20T03:43:21Z",
+            "size": 42576,
+            "comment": "/* Exotische natuurlijke taal */"
+          },
+          {
+            "revid": 55441118,
+            "parentid": 54607016,
+            "user": "3wisemen",
+            "timestamp": "2020-01-13T16:50:53Z",
+            "size": 42576,
+            "comment": "sp & tekstueel"
+          },
+          {
+            "revid": 54607016,
+            "parentid": 53860750,
+            "user": "TheBartgry",
+            "timestamp": "2019-09-17T21:33:26Z",
+            "size": 42544,
+            "comment": ""
+          },
+          {
+            "revid": 53860750,
+            "parentid": 53860641,
+            "user": "Drabkikker",
+            "timestamp": "2019-05-20T10:50:46Z",
+            "size": 42543,
+            "comment": "/* Proto-Romaans */"
+          },
+          {
+            "revid": 53860641,
+            "parentid": 53859427,
+            "user": "Drabkikker",
+            "timestamp": "2019-05-20T10:21:15Z",
+            "size": 42542,
+            "comment": "/* Proto-Romaans */ Poetsjes"
+          },
+          {
+            "revid": 53859427,
+            "parentid": 53858683,
+            "user": "SvenDK",
+            "timestamp": "2019-05-20T03:56:10Z",
+            "size": 42541,
+            "comment": "/* Proto-Romaans */"
+          },
+          {
+            "revid": 53858683,
+            "parentid": 53853699,
+            "user": "Ursulbrun",
+            "timestamp": "2019-05-19T21:02:34Z",
+            "size": 42537,
+            "comment": "/* Proto-Romaans */"
+          },
+          {
+            "revid": 53853699,
+            "parentid": 53853697,
+            "user": "SvenDK",
+            "timestamp": "2019-05-19T04:59:12Z",
+            "size": 42013,
+            "comment": "/* Proto-Romaans */"
+          },
+          {
+            "revid": 53853697,
+            "parentid": 53853685,
+            "user": "SvenDK",
+            "timestamp": "2019-05-19T04:58:33Z",
+            "size": 42012,
+            "comment": "Repareer [[WP:LND|link naar doorverwijspagina]] met [[G:ZM|Zeusmodus]], [[VRT]] → [[Vlaamse Radio- en Televisieomroeporganisatie]]"
+          },
+          {
+            "revid": 53853685,
+            "parentid": 53852613,
+            "user": "SvenDK",
+            "timestamp": "2019-05-19T04:51:48Z",
+            "size": 41967,
+            "comment": "/* Proto-Romaans */"
+          },
+          {
+            "revid": 53852613,
+            "parentid": 53852565,
+            "user": "Kattenkruid",
+            "timestamp": "2019-05-18T21:27:05Z",
+            "size": 41221,
+            "comment": "Nieuw onderzoek"
+          },
+          {
+            "revid": 53852565,
+            "parentid": 53851159,
+            "user": "Kattenkruid",
+            "timestamp": "2019-05-18T21:17:32Z",
+            "size": 40995,
+            "comment": "Wijzigingen door [[Special:Contributions/2A02:A03F:484F:5500:A501:2CE6:77D3:97D3|2A02:A03F:484F:5500:A501:2CE6:77D3:97D3]] ([[User talk:2A02:A03F:484F:5500:A501:2CE6:77D3:97D3|Overleg]]) hersteld tot de laatste versie door [[User:Magere Hein|Magere Hein]]"
+          },
+          {
+            "revid": 53851159,
+            "parentid": 53835955,
+            "user": "2A02:A03F:484F:5500:A501:2CE6:77D3:97D3",
+            "anon": true,
+            "timestamp": "2019-05-18T17:14:09Z",
+            "size": 40996,
+            "comment": "/* Dode lokale taal */"
+          },
+          {
+            "revid": 53835955,
+            "parentid": 53835930,
+            "user": "Magere Hein",
+            "timestamp": "2019-05-16T08:30:09Z",
+            "size": 40995,
+            "comment": "Bewerkingen door [[Special:Contributions/195.62.68.228|195.62.68.228]] ([[User talk:195.62.68.228|overleg]]) [[Help:Revert|teruggedraaid]] tot de laatste versie van Magere Hein. Kopieer en plak van http://www.rhovanion.nl/HTML/pagina_074.htm"
+          },
+          {
+            "revid": 53835930,
+            "parentid": 53835919,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T08:25:49Z",
+            "size": 68203,
+            "comment": "/* Versleuteling op basis van lettertekens */"
+          },
+          {
+            "revid": 53835919,
+            "parentid": 53835874,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T08:24:09Z",
+            "size": 68205,
+            "comment": "/* Hypothesen over de taal */ nieuwe inzichten"
+          },
+          {
+            "revid": 53835874,
+            "parentid": 53835803,
+            "user": "Magere Hein",
+            "timestamp": "2019-05-16T08:16:34Z",
+            "size": 40995,
+            "comment": "Bewerkingen door [[Special:Contributions/195.62.68.228|195.62.68.228]] ([[User talk:195.62.68.228|overleg]]) [[Help:Revert|teruggedraaid]] tot de laatste versie van Brimz. Kopieer en plak van https://www.vrt.be/vrtnws/nl/2019/05/15/onderzoeker-kraakt-de-voynich-code-honderd-jaar-oud-mysterie-va/"
+          },
+          {
+            "revid": 53835803,
+            "parentid": 53835688,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T08:07:21Z",
+            "size": 44124,
+            "comment": "nieuwe inzichten"
+          },
+          {
+            "revid": 53835688,
+            "parentid": 53835675,
+            "user": "Brimz",
+            "timestamp": "2019-05-16T07:50:45Z",
+            "size": 40995,
+            "comment": "ook hier staan nog wat bronloze stukken in"
+          },
+          {
+            "revid": 53835675,
+            "parentid": 53835670,
+            "user": "Magere Hein",
+            "timestamp": "2019-05-16T07:49:11Z",
+            "size": 41372,
+            "comment": "Versie 53835664 van [[Special:Contributions/195.62.68.228|195.62.68.228]] ([[User talk:195.62.68.228|overleg]]) ongedaan gemaakt - Kopieer en plak van https://www.vrt.be/vrtnws/nl/2019/05/15/onderzoeker-kraakt-de-voynich-code-honderd-jaar-oud-mysterie-va/"
+          },
+          {
+            "revid": 53835670,
+            "parentid": 53835664,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T07:48:30Z",
+            "size": 42861,
+            "comment": "/* Grap */ correctie in het licht van nieuwe ontdekking"
+          },
+          {
+            "revid": 53835664,
+            "parentid": 53835629,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T07:47:38Z",
+            "size": 42865,
+            "comment": "/* Dode lokale taal */ aanvulling"
+          },
+          {
+            "revid": 53835629,
+            "parentid": 53835399,
+            "user": "195.62.68.228",
+            "anon": true,
+            "timestamp": "2019-05-16T07:42:03Z",
+            "size": 41376,
+            "comment": "/* Hypothesen over de taal */ nieuwe informatie"
+          },
+          {
+            "revid": 53835399,
+            "parentid": 53835253,
+            "user": "Marrakech",
+            "timestamp": "2019-05-16T06:58:48Z",
+            "size": 40995,
+            "comment": "daar zijn de geleerden het nog niet over eens"
+          },
+          {
+            "revid": 53835253,
+            "parentid": 53746225,
+            "user": "Engels Belgium",
+            "timestamp": "2019-05-16T06:13:56Z",
+            "size": 40834,
+            "comment": "Misterie manuscriot opgelost door, Gerard Cheshire, een taalkundige van de universiteit van Bristol, had er slechts twee weken voor nodig om uit te dokteren dat het om een uitgestorven taal ging."
+          },
+          {
+            "revid": 53746225,
+            "parentid": 52740068,
+            "user": "Eniisi Lisika",
+            "timestamp": "2019-05-02T18:09:39Z",
+            "size": 40995,
+            "comment": ""
+          },
+          {
+            "revid": 52740068,
+            "parentid": 52740066,
+            "user": "2A02:1811:CC2F:8700:589F:3255:3FF:E297",
+            "anon": true,
+            "timestamp": "2018-12-05T19:06:44Z",
+            "size": 40966,
+            "comment": "/* Alchemie */"
+          },
+          {
+            "revid": 52740066,
+            "parentid": 52607492,
+            "user": "2A02:1811:CC2F:8700:589F:3255:3FF:E297",
+            "anon": true,
+            "timestamp": "2018-12-05T19:06:12Z",
+            "size": 40965,
+            "comment": "/* Alchemie */"
+          },
+          {
+            "revid": 52607492,
+            "parentid": 52293526,
+            "user": "Kattiel",
+            "timestamp": "2018-11-11T12:24:46Z",
+            "size": 40966,
+            "comment": "/* Plantkundig */ Venushaar (kamerplant)"
+          },
+          {
+            "revid": 52293526,
+            "parentid": 52101743,
+            "user": "Geerlings' robot",
+            "timestamp": "2018-09-20T20:52:02Z",
+            "size": 40943,
+            "comment": "-/- spaties voor ref (verzoek op [[WP:VPB]])"
+          },
+          {
+            "revid": 52101743,
+            "parentid": 51344857,
+            "user": "Jeroen N",
+            "timestamp": "2018-08-16T10:15:40Z",
+            "size": 40951,
+            "comment": "/* Tekst */ sp."
+          },
+          {
+            "revid": 51344857,
+            "parentid": 51344801,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-31T10:38:53Z",
+            "size": 40952,
+            "comment": "Hypothesen zijn geen theorieën"
+          },
+          {
+            "revid": 51344801,
+            "parentid": 51344787,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-31T10:24:11Z",
+            "size": 40910,
+            "comment": "sp"
+          },
+          {
+            "revid": 51344787,
+            "parentid": 51344781,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-31T10:19:20Z",
+            "size": 40910,
+            "comment": "sp"
+          },
+          {
+            "revid": 51344781,
+            "parentid": 51344774,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-31T10:17:57Z",
+            "size": 40912,
+            "comment": "/* Wilfrid Voynich */ 1999"
+          },
+          {
+            "revid": 51344774,
+            "parentid": 51279248,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-31T10:16:31Z",
+            "size": 40912,
+            "comment": "Kleine aanpassingen"
+          },
+          {
+            "revid": 51279248,
+            "parentid": 51279236,
+            "user": "Magere Hein",
+            "timestamp": "2018-03-19T22:16:43Z",
+            "size": 40477,
+            "comment": "Versie 51279236 van [[Special:Contributions/77.172.87.134|77.172.87.134]] ([[User talk:77.172.87.134|overleg]]) ongedaan gemaakt - heeft u daar een bron voor?"
+          },
+          {
+            "revid": 51279236,
+            "parentid": 51108420,
+            "user": "77.172.87.134",
+            "anon": true,
+            "timestamp": "2018-03-19T22:12:04Z",
+            "size": 40497,
+            "comment": ""
+          },
+          {
+            "revid": 51108420,
+            "parentid": 51108402,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-06T07:10:49Z",
+            "size": 40477,
+            "comment": "/* Jacobus Sinapius */ Accent staat op de a, niet ervoor: zie http://ciphermysteries.com/2011/02/08/naked-science-nat-geo-voynich-documentary"
+          },
+          {
+            "revid": 51108402,
+            "parentid": 51101375,
+            "user": "Drabkikker",
+            "timestamp": "2018-03-06T07:01:38Z",
+            "size": 40477,
+            "comment": "/* Wilfrid Voynich */ ref"
+          },
+          {
+            "revid": 51101375,
+            "parentid": 51053682,
+            "user": "Romaine",
+            "timestamp": "2018-03-05T02:37:30Z",
+            "size": 40432,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 51053682,
+            "parentid": 50575937,
+            "user": "Heinonlein",
+            "timestamp": "2018-02-25T18:46:35Z",
+            "size": 40478,
+            "comment": "[[:Categorie:Biologieboek]] toegevoegd ([[Wikipedia:HotCat|HotCat.js]])"
+          },
+          {
+            "revid": 50575937,
+            "parentid": 48489878,
+            "user": "PieterJanR",
+            "timestamp": "2017-12-20T12:39:33Z",
+            "size": 40451,
+            "comment": "Aanpassing externe link"
+          },
+          {
+            "revid": 48489878,
+            "parentid": 46464816,
+            "user": "Edoderoo",
+            "timestamp": "2017-01-28T10:27:38Z",
+            "size": 40482,
+            "comment": "nieuwe infobox, gelijk gebruikt"
+          },
+          {
+            "revid": 46464816,
+            "parentid": 45610994,
+            "user": "Maiella",
+            "timestamp": "2016-04-06T01:45:51Z",
+            "size": 39655,
+            "comment": "minus jaartallink, conform [[Help:Gebruik_van_links#Wanneer_is_een_link_functioneel.3F]], 3e alinea -- details"
+          },
+          {
+            "revid": 45610994,
+            "parentid": 45537619,
+            "user": "Vysotsky",
+            "timestamp": "2015-12-26T12:42:50Z",
+            "size": 39725,
+            "comment": "/* Oud-Mexicaans */ anglicisme"
+          },
+          {
+            "revid": 45537619,
+            "parentid": 45384995,
+            "user": "Marrakech",
+            "timestamp": "2015-12-15T08:20:55Z",
+            "size": 39720,
+            "comment": "/* Doorbraak in ontcijfering? */"
+          },
+          {
+            "revid": 45384995,
+            "parentid": 45384986,
+            "user": "Kleuske",
+            "timestamp": "2015-11-23T10:27:42Z",
+            "size": 39729,
+            "comment": "Wijzigingen door [[Special:Contributions/212.88.227.155|212.88.227.155]] ([[User talk:212.88.227.155|Overleg]]) hersteld tot de laatste versie door [[User:Toth|Toth]]"
+          },
+          {
+            "revid": 45384986,
+            "parentid": 44986119,
+            "user": "212.88.227.155",
+            "anon": true,
+            "timestamp": "2015-11-23T10:27:05Z",
+            "size": 37762,
+            "comment": ""
+          },
+          {
+            "revid": 44986119,
+            "parentid": 44986065,
+            "user": "Toth",
+            "timestamp": "2015-09-28T17:30:24Z",
+            "size": 39729,
+            "comment": "Wijzigingen door [[Special:Contributions/62.238.87.200|62.238.87.200]] ([[User talk:62.238.87.200|Overleg]]) hersteld tot de laatste versie door [[User:84.82.6.200|84.82.6.200]]"
+          },
+          {
+            "revid": 44986065,
+            "parentid": 44986057,
+            "user": "62.238.87.200",
+            "anon": true,
+            "timestamp": "2015-09-28T17:23:28Z",
+            "size": 39728,
+            "comment": "/* Astrologisch herbarium */"
+          },
+          {
+            "revid": 44986057,
+            "parentid": 44116374,
+            "user": "62.238.87.200",
+            "anon": true,
+            "timestamp": "2015-09-28T17:22:14Z",
+            "size": 39756,
+            "comment": "/* Astrologisch herbarium */"
+          },
+          {
+            "revid": 44116374,
+            "parentid": 43500311,
+            "user": "84.82.6.200",
+            "anon": true,
+            "timestamp": "2015-05-08T22:31:09Z",
+            "size": 39729,
+            "comment": "/* Verschillende auteurs */"
+          },
+          {
+            "revid": 43500311,
+            "parentid": 43412066,
+            "user": "Toth",
+            "timestamp": "2015-03-05T15:46:28Z",
+            "size": 39725,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 43412066,
+            "parentid": 43412000,
+            "user": "Magere Hein",
+            "timestamp": "2015-02-20T23:23:45Z",
+            "size": 39725,
+            "comment": "Wijzigingen door [[Special:Contributions/83.117.215.8|83.117.215.8]] ([[User talk:83.117.215.8|Overleg]]) hersteld tot de laatste versie door [[User:Tekstman|Tekstman]]"
+          },
+          {
+            "revid": 43412000,
+            "parentid": 43411995,
+            "user": "83.117.215.8",
+            "anon": true,
+            "timestamp": "2015-02-20T23:08:58Z",
+            "size": 39726,
+            "comment": ""
+          },
+          {
+            "revid": 43411995,
+            "parentid": 42986500,
+            "user": "83.117.215.8",
+            "anon": true,
+            "timestamp": "2015-02-20T23:07:41Z",
+            "size": 39784,
+            "comment": ""
+          },
+          {
+            "revid": 42986500,
+            "parentid": 42985701,
+            "user": "Tekstman",
+            "timestamp": "2015-01-12T22:19:10Z",
+            "size": 39725,
+            "comment": "/* Oud-Mexicaans */"
+          },
+          {
+            "revid": 42985701,
+            "parentid": 42960321,
+            "user": "MADe",
+            "timestamp": "2015-01-12T20:30:00Z",
+            "size": 39728,
+            "comment": "/* Echte taal */"
+          },
+          {
+            "revid": 42960321,
+            "parentid": 41971322,
+            "user": "Sir Iain",
+            "timestamp": "2015-01-09T16:23:50Z",
+            "size": 40044,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 41971322,
+            "parentid": 40783600,
+            "user": "Pompidombot",
+            "timestamp": "2014-08-30T09:10:13Z",
+            "size": 40041,
+            "comment": "/* Externe links */status artikel loopt nu via Wikidata"
+          },
+          {
+            "revid": 40783600,
+            "parentid": 40783591,
+            "user": "ErikvanB",
+            "timestamp": "2014-03-14T11:44:55Z",
+            "size": 40118,
+            "comment": "/* Oud-Mexicaans */"
+          },
+          {
+            "revid": 40783591,
+            "parentid": 40783560,
+            "user": "ErikvanB",
+            "timestamp": "2014-03-14T11:44:10Z",
+            "size": 40120,
+            "comment": "\"Doorbraak in ontcijfering?\" kan misschien beter zoiets worden als \"Mogelijke ontcijfering\" of \"Poging tot ontcijfering\""
+          },
+          {
+            "revid": 40783560,
+            "parentid": 40483111,
+            "user": "91.213.95.3",
+            "anon": true,
+            "timestamp": "2014-03-14T11:39:56Z",
+            "size": 40120,
+            "comment": ""
+          },
+          {
+            "revid": 40483111,
+            "parentid": 40483080,
+            "user": "Nukemduke",
+            "timestamp": "2014-02-16T10:51:43Z",
+            "size": 39275,
+            "comment": "/* Oud-Mexicaans */"
+          },
+          {
+            "revid": 40483080,
+            "parentid": 40378857,
+            "user": "Nukemduke",
+            "timestamp": "2014-02-16T10:48:11Z",
+            "size": 39270,
+            "comment": "/* Theorieën over de taal */"
+          },
+          {
+            "revid": 40378857,
+            "parentid": 40291994,
+            "user": "Adnergje",
+            "timestamp": "2014-02-10T22:16:35Z",
+            "size": 38787,
+            "comment": "etalagesjabloon naar beneden en parameters ingevuld, zie [[Overleg Wikipedia:Etalage#Datum van opname]]"
+          },
+          {
+            "revid": 40291994,
+            "parentid": 40193027,
+            "user": "JanB46",
+            "timestamp": "2014-01-31T22:27:01Z",
+            "size": 38768,
+            "comment": "Zie overlegpagina"
+          },
+          {
+            "revid": 40193027,
+            "parentid": 40192765,
+            "user": "Andre Engels",
+            "timestamp": "2014-01-22T11:54:19Z",
+            "size": 38816,
+            "comment": "Versie 40192765 van [[Special:Contributions/95.97.235.41|95.97.235.41]] ([[User talk:95.97.235.41|overleg]]) ongedaan gemaakt. - herkennen van planten, hoe loffelijk ook, heeft niets met ontcijferen manuscript te maken"
+          },
+          {
+            "revid": 40192765,
+            "parentid": 39502494,
+            "user": "95.97.235.41",
+            "anon": true,
+            "timestamp": "2014-01-22T11:21:38Z",
+            "size": 39253,
+            "comment": ""
+          },
+          {
+            "revid": 39502494,
+            "parentid": 39502152,
+            "user": "Kleuske",
+            "timestamp": "2013-11-24T11:45:28Z",
+            "size": 38816,
+            "comment": "Wijzigingen door [[Special:Contributions/62.131.8.52|62.131.8.52]] ([[User talk:62.131.8.52|Overleg]]) hersteld tot de laatste versie door [[User:EmausBot|EmausBot]]"
+          },
+          {
+            "revid": 39502152,
+            "parentid": 39498709,
+            "user": "62.131.8.52",
+            "anon": true,
+            "timestamp": "2013-11-24T11:03:30Z",
+            "size": 38159,
+            "comment": "/* Plantkundig */"
+          },
+          {
+            "revid": 39498709,
+            "parentid": 38382695,
+            "user": "EmausBot",
+            "timestamp": "2013-11-23T19:08:57Z",
+            "size": 38816,
+            "comment": "Robot: [[es:Manuscrito Voynich]] is een voormalig uitgelicht artikel"
+          },
+          {
+            "revid": 38382695,
+            "parentid": 38381979,
+            "user": "SanderO",
+            "timestamp": "2013-07-03T08:21:16Z",
+            "size": 38830,
+            "comment": "Versie 38381979 van [[Special:Contributions/77.161.123.166|77.161.123.166]] ([[User talk:77.161.123.166|overleg]]) ongedaan gemaakt - Graag met bron, geen oeverloos gefantaseer in een encyclopedie"
+          },
+          {
+            "revid": 38381979,
+            "parentid": 38277738,
+            "user": "77.161.123.166",
+            "anon": true,
+            "timestamp": "2013-07-03T07:21:17Z",
+            "size": 39796,
+            "comment": "/* Echte taal */"
+          },
+          {
+            "revid": 38277738,
+            "parentid": 38277650,
+            "user": "ErikvanB",
+            "timestamp": "2013-06-25T17:45:35Z",
+            "size": 38830,
+            "comment": ""
+          },
+          {
+            "revid": 38277650,
+            "parentid": 38277623,
+            "user": "ErikvanB",
+            "timestamp": "2013-06-25T17:38:24Z",
+            "size": 38727,
+            "comment": "het is tenslotte een etalageartikel"
+          },
+          {
+            "revid": 38277623,
+            "parentid": 38277599,
+            "user": "ErikvanB",
+            "timestamp": "2013-06-25T17:35:52Z",
+            "size": 38702,
+            "comment": "verplaatst - Internet Archive en Yale geven min of meer dezelfde informatie"
+          },
+          {
+            "revid": 38277599,
+            "parentid": 38277534,
+            "user": "ErikvanB",
+            "timestamp": "2013-06-25T17:34:45Z",
+            "size": 38702,
+            "comment": ""
+          },
+          {
+            "revid": 38277534,
+            "parentid": 38277506,
+            "user": "ErikvanB",
+            "timestamp": "2013-06-25T17:28:00Z",
+            "size": 38727,
+            "comment": "zal even de externe links fatsoeneren, want dat ziet er niet uit..."
+          },
+          {
+            "revid": 38277506,
+            "parentid": 38240997,
+            "user": "Nukemduke",
+            "timestamp": "2013-06-25T17:25:00Z",
+            "size": 38739,
+            "comment": "k"
+          },
+          {
+            "revid": 38240997,
+            "parentid": 38239538,
+            "user": "Plaats",
+            "timestamp": "2013-06-24T12:40:23Z",
+            "size": 38420,
+            "comment": "/* Externe links */ Taal"
+          },
+          {
+            "revid": 38239538,
+            "parentid": 38238397,
+            "user": "Lexw",
+            "timestamp": "2013-06-24T10:10:36Z",
+            "size": 38420,
+            "comment": "/* Externe links */"
+          },
+          {
+            "revid": 38238397,
+            "parentid": 38217667,
+            "user": "SanderO",
+            "timestamp": "2013-06-24T08:02:27Z",
+            "size": 38301,
+            "comment": "Beetje poetsen onderaan, ETALAGE terug"
+          },
+          {
+            "revid": 38217667,
+            "parentid": 38217338,
+            "user": "Larsnl",
+            "timestamp": "2013-06-23T18:00:00Z",
+            "size": 38267,
+            "comment": "fix in externe links"
+          },
+          {
+            "revid": 38217338,
+            "parentid": 38217332,
+            "user": "178.117.170.237",
+            "anon": true,
+            "timestamp": "2013-06-23T17:39:15Z",
+            "size": 38282,
+            "comment": "/* Grap */"
+          },
+          {
+            "revid": 38217332,
+            "parentid": 38217294,
+            "user": "178.117.170.237",
+            "anon": true,
+            "timestamp": "2013-06-23T17:38:52Z",
+            "size": 38293,
+            "comment": "/* Grap */"
+          },
+          {
+            "revid": 38217294,
+            "parentid": 38215589,
+            "user": "178.117.170.237",
+            "anon": true,
+            "timestamp": "2013-06-23T17:36:57Z",
+            "size": 38065,
+            "comment": "/* Grap */"
+          },
+          {
+            "revid": 38215589,
+            "parentid": 37599510,
+            "user": "MADe",
+            "timestamp": "2013-06-23T15:38:00Z",
+            "size": 37924,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 37599510,
+            "parentid": 35609539,
+            "user": "Blackpen",
+            "timestamp": "2013-05-11T12:43:05Z",
+            "size": 37772,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 35609539,
+            "parentid": 34679915,
+            "user": "Addbot",
+            "timestamp": "2013-03-11T15:55:25Z",
+            "size": 37749,
+            "comment": "[[Gebruiker:Addbot|Robot:]] Verplaatsing van 45 interwikilinks. Deze staan nu op [[d:|Wikidata]] onder [[d:q179492]]"
+          },
+          {
+            "revid": 34679915,
+            "parentid": 33432606,
+            "user": "YFdyh-bot",
+            "timestamp": "2013-02-02T11:16:19Z",
+            "size": 39141,
+            "comment": "r2.7.3) (Robot: toegevoegd: [[kk:Войнич қолжазбасы]]"
+          },
+          {
+            "revid": 33432606,
+            "parentid": 32770086,
+            "user": "MerlIwBot",
+            "timestamp": "2012-11-02T01:00:26Z",
+            "size": 39100,
+            "comment": "Robot: toegevoegd: [[hy:Վոյնիչի ձեռագիր]]"
+          },
+          {
+            "revid": 32770086,
+            "parentid": 32568206,
+            "user": "MerlIwBot",
+            "timestamp": "2012-09-15T11:56:30Z",
+            "size": 39063,
+            "comment": "Robot: toegevoegd: [[vep:Voiničan käzikirjutuz]]"
+          },
+          {
+            "revid": 32568206,
+            "parentid": 31725973,
+            "user": "Druifkes",
+            "timestamp": "2012-09-01T10:05:49Z",
+            "size": 39031,
+            "comment": "/* Versleuteling op basis van lettertekens */ geen uitleg waarom er twijfel is bij de bewering"
+          },
+          {
+            "revid": 31725973,
+            "parentid": 31725955,
+            "user": "ErikvanB",
+            "timestamp": "2012-07-02T16:33:07Z",
+            "size": 39071,
+            "comment": "Versie 31725955 van [[Special:Contributions/94.212.161.83|94.212.161.83]] ([[User talk:94.212.161.83|overleg]]) ongedaan gemaakt."
+          },
+          {
+            "revid": 31725955,
+            "parentid": 30690130,
+            "user": "94.212.161.83",
+            "anon": true,
+            "timestamp": "2012-07-02T16:29:42Z",
+            "size": 39072,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 30690130,
+            "parentid": 30562788,
+            "user": "195.240.232.254",
+            "anon": true,
+            "timestamp": "2012-05-14T08:27:26Z",
+            "size": 39071,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 30562788,
+            "parentid": 29755442,
+            "user": "Dinamik-bot",
+            "timestamp": "2012-05-02T16:00:19Z",
+            "size": 39070,
+            "comment": "r2.6.5) (robot Erbij: [[bn:ভয়নেচ পাণ্ডুলিপি]]"
+          },
+          {
+            "revid": 29755442,
+            "parentid": 29002212,
+            "user": "EmausBot",
+            "timestamp": "2012-03-02T06:01:51Z",
+            "size": 39013,
+            "comment": "Robot: [[is:Voynich-handritið]] is een goed artikel"
+          },
+          {
+            "revid": 29002212,
+            "parentid": 28995045,
+            "user": "Minsbot",
+            "timestamp": "2012-01-09T23:33:21Z",
+            "size": 38998,
+            "comment": "r2.7.2) (Robot: gewijzigd: [[az:Voyniç əlyazması]]"
+          },
+          {
+            "revid": 28995045,
+            "parentid": 28301744,
+            "user": "Luckas-bot",
+            "timestamp": "2012-01-09T14:12:27Z",
+            "size": 38997,
+            "comment": "r2.7.1) (Robot: toegevoegd: [[az:Voynic əlyazması]]"
+          },
+          {
+            "revid": 28301744,
+            "parentid": 27829148,
+            "user": "Luckas-bot",
+            "timestamp": "2011-11-29T14:50:31Z",
+            "size": 38971,
+            "comment": "r2.7.1) (Robot: toegevoegd: [[ms:Manuskrip Voynich]]"
+          },
+          {
+            "revid": 27829148,
+            "parentid": 26928021,
+            "user": "ChuispastonBot",
+            "timestamp": "2011-10-27T23:54:58Z",
+            "size": 38946,
+            "comment": "r2.7.1) (Robot: toegevoegd: [[simple:Voynich manuscript]]"
+          },
+          {
+            "revid": 26928021,
+            "parentid": 25111037,
+            "user": "Luckas-bot",
+            "timestamp": "2011-08-19T11:18:41Z",
+            "size": 38916,
+            "comment": "r2.7.1) (Robot: toegevoegd: [[ku:Destnivîsara Voynich]]"
+          },
+          {
+            "revid": 25111037,
+            "parentid": 24964425,
+            "user": "MystBot",
+            "timestamp": "2011-04-05T14:46:03Z",
+            "size": 38887,
+            "comment": "r2.7.1) (robot Anders: [[th:ข้อเขียนวอยนิช]]"
+          },
+          {
+            "revid": 24964425,
+            "parentid": 24375661,
+            "user": "Cycn",
+            "timestamp": "2011-03-26T12:44:04Z",
+            "size": 38887,
+            "comment": "[[:Categorie:Onopgelost probleem]] verwijderd ([[Wikipedia:HotCat|HotCat.js]])"
+          },
+          {
+            "revid": 24375661,
+            "parentid": 24374364,
+            "user": "Compro",
+            "timestamp": "2011-02-13T01:44:28Z",
+            "size": 38921,
+            "comment": "/* Kunstmatige taal */ +wikilink"
+          },
+          {
+            "revid": 24374364,
+            "parentid": 24363973,
+            "user": "RomaineBot",
+            "timestamp": "2011-02-12T22:44:52Z",
+            "size": 38884,
+            "comment": "Invulling parameters sjabloon"
+          },
+          {
+            "revid": 24363973,
+            "parentid": 24355698,
+            "user": "Muijz",
+            "timestamp": "2011-02-12T08:37:03Z",
+            "size": 38874,
+            "comment": "stijl; links; {feit}"
+          },
+          {
+            "revid": 24355698,
+            "parentid": 24354471,
+            "user": "Lexw",
+            "timestamp": "2011-02-11T14:54:16Z",
+            "size": 38795,
+            "comment": "/* Geschiedenis */ +reftitel"
+          },
+          {
+            "revid": 24354471,
+            "parentid": 24354452,
+            "user": "Sonty567",
+            "timestamp": "2011-02-11T13:18:46Z",
+            "size": 38742,
+            "comment": "lk"
+          },
+          {
+            "revid": 24354452,
+            "parentid": 24354433,
+            "user": "Sonty567",
+            "timestamp": "2011-02-11T13:17:04Z",
+            "size": 38742,
+            "comment": "/* Geschiedenis */ lk"
+          },
+          {
+            "revid": 24354433,
+            "parentid": 24354139,
+            "user": "Sonty567",
+            "timestamp": "2011-02-11T13:16:18Z",
+            "size": 38738,
+            "comment": "/* Geschiedenis */ red"
+          },
+          {
+            "revid": 24354139,
+            "parentid": 24354016,
+            "user": "80.101.141.64",
+            "anon": true,
+            "timestamp": "2011-02-11T12:49:43Z",
+            "size": 38752,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 24354016,
+            "parentid": 24354001,
+            "user": "80.101.141.64",
+            "anon": true,
+            "timestamp": "2011-02-11T12:37:29Z",
+            "size": 38674,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 24354001,
+            "parentid": 24329750,
+            "user": "80.101.141.64",
+            "anon": true,
+            "timestamp": "2011-02-11T12:35:26Z",
+            "size": 38634,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 24329750,
+            "parentid": 24186473,
+            "user": "RomaineBot",
+            "timestamp": "2011-02-09T10:20:02Z",
+            "size": 38339,
+            "comment": "Aanpassing sjabloon"
+          },
+          {
+            "revid": 24186473,
+            "parentid": 24183407,
+            "user": "Dartelaar",
+            "timestamp": "2011-01-29T20:16:51Z",
+            "size": 38326,
+            "comment": "-oud bronsjabloon +appendix"
+          },
+          {
+            "revid": 24183407,
+            "parentid": 24133519,
+            "user": "Onderwijsgek",
+            "timestamp": "2011-01-29T16:11:25Z",
+            "size": 38312,
+            "comment": "-interpretatie zonder bron"
+          },
+          {
+            "revid": 24133519,
+            "parentid": 24132800,
+            "user": "Jcb",
+            "timestamp": "2011-01-25T15:06:30Z",
+            "size": 38339,
+            "comment": "+ogg - [[Wikipedia:Wikiproject/Gesproken Wikipedia|Help mee! - Spreek ook eens een artikel in!]]"
+          },
+          {
+            "revid": 24132800,
+            "parentid": 23651604,
+            "user": "Jcb",
+            "timestamp": "2011-01-25T14:09:12Z",
+            "size": 38323,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 23651604,
+            "parentid": 22983774,
+            "user": "CommonsDelinker",
+            "timestamp": "2010-12-19T20:38:36Z",
+            "size": 38320,
+            "comment": "[[commons:Image:F78r.jpg|F78r.jpg]] vervangen door [[commons:Image:Voynich_Manuscript_(141).jpg|Voynich_Manuscript_(141).jpg]]. [[commons:User:Túrelio|Túrelio]]: exact or scaled-down duplicate"
+          },
+          {
+            "revid": 22983774,
+            "parentid": 22712865,
+            "user": "Knudde Kjell",
+            "timestamp": "2010-10-19T11:22:06Z",
+            "size": 38300,
+            "comment": ""
+          },
+          {
+            "revid": 22712865,
+            "parentid": 22607216,
+            "user": "ArthurBot",
+            "timestamp": "2010-09-22T12:53:25Z",
+            "size": 38277,
+            "comment": "robot Erbij: [[uk:Рукопис Войнича]]"
+          },
+          {
+            "revid": 22607216,
+            "parentid": 22564036,
+            "user": "CommonsDelinker",
+            "timestamp": "2010-09-12T21:30:06Z",
+            "size": 38240,
+            "comment": "[[commons:Image:F75r.jpg|F75r.jpg]] vervangen door [[commons:Image:Voynich_Manuscript_(135).jpg|Voynich_Manuscript_(135).jpg]]. [[commons:User:Túrelio|Túrelio]]: exact or scaled-down duplicate"
+          },
+          {
+            "revid": 22564036,
+            "parentid": 22250576,
+            "user": "DaB.",
+            "timestamp": "2010-09-08T22:52:36Z",
+            "size": 38220,
+            "comment": "replace a to-deleted-picture"
+          },
+          {
+            "revid": 22250576,
+            "parentid": 21904860,
+            "user": "BotteHarry",
+            "timestamp": "2010-08-15T21:30:01Z",
+            "size": 38222,
+            "comment": "Botgeholpen oplossing voor doorverwijzing: [[Enoch]] - Verwijzing(en) gewijzigd naar [[Henoch]]"
+          },
+          {
+            "revid": 21904860,
+            "parentid": 21829280,
+            "user": "77.163.159.230",
+            "anon": true,
+            "timestamp": "2010-07-18T13:41:30Z",
+            "size": 38221,
+            "comment": "/* Steganografie */"
+          },
+          {
+            "revid": 21829280,
+            "parentid": 21829103,
+            "user": "LucienBOT",
+            "timestamp": "2010-07-10T12:07:59Z",
+            "size": 38182,
+            "comment": "robot Erbij: [[gl:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 21829103,
+            "parentid": 21825736,
+            "user": "89.132.168.209",
+            "anon": true,
+            "timestamp": "2010-07-10T11:46:28Z",
+            "size": 38156,
+            "comment": "it was a false link, of course"
+          },
+          {
+            "revid": 21825736,
+            "parentid": 21825728,
+            "user": "Luckas-bot",
+            "timestamp": "2010-07-09T22:56:07Z",
+            "size": 38229,
+            "comment": "robot Erbij: [[gl:Rindfleischetikettierungsüberwachungsaufgabenübertragungsgesetz]]"
+          },
+          {
+            "revid": 21825728,
+            "parentid": 21696351,
+            "user": "Luckas-bot",
+            "timestamp": "2010-07-09T22:54:40Z",
+            "size": 38182,
+            "comment": "robot Erbij: [[gl:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 21696351,
+            "parentid": 21404384,
+            "user": "Erik Wannee",
+            "timestamp": "2010-06-27T11:35:41Z",
+            "size": 38156,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 21404384,
+            "parentid": 21386422,
+            "user": "LinkFA-Bot",
+            "timestamp": "2010-06-03T11:48:51Z",
+            "size": 38134,
+            "comment": "Bot: [[Template:Link FA|Link FA]] +hu"
+          },
+          {
+            "revid": 21386422,
+            "parentid": 21385057,
+            "user": "VolkovBot",
+            "timestamp": "2010-06-01T18:29:07Z",
+            "size": 38119,
+            "comment": "robot Anders: [[la:Codex Voynich]]"
+          },
+          {
+            "revid": 21385057,
+            "parentid": 21249989,
+            "user": "SieBot",
+            "timestamp": "2010-06-01T16:45:08Z",
+            "size": 38135,
+            "comment": "robot Anders: [[la:Chirographus Vilfridi Voynich]]"
+          },
+          {
+            "revid": 21249989,
+            "parentid": 20595867,
+            "user": "CarsracBot",
+            "timestamp": "2010-05-20T18:45:56Z",
+            "size": 38135,
+            "comment": "Botgeholpen doorverwijzing: [[Frascati]] - Verwijzing(en) gewijzigd naar [[Frascati (plaats)]]"
+          },
+          {
+            "revid": 20595867,
+            "parentid": 20171734,
+            "user": "LinkFA-Bot",
+            "timestamp": "2010-03-31T06:25:34Z",
+            "size": 38117,
+            "comment": "Bot: [[Template:Link FA|Link FA]] -ru"
+          },
+          {
+            "revid": 20171734,
+            "parentid": 20165873,
+            "user": "SieBot",
+            "timestamp": "2010-02-23T01:24:09Z",
+            "size": 38131,
+            "comment": "robot Anders: [[lt:Voiničiaus rankraštis]]"
+          },
+          {
+            "revid": 20165873,
+            "parentid": 19857834,
+            "user": "Idioma-bot",
+            "timestamp": "2010-02-22T15:17:29Z",
+            "size": 38131,
+            "comment": "robot Erbij: [[lt:Voinyčiaus rankraštis]]"
+          },
+          {
+            "revid": 19857834,
+            "parentid": 19853834,
+            "user": "Devon1980",
+            "timestamp": "2010-01-29T14:32:06Z",
+            "size": 38100,
+            "comment": "voorwerp > onderwerp"
+          },
+          {
+            "revid": 19853834,
+            "parentid": 19281304,
+            "user": "80.57.111.156",
+            "anon": true,
+            "timestamp": "2010-01-29T07:58:52Z",
+            "size": 38099,
+            "comment": "/* Exotische natuurlijke taal */ +ref"
+          },
+          {
+            "revid": 19281304,
+            "parentid": 19281267,
+            "user": "Kleuske",
+            "timestamp": "2009-12-11T15:13:08Z",
+            "size": 37989,
+            "comment": "Versie 19281267 van [[Special:Contributions/81.175.86.110|81.175.86.110]] ([[User talk:81.175.86.110|overleg]]) ongedaan gemaakt."
+          },
+          {
+            "revid": 19281267,
+            "parentid": 18282780,
+            "user": "81.175.86.110",
+            "anon": true,
+            "timestamp": "2009-12-11T15:09:03Z",
+            "size": 37993,
+            "comment": ""
+          },
+          {
+            "revid": 18282780,
+            "parentid": 18227666,
+            "user": "J.Grandgagnage",
+            "timestamp": "2009-09-18T14:13:41Z",
+            "size": 37989,
+            "comment": "+cat."
+          },
+          {
+            "revid": 18227666,
+            "parentid": 18152463,
+            "user": "Xqbot",
+            "timestamp": "2009-09-13T00:49:58Z",
+            "size": 37966,
+            "comment": "robot Anders: [[fa:دست‌نوشته‌های ووینیچ]]"
+          },
+          {
+            "revid": 18152463,
+            "parentid": 17548128,
+            "user": "Amirobot",
+            "timestamp": "2009-09-05T21:26:20Z",
+            "size": 37962,
+            "comment": "robot  Erbij: [[fa:دست نوشته‌های وینیش]]"
+          },
+          {
+            "revid": 17548128,
+            "parentid": 16884132,
+            "user": "Xqbot",
+            "timestamp": "2009-07-13T10:36:43Z",
+            "size": 37917,
+            "comment": "robot Erbij: [[th:ข้อเขียนวอยนิค]]; cosmetische veranderingen"
+          },
+          {
+            "revid": 16884132,
+            "parentid": 16501620,
+            "user": "DumZiBoT",
+            "timestamp": "2009-05-20T07:17:05Z",
+            "size": 37835,
+            "comment": "robot  Anders: [[he:כתב יד וויניץ']]"
+          },
+          {
+            "revid": 16501620,
+            "parentid": 16203735,
+            "user": "BotMultichill",
+            "timestamp": "2009-04-20T17:57:01Z",
+            "size": 37834,
+            "comment": "Bot: Adding {{Commonscat|Voynich manuscript}}"
+          },
+          {
+            "revid": 16203735,
+            "parentid": 15446131,
+            "user": "RudolphousBot",
+            "timestamp": "2009-03-28T12:14:55Z",
+            "size": 37800,
+            "comment": "Elinkkop"
+          },
+          {
+            "revid": 15446131,
+            "parentid": 15191758,
+            "user": "Obersachsebot",
+            "timestamp": "2009-01-31T08:07:37Z",
+            "size": 37802,
+            "comment": "robot  Anders: [[ar:مخطوطة فوينيتش]]"
+          },
+          {
+            "revid": 15191758,
+            "parentid": 15139626,
+            "user": "LinkFA-Bot",
+            "timestamp": "2009-01-08T12:22:16Z",
+            "size": 37800,
+            "comment": "Bot: [[Template:Link FA|Link FA]] -'fr'"
+          },
+          {
+            "revid": 15139626,
+            "parentid": 15100832,
+            "user": "SilvonenBot",
+            "timestamp": "2009-01-04T06:48:53Z",
+            "size": 37815,
+            "comment": "robot  Anders: [[ar:مخطوطة فوينيخ]]"
+          },
+          {
+            "revid": 15100832,
+            "parentid": 15075900,
+            "user": "81.82.6.231",
+            "anon": true,
+            "timestamp": "2009-01-01T10:46:22Z",
+            "size": 37813,
+            "comment": "/* Edward Kelley */"
+          },
+          {
+            "revid": 15075900,
+            "parentid": 14674948,
+            "user": "TaBOT-zerem",
+            "timestamp": "2008-12-29T19:59:41Z",
+            "size": 37760,
+            "comment": "robot  Erbij: [[ar:مخطوطة فونيخ]]"
+          },
+          {
+            "revid": 14674948,
+            "parentid": 14671178,
+            "user": "Louperibot",
+            "timestamp": "2008-11-26T14:29:02Z",
+            "size": 37729,
+            "comment": "robot  Anders: [[he:כתב יד וויניך]]"
+          },
+          {
+            "revid": 14671178,
+            "parentid": 14669501,
+            "user": "LinkFA-Bot",
+            "timestamp": "2008-11-26T06:58:05Z",
+            "size": 37736,
+            "comment": "Bot: [[Template:Link FA|Link FA]] +'fr'"
+          },
+          {
+            "revid": 14669501,
+            "parentid": 14384599,
+            "user": "Sardur",
+            "timestamp": "2008-11-25T23:10:16Z",
+            "size": 37721,
+            "comment": "/* Grap */ label withdrawn"
+          },
+          {
+            "revid": 14384599,
+            "parentid": 14279826,
+            "user": "Zorrobot",
+            "timestamp": "2008-11-02T01:44:10Z",
+            "size": 37736,
+            "comment": "robot  Erbij: [[no:Voynich-manuskriptet]]"
+          },
+          {
+            "revid": 14279826,
+            "parentid": 14152955,
+            "user": "Simeon",
+            "timestamp": "2008-10-24T15:00:40Z",
+            "size": 37708,
+            "comment": "[[:Categorie:Onopgelost probleem]] toegevoegd ([[Wikipedia:HotCat|HotCat.js]])"
+          },
+          {
+            "revid": 14152955,
+            "parentid": 14069521,
+            "user": "Khx023",
+            "timestamp": "2008-10-12T09:29:46Z",
+            "size": 37674,
+            "comment": "/* Theorieën over de taal */ afbeelding Alberti vervangen door commonsexemplaar"
+          },
+          {
+            "revid": 14069521,
+            "parentid": 14032813,
+            "user": "TXiKiBoT",
+            "timestamp": "2008-10-04T11:57:32Z",
+            "size": 37686,
+            "comment": "robot  Erbij: [[sr:Војнићев рукопис]]"
+          },
+          {
+            "revid": 14032813,
+            "parentid": 13983938,
+            "user": "LinkFA-Bot",
+            "timestamp": "2008-10-01T05:03:22Z",
+            "size": 37647,
+            "comment": "Bot: [[Template:Link FA|Link FA]] +'eo', -'en'"
+          },
+          {
+            "revid": 13983938,
+            "parentid": 13765126,
+            "user": "Meinbur",
+            "timestamp": "2008-09-26T02:40:17Z",
+            "size": 37647,
+            "comment": ""
+          },
+          {
+            "revid": 13765126,
+            "parentid": 13184480,
+            "user": "Nallimbot",
+            "timestamp": "2008-09-03T23:03:19Z",
+            "size": 37646,
+            "comment": "robot  Anders: [[cs:Vojničův rukopis]]"
+          },
+          {
+            "revid": 13184480,
+            "parentid": 12745858,
+            "user": "CarsracBot",
+            "timestamp": "2008-07-19T02:54:26Z",
+            "size": 37649,
+            "comment": "Robot-geholpen doorverwijzing: [[Waterman]] - Link(s) veranderd naar [[Waterman (astronomie)]]"
+          },
+          {
+            "revid": 12745858,
+            "parentid": 11277987,
+            "user": "MelancholieBot",
+            "timestamp": "2008-06-15T09:26:30Z",
+            "size": 37627,
+            "comment": "robot  Anders: [[la:Manuscriptum Vilfridi Voynich]]"
+          },
+          {
+            "revid": 11277987,
+            "parentid": 11065071,
+            "user": "Algont",
+            "timestamp": "2008-02-15T14:51:05Z",
+            "size": 37624,
+            "comment": "wl"
+          },
+          {
+            "revid": 11065071,
+            "parentid": 11063726,
+            "user": "Alexanderv",
+            "timestamp": "2008-01-29T18:18:24Z",
+            "size": 37608,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 11063726,
+            "parentid": 11063502,
+            "user": "Wester2005",
+            "timestamp": "2008-01-29T16:06:47Z",
+            "size": 37600,
+            "comment": "/* Verschillende auteurs */"
+          },
+          {
+            "revid": 11063502,
+            "parentid": 11063459,
+            "user": "Wester2005",
+            "timestamp": "2008-01-29T15:49:21Z",
+            "size": 37601,
+            "comment": ""
+          },
+          {
+            "revid": 11063459,
+            "parentid": 11060510,
+            "user": "Wester2005",
+            "timestamp": "2008-01-29T15:46:17Z",
+            "size": 37597,
+            "comment": ""
+          },
+          {
+            "revid": 11060510,
+            "parentid": 11059573,
+            "user": "Lexw",
+            "timestamp": "2008-01-29T11:29:34Z",
+            "size": 37600,
+            "comment": "/* Alchemisch herbarium */ \"alchemisch\" is geen nederlands woord"
+          },
+          {
+            "revid": 11059573,
+            "parentid": 10768943,
+            "user": "Notum-sit",
+            "timestamp": "2008-01-29T09:33:01Z",
+            "size": 37596,
+            "comment": "/* Beschrijving */ lf vellum>perkament"
+          },
+          {
+            "revid": 10768943,
+            "parentid": 10754749,
+            "user": "Jeroenbot",
+            "timestamp": "2008-01-06T20:45:26Z",
+            "size": 37586,
+            "comment": "Robot-geholpen doorverwijzing: [[Koptisch]] - Link(s) veranderd naar [[Koptisch (taal)]]"
+          },
+          {
+            "revid": 10754749,
+            "parentid": 10579411,
+            "user": "BOTarate",
+            "timestamp": "2008-01-06T03:08:21Z",
+            "size": 37570,
+            "comment": "robot  Erbij: [[id:Manuskrip Voynich]]"
+          },
+          {
+            "revid": 10579411,
+            "parentid": 10423419,
+            "user": "88.3.100.53",
+            "anon": true,
+            "timestamp": "2007-12-22T13:57:49Z",
+            "size": 37545,
+            "comment": ""
+          },
+          {
+            "revid": 10423419,
+            "parentid": 9678971,
+            "user": "Sir Iain",
+            "timestamp": "2007-12-08T15:55:57Z",
+            "size": 37533,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 9678971,
+            "parentid": 9330969,
+            "user": "Ficbot",
+            "timestamp": "2007-10-06T12:51:26Z",
+            "size": 37497,
+            "comment": "robot  Erbij: [[ro:Manuscrisul lui Voynich]]"
+          },
+          {
+            "revid": 9330969,
+            "parentid": 9024129,
+            "user": "CrazyPhunkbot",
+            "timestamp": "2007-09-14T15:54:10Z",
+            "size": 37466,
+            "comment": "Etalage-artikel link voor [[fr:Manuscrit de Voynich]]"
+          },
+          {
+            "revid": 9024129,
+            "parentid": 8851865,
+            "user": "WikiFB2",
+            "timestamp": "2007-08-21T19:08:43Z",
+            "size": 37450,
+            "comment": "/* Geschiedenis */ een boekhandelaar zoekt kopers, geen verkopers"
+          },
+          {
+            "revid": 8851865,
+            "parentid": 8760721,
+            "user": "Diogenes",
+            "timestamp": "2007-08-03T08:15:17Z",
+            "size": 37449,
+            "comment": "/* Beschrijving */"
+          },
+          {
+            "revid": 8760721,
+            "parentid": 8743035,
+            "user": "Apocatequil",
+            "timestamp": "2007-07-24T11:40:04Z",
+            "size": 37451,
+            "comment": "robot  Anders: [[hr:Voynichev rukopis]]"
+          },
+          {
+            "revid": 8743035,
+            "parentid": 8526550,
+            "user": "CommonsDelinker",
+            "timestamp": "2007-07-22T19:13:47Z",
+            "size": 37452,
+            "comment": "[[Commons:Image:Wilfried_M._Voynich.JPG|Afbeelding:Wilfried_M._Voynich.JPG]] op Commons is verwijderd door [[commons:User:Polarlys|Polarlys]] (In category [[w:commons::category:Unknown as of 13 July 2007|Unknown as of 13 July 2007]]; no source)"
+          },
+          {
+            "revid": 8526550,
+            "parentid": 8491565,
+            "user": "JAnDbot",
+            "timestamp": "2007-07-01T13:36:06Z",
+            "size": 37520,
+            "comment": "robot  Erbij: [[cs:Voynichův manuskript]]"
+          },
+          {
+            "revid": 8491565,
+            "parentid": 8389480,
+            "user": "WarddrBOT",
+            "timestamp": "2007-06-28T08:20:02Z",
+            "size": 37491,
+            "comment": "Etalage-artikel link voor [[bg:Ръкопис на Войнич]]"
+          },
+          {
+            "revid": 8389480,
+            "parentid": 8238788,
+            "user": "CrazyPhunkbot",
+            "timestamp": "2007-06-19T16:33:35Z",
+            "size": 37475,
+            "comment": "Etalage-artikel link voor [[en:Voynich manuscript]]"
+          },
+          {
+            "revid": 8238788,
+            "parentid": 8193623,
+            "user": "BotMultichill",
+            "timestamp": "2007-06-05T20:47:40Z",
+            "size": 37459,
+            "comment": "robot  Erbij: [[he:כתב היד של וויניך]]"
+          },
+          {
+            "revid": 8193623,
+            "parentid": 8193602,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T15:13:28Z",
+            "size": 37420,
+            "comment": ""
+          },
+          {
+            "revid": 8193602,
+            "parentid": 8193529,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T15:11:13Z",
+            "size": 37392,
+            "comment": "/* Theorieën over de taal */"
+          },
+          {
+            "revid": 8193529,
+            "parentid": 8193448,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T15:07:26Z",
+            "size": 37376,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 8193448,
+            "parentid": 8193302,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T15:01:34Z",
+            "size": 37297,
+            "comment": "/* Theorieën over inhoud en doel */"
+          },
+          {
+            "revid": 8193302,
+            "parentid": 8193284,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:48:46Z",
+            "size": 37039,
+            "comment": "/* Theorieën over het auteurschap */"
+          },
+          {
+            "revid": 8193284,
+            "parentid": 8193273,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:47:03Z",
+            "size": 36951,
+            "comment": "/* Rafael Mišovský */"
+          },
+          {
+            "revid": 8193273,
+            "parentid": 8193225,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:46:07Z",
+            "size": 37025,
+            "comment": ""
+          },
+          {
+            "revid": 8193225,
+            "parentid": 8193067,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:42:25Z",
+            "size": 37068,
+            "comment": ""
+          },
+          {
+            "revid": 8193067,
+            "parentid": 8193010,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:27:56Z",
+            "size": 36938,
+            "comment": "/* Versleuteling op basis van lettertekens */"
+          },
+          {
+            "revid": 8193010,
+            "parentid": 8192965,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:23:54Z",
+            "size": 36869,
+            "comment": "/* Visueel cijfer */"
+          },
+          {
+            "revid": 8192965,
+            "parentid": 8192950,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:20:06Z",
+            "size": 36804,
+            "comment": "/* Polyglot of spreektaal */"
+          },
+          {
+            "revid": 8192950,
+            "parentid": 8192288,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T14:18:16Z",
+            "size": 36753,
+            "comment": "/* Kunstmatige taal */"
+          },
+          {
+            "revid": 8192288,
+            "parentid": 8104183,
+            "user": "Thor NL",
+            "timestamp": "2007-06-01T13:23:07Z",
+            "size": 36709,
+            "comment": "Afbeeldingen Roger Bacon en John Dee gewrapped, zodat bij John Dee het enorme tekstgat verdwijnt."
+          },
+          {
+            "revid": 8104183,
+            "parentid": 7955745,
+            "user": "RobotQuistnix",
+            "timestamp": "2007-05-24T20:37:10Z",
+            "size": 36669,
+            "comment": "robot  Erbij: [[tr:Voynich elyazması]]"
+          },
+          {
+            "revid": 7955745,
+            "parentid": 7826913,
+            "user": "AlleborgoBot",
+            "timestamp": "2007-05-11T11:45:03Z",
+            "size": 36643,
+            "comment": "robot  Erbij: [[sl:Vojničev rokopis]]"
+          },
+          {
+            "revid": 7826913,
+            "parentid": 7748559,
+            "user": "BotMultichill",
+            "timestamp": "2007-04-29T04:43:42Z",
+            "size": 36618,
+            "comment": "robot  Erbij: [[ca:Manuscrit Voynich]], [[et:Voynichi käsikiri]]"
+          },
+          {
+            "revid": 7748559,
+            "parentid": 7652478,
+            "user": "Ucucha",
+            "timestamp": "2007-04-21T19:42:07Z",
+            "size": 36567,
+            "comment": "\"is\" is hier volgens mij beter"
+          },
+          {
+            "revid": 7652478,
+            "parentid": 7426493,
+            "user": "SieBot",
+            "timestamp": "2007-04-12T23:33:54Z",
+            "size": 36569,
+            "comment": "robot  Erbij: [[eo:Voynich-manuskripto]]"
+          },
+          {
+            "revid": 7426493,
+            "parentid": 7426467,
+            "user": "84.197.175.142",
+            "anon": true,
+            "timestamp": "2007-03-24T11:12:49Z",
+            "size": 36542,
+            "comment": "vergeten spelfout gecorrigeerd"
+          },
+          {
+            "revid": 7426467,
+            "parentid": 7378032,
+            "user": "84.197.175.142",
+            "anon": true,
+            "timestamp": "2007-03-24T11:09:29Z",
+            "size": 36543,
+            "comment": "taal gecorrigeerd"
+          },
+          {
+            "revid": 7378032,
+            "parentid": 7377896,
+            "user": "Fruggo",
+            "timestamp": "2007-03-19T19:41:18Z",
+            "size": 36539,
+            "comment": "/* Plantkundig */ taal"
+          },
+          {
+            "revid": 7377896,
+            "parentid": 7377798,
+            "user": "Fruggo",
+            "timestamp": "2007-03-19T19:33:55Z",
+            "size": 36540,
+            "comment": "/* Zonnebloemen */ taal"
+          },
+          {
+            "revid": 7377798,
+            "parentid": 7377538,
+            "user": "Fruggo",
+            "timestamp": "2007-03-19T19:27:27Z",
+            "size": 36541,
+            "comment": "/* Edward Kelley */ typo"
+          },
+          {
+            "revid": 7377538,
+            "parentid": 7303579,
+            "user": "CrazyPhunkbot",
+            "timestamp": "2007-03-19T19:07:57Z",
+            "size": 36540,
+            "comment": "nagekeken  met [[Wikipedia:AutoWikiBrowser|AWB]]"
+          },
+          {
+            "revid": 7303579,
+            "parentid": 7284374,
+            "user": "Braha",
+            "timestamp": "2007-03-14T09:25:21Z",
+            "size": 36541,
+            "comment": "/* Tekst */"
+          },
+          {
+            "revid": 7284374,
+            "parentid": 7273268,
+            "user": "WarddrBOT",
+            "timestamp": "2007-03-12T19:21:02Z",
+            "size": 36550,
+            "comment": "Featured article link for [[el:Χειρόγραφο Βόινιτς]]"
+          },
+          {
+            "revid": 7273268,
+            "parentid": 7181778,
+            "user": "CrazyPhunkbot",
+            "timestamp": "2007-03-11T19:06:07Z",
+            "size": 36534,
+            "comment": "Etalage artikel link voor [[es:Manuscrito Voynich]]"
+          },
+          {
+            "revid": 7181778,
+            "parentid": 6962408,
+            "user": "Phidias",
+            "timestamp": "2007-03-04T02:14:53Z",
+            "size": 36518,
+            "comment": "opgenomen in de etalage"
+          },
+          {
+            "revid": 6962408,
+            "parentid": 6731820,
+            "user": ".marc.",
+            "timestamp": "2007-02-14T10:31:44Z",
+            "size": 36527,
+            "comment": "/* Tekst */ link"
+          },
+          {
+            "revid": 6731820,
+            "parentid": 6727210,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-31T16:22:53Z",
+            "size": 36494,
+            "comment": ""
+          },
+          {
+            "revid": 6727210,
+            "parentid": 6727206,
+            "user": "Känsterle",
+            "timestamp": "2007-01-31T10:43:39Z",
+            "size": 36487,
+            "comment": "/* Roger Bacon */"
+          },
+          {
+            "revid": 6727206,
+            "parentid": 6727203,
+            "user": "Känsterle",
+            "timestamp": "2007-01-31T10:43:26Z",
+            "size": 36487,
+            "comment": "/* Roger Bacon */"
+          },
+          {
+            "revid": 6727203,
+            "parentid": 6727177,
+            "user": "Känsterle",
+            "timestamp": "2007-01-31T10:43:12Z",
+            "size": 36487,
+            "comment": "/* Rafael mišovský */"
+          },
+          {
+            "revid": 6727177,
+            "parentid": 6727104,
+            "user": "Känsterle",
+            "timestamp": "2007-01-31T10:40:50Z",
+            "size": 36487,
+            "comment": ""
+          },
+          {
+            "revid": 6727104,
+            "parentid": 6719498,
+            "user": "Känsterle",
+            "timestamp": "2007-01-31T10:35:40Z",
+            "size": 36492,
+            "comment": ""
+          },
+          {
+            "revid": 6719498,
+            "parentid": 6716889,
+            "user": "Känsterle",
+            "timestamp": "2007-01-30T18:06:03Z",
+            "size": 36492,
+            "comment": "/* Jacobus Sinapius */"
+          },
+          {
+            "revid": 6716889,
+            "parentid": 6716815,
+            "user": "Emiel",
+            "timestamp": "2007-01-30T14:38:32Z",
+            "size": 36491,
+            "comment": "+afb"
+          },
+          {
+            "revid": 6716815,
+            "parentid": 6715259,
+            "user": "Emiel",
+            "timestamp": "2007-01-30T14:30:50Z",
+            "size": 36313,
+            "comment": "/* Literatuur */"
+          },
+          {
+            "revid": 6715259,
+            "parentid": 6715065,
+            "user": "BoH",
+            "timestamp": "2007-01-30T11:57:10Z",
+            "size": 36300,
+            "comment": "-speculatie"
+          },
+          {
+            "revid": 6715065,
+            "parentid": 6714819,
+            "user": "195.212.29.92",
+            "anon": true,
+            "timestamp": "2007-01-30T11:44:49Z",
+            "size": 36426,
+            "comment": "/* Illustraties */"
+          },
+          {
+            "revid": 6714819,
+            "parentid": 6712666,
+            "user": "Vincentsc",
+            "timestamp": "2007-01-30T11:27:09Z",
+            "size": 36300,
+            "comment": "+etalagenominatie"
+          },
+          {
+            "revid": 6712666,
+            "parentid": 6712661,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-30T04:35:55Z",
+            "size": 36279,
+            "comment": "/* Geschiedenis */ komma terug: betreft tussenzin"
+          },
+          {
+            "revid": 6712661,
+            "parentid": 6709140,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-30T04:33:17Z",
+            "size": 36278,
+            "comment": "/* Illustraties */ komma moet: interpretatieverschil"
+          },
+          {
+            "revid": 6709140,
+            "parentid": 6708000,
+            "user": "Khx023",
+            "timestamp": "2007-01-29T22:06:28Z",
+            "size": 36277,
+            "comment": ""
+          },
+          {
+            "revid": 6708000,
+            "parentid": 6705489,
+            "user": "195.169.211.152",
+            "anon": true,
+            "timestamp": "2007-01-29T20:17:36Z",
+            "size": 36044,
+            "comment": ""
+          },
+          {
+            "revid": 6705489,
+            "parentid": 6705393,
+            "user": "Mtthshksm",
+            "timestamp": "2007-01-29T16:29:18Z",
+            "size": 36040,
+            "comment": ""
+          },
+          {
+            "revid": 6705393,
+            "parentid": 6704050,
+            "user": "MADe",
+            "timestamp": "2007-01-29T16:22:33Z",
+            "size": 36039,
+            "comment": "sp"
+          },
+          {
+            "revid": 6704050,
+            "parentid": 6698371,
+            "user": "Richardw",
+            "timestamp": "2007-01-29T14:42:40Z",
+            "size": 36001,
+            "comment": "/* Raphael Mnishovsky */"
+          },
+          {
+            "revid": 6698371,
+            "parentid": 6697654,
+            "user": "Esger Renkema",
+            "timestamp": "2007-01-29T01:50:31Z",
+            "size": 36001,
+            "comment": "/* Geschiedenis */ \"nam nutteloos ruimte in beslag\" veranderd naar \"lag\""
+          },
+          {
+            "revid": 6697654,
+            "parentid": 6696248,
+            "user": "Bemoeial",
+            "timestamp": "2007-01-28T23:55:30Z",
+            "size": 36028,
+            "comment": "/* Steganografie */"
+          },
+          {
+            "revid": 6696248,
+            "parentid": 6695725,
+            "user": "Evil berry",
+            "timestamp": "2007-01-28T21:38:33Z",
+            "size": 35973,
+            "comment": "/* Codeboekcijfer */"
+          },
+          {
+            "revid": 6695725,
+            "parentid": 6695420,
+            "user": "BoH",
+            "timestamp": "2007-01-28T21:09:21Z",
+            "size": 35973,
+            "comment": "engels kommagebruik verwijderd"
+          },
+          {
+            "revid": 6695420,
+            "parentid": 6695041,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-28T20:45:14Z",
+            "size": 35988,
+            "comment": "redactie"
+          },
+          {
+            "revid": 6695041,
+            "parentid": 6694899,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-28T20:13:12Z",
+            "size": 35790,
+            "comment": ""
+          },
+          {
+            "revid": 6694899,
+            "parentid": 6690943,
+            "user": "Birdfeedservant",
+            "timestamp": "2007-01-28T19:58:37Z",
+            "size": 35732,
+            "comment": "redactie"
+          },
+          {
+            "revid": 6690943,
+            "parentid": 6414608,
+            "user": "BoH",
+            "timestamp": "2007-01-28T14:38:26Z",
+            "size": 35579,
+            "comment": ""
+          },
+          {
+            "revid": 6414608,
+            "parentid": 5564727,
+            "user": "Thijs!bot",
+            "timestamp": "2007-01-07T16:25:20Z",
+            "size": 35339,
+            "comment": "robot  Erbij: [[la:Codex manuscriptus Voynich]]"
+          },
+          {
+            "revid": 5564727,
+            "parentid": 5440311,
+            "user": "RobotMichiel1972",
+            "timestamp": "2006-10-23T01:39:18Z",
+            "size": 35305,
+            "comment": "robot  Erbij: [[el:Χειρόγραφο Βόινιτς]], [[pt:Manuscrito Voynich]] Anders: [[hu:Voynich-kézirat]]"
+          },
+          {
+            "revid": 5440311,
+            "parentid": 5410839,
+            "user": "Kleuske",
+            "timestamp": "2006-10-10T16:12:21Z",
+            "size": 35236,
+            "comment": ""
+          },
+          {
+            "revid": 5410839,
+            "parentid": 5197580,
+            "user": "SieBot",
+            "timestamp": "2006-10-07T20:14:59Z",
+            "size": 35234,
+            "comment": "clean up, Replaced: gebruik maken → gebruikmaken  met [[Wikipedia:AutoWikiBrowser|AWB]]"
+          },
+          {
+            "revid": 5197580,
+            "parentid": 4998858,
+            "user": "Khx023",
+            "timestamp": "2006-09-14T14:30:48Z",
+            "size": 35210,
+            "comment": "/* Literatuur */"
+          },
+          {
+            "revid": 4998858,
+            "parentid": 4982903,
+            "user": "Kwibus",
+            "timestamp": "2006-08-24T18:03:19Z",
+            "size": 35058,
+            "comment": ""
+          },
+          {
+            "revid": 4982903,
+            "parentid": 4751235,
+            "user": "RobotQuistnix",
+            "timestamp": "2006-08-23T06:21:24Z",
+            "size": 35045,
+            "comment": "robot  Erbij: [[pl:Manuskrypt Voynicha]]"
+          },
+          {
+            "revid": 4751235,
+            "parentid": 4750812,
+            "user": "Taka",
+            "timestamp": "2006-07-28T08:42:33Z",
+            "size": 35018,
+            "comment": "vellum is niet precies hetzelfde als perkament. Vellum (=velijn) is een speciaal soort perkament"
+          },
+          {
+            "revid": 4750812,
+            "parentid": 4741054,
+            "user": "Wesoparius",
+            "timestamp": "2006-07-28T07:21:49Z",
+            "size": 35027,
+            "comment": ""
+          },
+          {
+            "revid": 4741054,
+            "parentid": 4582181,
+            "user": "YurikBot",
+            "timestamp": "2006-07-27T05:10:57Z",
+            "size": 34849,
+            "comment": "robot  Erbij: [[hu:Voynich kézirat]]"
+          },
+          {
+            "revid": 4582181,
+            "parentid": 4582178,
+            "user": ".Koen",
+            "timestamp": "2006-07-09T18:14:04Z",
+            "size": 34825,
+            "comment": "Wijzigingen door [[Speciaal:Contributions/81.206.196.34|81.206.196.34]] hersteld tot de versie na de laatste wijziging door DéRahier"
+          },
+          {
+            "revid": 4582178,
+            "parentid": 4517195,
+            "user": "81.206.196.34",
+            "anon": true,
+            "timestamp": "2006-07-09T18:13:26Z",
+            "size": 34886,
+            "comment": "/* Jacobus Sinapius */"
+          },
+          {
+            "revid": 4517195,
+            "parentid": 4363475,
+            "user": "DéRahier",
+            "timestamp": "2006-07-02T21:28:45Z",
+            "size": 34825,
+            "comment": "wijzig Rene in René  met [[:en:Wikipedia:AutoWikiBrowser|AWB]]"
+          },
+          {
+            "revid": 4363475,
+            "parentid": 4288165,
+            "user": "Xaviervd",
+            "timestamp": "2006-06-19T10:35:57Z",
+            "size": 34824,
+            "comment": "/* Geschiedenis */ aanpassen link Peter Jan Beckx"
+          },
+          {
+            "revid": 4288165,
+            "parentid": 4026953,
+            "user": "Valhallasw-botje",
+            "timestamp": "2006-06-13T14:46:05Z",
+            "size": 34821,
+            "comment": "Robot-geholpen doorverwijzing: Telescoop"
+          },
+          {
+            "revid": 4026953,
+            "parentid": 3965012,
+            "user": "YurikBot",
+            "timestamp": "2006-05-21T10:18:48Z",
+            "size": 34802,
+            "comment": "robot  Erbij: [[hr:Voynich manuskript]]"
+          },
+          {
+            "revid": 3965012,
+            "parentid": 3915554,
+            "user": "YurikBot",
+            "timestamp": "2006-05-15T08:39:45Z",
+            "size": 34776,
+            "comment": "robot  Erbij: [[fi:Voynichin käsikirjoitus]], [[is:Voynich-handritið]]"
+          },
+          {
+            "revid": 3915554,
+            "parentid": 3657525,
+            "user": "213.93.220.122",
+            "anon": true,
+            "timestamp": "2006-05-10T13:11:07Z",
+            "size": 34718,
+            "comment": "/* Alchemisch herbarium */"
+          },
+          {
+            "revid": 3657525,
+            "parentid": 3652522,
+            "user": "Khx023",
+            "timestamp": "2006-04-11T11:11:47Z",
+            "size": 34717,
+            "comment": "minus streepje in Voynichmanuscript (zie overleg categorie cryptografie) en kleine verbeteringen (dubbele links, betere verwijzingen)"
+          },
+          {
+            "revid": 3652522,
+            "parentid": 3594752,
+            "user": "Niels",
+            "timestamp": "2006-04-10T22:40:50Z",
+            "size": 34492,
+            "comment": "Titel van [[Voynich-manuscript]] gewijzigd in [[Voynichmanuscript]]: correcte naamgeving"
+          },
+          {
+            "revid": 3594752,
+            "parentid": 3408340,
+            "user": "YurikBot",
+            "timestamp": "2006-04-05T15:39:03Z",
+            "size": 34492,
+            "comment": "robot  Erbij: [[it:Manoscritto Voynich]]"
+          },
+          {
+            "revid": 3408340,
+            "parentid": 3405754,
+            "user": "Khx023",
+            "timestamp": "2006-03-16T19:33:34Z",
+            "size": 34465,
+            "comment": "cat cryptografie erbij"
+          },
+          {
+            "revid": 3405754,
+            "parentid": 3389046,
+            "user": "Joachim",
+            "timestamp": "2006-03-16T14:24:48Z",
+            "size": 34438,
+            "comment": "anderen letters => andere"
+          },
+          {
+            "revid": 3389046,
+            "parentid": 3388957,
+            "user": "Taka",
+            "timestamp": "2006-03-14T16:30:41Z",
+            "size": 34440,
+            "comment": "Wijzigingen door [[Speciaal:Contributions/213.46.54.126|213.46.54.126]] hersteld tot de versie na de laatste wijziging door RobotQuistnix"
+          },
+          {
+            "revid": 3388957,
+            "parentid": 3383055,
+            "user": "213.46.54.126",
+            "anon": true,
+            "timestamp": "2006-03-14T16:21:50Z",
+            "size": 34458,
+            "comment": "/* Jan Marci */"
+          },
+          {
+            "revid": 3383055,
+            "parentid": 2907920,
+            "user": "RobotQuistnix",
+            "timestamp": "2006-03-13T23:02:17Z",
+            "size": 34440,
+            "comment": "robot  Anders: zh"
+          },
+          {
+            "revid": 2907920,
+            "parentid": 2846559,
+            "user": "Robotpjetter",
+            "timestamp": "2006-01-18T22:04:57Z",
+            "size": 34437,
+            "comment": "Robot-geholpen doorverwijzing: melkwegstelsel"
+          },
+          {
+            "revid": 2846559,
+            "parentid": 2620803,
+            "user": "RobotQuistnix",
+            "timestamp": "2006-01-11T16:00:23Z",
+            "size": 34422,
+            "comment": "robot  Erbij: zh"
+          },
+          {
+            "revid": 2620803,
+            "parentid": 2257351,
+            "user": "Chobot",
+            "timestamp": "2005-12-18T16:06:58Z",
+            "size": 34402,
+            "comment": "robot  Erbij: ko"
+          },
+          {
+            "revid": 2257351,
+            "parentid": 2238813,
+            "user": "Wdelaet",
+            "timestamp": "2005-10-24T12:41:13Z",
+            "size": 34376,
+            "comment": "/* Kunstmatige taal */  linkfix"
+          },
+          {
+            "revid": 2238813,
+            "parentid": 2092871,
+            "user": "WillBot",
+            "timestamp": "2005-10-21T22:33:20Z",
+            "size": 34366,
+            "comment": "Robot: Automated text replacement  (-([vV])or([^a-zA-Z]) +\\1oor\\2)"
+          },
+          {
+            "revid": 2092871,
+            "parentid": 2092546,
+            "user": "Caseman",
+            "timestamp": "2005-09-28T18:44:46Z",
+            "size": 34365,
+            "comment": "/* Beschrijving */"
+          },
+          {
+            "revid": 2092546,
+            "parentid": 2074814,
+            "user": "Caseman",
+            "timestamp": "2005-09-28T17:35:49Z",
+            "size": 34351,
+            "comment": "/* Illustraties */"
+          },
+          {
+            "revid": 2074814,
+            "parentid": 2033659,
+            "user": "Caseman",
+            "timestamp": "2005-09-25T15:13:22Z",
+            "size": 34339,
+            "comment": "/* Illustraties */"
+          },
+          {
+            "revid": 2033659,
+            "parentid": 2033271,
+            "user": "Gpvosbot",
+            "timestamp": "2005-09-17T21:18:19Z",
+            "size": 34326,
+            "comment": "Robot-geholpen doorverwijzing: EVA"
+          },
+          {
+            "revid": 2033271,
+            "parentid": 2024072,
+            "user": "Gpvos",
+            "timestamp": "2005-09-17T20:39:27Z",
+            "size": 34300,
+            "comment": "/* Geschiedenis */"
+          },
+          {
+            "revid": 2024072,
+            "parentid": 1945944,
+            "user": "Caseman",
+            "timestamp": "2005-09-16T19:01:53Z",
+            "size": 34243,
+            "comment": "/* Illustraties */  aanp."
+          },
+          {
+            "revid": 1945944,
+            "parentid": 1945919,
+            "user": "Tbc",
+            "timestamp": "2005-09-03T16:35:47Z",
+            "size": 34252,
+            "comment": "/* Roger Bacon */ niet te familiair"
+          },
+          {
+            "revid": 1945919,
+            "parentid": 1945874,
+            "user": "Tbc",
+            "timestamp": "2005-09-03T16:32:59Z",
+            "size": 34241,
+            "comment": "/* Geschiedenis */ Hollands idioom verwijderd"
+          },
+          {
+            "revid": 1945874,
+            "parentid": 1940428,
+            "user": "Tbc",
+            "timestamp": "2005-09-03T16:27:13Z",
+            "size": 34235,
+            "comment": "/* Tekst */ sp"
+          },
+          {
+            "revid": 1940428,
+            "parentid": 1940214,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T17:44:17Z",
+            "size": 34234,
+            "comment": "/* Theorieën over de taal */ sp"
+          },
+          {
+            "revid": 1940214,
+            "parentid": 1940155,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T17:10:24Z",
+            "size": 34218,
+            "comment": "/* Theorieën over inhoud en doel/ sp"
+          },
+          {
+            "revid": 1940155,
+            "parentid": 1940144,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:51:49Z",
+            "size": 34219,
+            "comment": "/* Anthony Ascham */ sp"
+          },
+          {
+            "revid": 1940144,
+            "parentid": 1940116,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:46:59Z",
+            "size": 34218,
+            "comment": "/* Jan Marci */ sp"
+          },
+          {
+            "revid": 1940116,
+            "parentid": 1940103,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:36:19Z",
+            "size": 34217,
+            "comment": "/* Jacobus Sinapius */ sp"
+          },
+          {
+            "revid": 1940103,
+            "parentid": 1940080,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:29:57Z",
+            "size": 34214,
+            "comment": "/* Edward Kelley */ sp"
+          },
+          {
+            "revid": 1940080,
+            "parentid": 1940042,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:25:34Z",
+            "size": 34213,
+            "comment": "/* John Dee */ sp"
+          },
+          {
+            "revid": 1940042,
+            "parentid": 1940018,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:18:04Z",
+            "size": 34213,
+            "comment": "/* Roger Bacon */ sp"
+          },
+          {
+            "revid": 1940018,
+            "parentid": 1939943,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T16:13:20Z",
+            "size": 34212,
+            "comment": "/* Geschiedenis */ sp"
+          },
+          {
+            "revid": 1939943,
+            "parentid": 1939935,
+            "user": "Ucucha",
+            "timestamp": "2005-09-02T15:56:34Z",
+            "size": 34219,
+            "comment": "Titel van [[Voynich manuscript]] gewijzigd in [[Voynich-manuscript]]"
+          },
+          {
+            "revid": 1939935,
+            "parentid": 1939913,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T15:55:05Z",
+            "size": 34219,
+            "comment": "/* Tekst */ sp"
+          },
+          {
+            "revid": 1939913,
+            "parentid": 1904968,
+            "user": "Dandy",
+            "timestamp": "2005-09-02T15:49:18Z",
+            "size": 34221,
+            "comment": "/* Illustraties */ sp"
+          },
+          {
+            "revid": 1904968,
+            "parentid": 1896547,
+            "user": "RoboRex",
+            "timestamp": "2005-08-27T23:07:31Z",
+            "size": 34224,
+            "comment": "Tabel gewijzigd van HTML- naar Wikisyntax"
+          },
+          {
+            "revid": 1896547,
+            "parentid": 1841962,
+            "user": "RoboRex",
+            "timestamp": "2005-08-27T11:34:30Z",
+            "size": 34279,
+            "comment": "Robot: Automated text replacement  (-([a-z]) Middeleeuws(e?)  +\\1 middeleeuws\\2 )"
+          },
+          {
+            "revid": 1841962,
+            "parentid": 1765566,
+            "user": "RoboRex",
+            "timestamp": "2005-08-21T09:03:37Z",
+            "size": 34279,
+            "comment": "robot  Erbij: sv"
+          },
+          {
+            "revid": 1765566,
+            "parentid": 1735430,
+            "user": "Taka",
+            "timestamp": "2005-08-09T08:49:15Z",
+            "size": 34251,
+            "comment": "cat"
+          },
+          {
+            "revid": 1735430,
+            "parentid": 1725130,
+            "user": "YurikBot",
+            "timestamp": "2005-08-04T23:47:31Z",
+            "size": 34227,
+            "comment": "robot  Erbij: fr"
+          },
+          {
+            "revid": 1725130,
+            "parentid": 1722766,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-08-03T10:06:53Z",
+            "size": 34199,
+            "comment": "sp."
+          },
+          {
+            "revid": 1722766,
+            "parentid": 1722738,
+            "user": "Taka",
+            "timestamp": "2005-08-02T20:14:14Z",
+            "size": 34190,
+            "comment": ""
+          },
+          {
+            "revid": 1722738,
+            "parentid": 1704871,
+            "user": "Taka",
+            "timestamp": "2005-08-02T20:09:27Z",
+            "size": 33761,
+            "comment": "/* Exotische natuurlijke taal */"
+          },
+          {
+            "revid": 1704871,
+            "parentid": 1703321,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-07-30T17:43:46Z",
+            "size": 29398,
+            "comment": "sp."
+          },
+          {
+            "revid": 1703321,
+            "parentid": 1703154,
+            "user": "Taka",
+            "timestamp": "2005-07-30T10:27:23Z",
+            "size": 29370,
+            "comment": "/* Microscopen en telescopen */"
+          },
+          {
+            "revid": 1703154,
+            "parentid": 1703131,
+            "user": "Taka",
+            "timestamp": "2005-07-30T09:16:20Z",
+            "size": 29355,
+            "comment": "/* Theorieën over de taal */  weer een stukje vertaald"
+          },
+          {
+            "revid": 1703131,
+            "parentid": 1700633,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-07-30T09:11:29Z",
+            "size": 21758,
+            "comment": "sp."
+          },
+          {
+            "revid": 1700633,
+            "parentid": 1700567,
+            "user": "Taka",
+            "timestamp": "2005-07-29T16:55:39Z",
+            "size": 21768,
+            "comment": "weer een stukje, ga gelijk weer verder"
+          },
+          {
+            "revid": 1700567,
+            "parentid": 1697105,
+            "user": "Taka",
+            "timestamp": "2005-07-29T16:28:35Z",
+            "size": 18753,
+            "comment": "weer bezig met vertalen"
+          },
+          {
+            "revid": 1697105,
+            "parentid": 1695782,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-07-29T09:26:58Z",
+            "size": 17145,
+            "comment": "sp."
+          },
+          {
+            "revid": 1695782,
+            "parentid": 1694062,
+            "user": "Taka",
+            "timestamp": "2005-07-28T21:06:27Z",
+            "size": 17124,
+            "comment": "even moe van vertalen, andere keer weer verder...."
+          },
+          {
+            "revid": 1694062,
+            "parentid": 1693987,
+            "user": "Taka",
+            "timestamp": "2005-07-28T19:40:23Z",
+            "size": 8977,
+            "comment": "tijdelijk opslaan (ga zo weer verder)"
+          },
+          {
+            "revid": 1693987,
+            "parentid": 1693708,
+            "user": "Taka",
+            "timestamp": "2005-07-28T19:35:38Z",
+            "size": 8460,
+            "comment": "tijdelijk opslaan (ga zo weer verder)"
+          },
+          {
+            "revid": 1693708,
+            "parentid": 1692997,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-07-28T19:22:35Z",
+            "size": 5267,
+            "comment": "sp."
+          },
+          {
+            "revid": 1692997,
+            "parentid": 1692447,
+            "user": "Taka",
+            "timestamp": "2005-07-28T19:00:41Z",
+            "size": 5265,
+            "comment": ""
+          },
+          {
+            "revid": 1692447,
+            "parentid": 1692406,
+            "user": "Taka",
+            "timestamp": "2005-07-28T18:33:03Z",
+            "size": 2638,
+            "comment": ""
+          },
+          {
+            "revid": 1692406,
+            "parentid": 1692335,
+            "user": "212.129.153.120",
+            "anon": true,
+            "timestamp": "2005-07-28T18:19:14Z",
+            "size": 2226,
+            "comment": "sp."
+          },
+          {
+            "revid": 1692335,
+            "parentid": 0,
+            "user": "Taka",
+            "timestamp": "2005-07-28T18:01:49Z",
+            "size": 2225,
+            "comment": "tijdelijk opslaan (ga zo weer verder)"
+          }
+        ]
+      }
+    ]
+  }
+}

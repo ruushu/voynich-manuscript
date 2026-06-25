@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Blocks commits that contain secrets / sensitive data before they ever
+# become history. Installed via: bash scripts/install-hooks.sh
+set -e
+ROOT="$(git rev-parse --show-toplevel)"
+exec "$ROOT/scripts/scan-secrets.sh" --staged

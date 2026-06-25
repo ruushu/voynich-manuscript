@@ -1,0 +1,25 @@
+title = "voynich-manuscript gitleaks config"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "1password-service-account-token"
+description = "1Password service account token"
+regex = '''ops_eyJ[A-Za-z0-9_.-]{20,}'''
+
+[[rules]]
+id = "1password-secret-reference"
+description = "1Password secret reference URI"
+regex = '''op://[A-Za-z0-9 ._/-]{3,}'''
+
+[allowlist]
+description = "Security tooling and reference files that legitimately contain pattern strings"
+paths = [
+  '''scripts/scan-secrets\.sh''',
+  '''\.gitleaks\.toml''',
+  '''\.githooks/.*''',
+  '''\.github/workflows/secret-scan\.yml''',
+  '''docs/SECURITY\.md''',
+  '''\.secrets-denylist\.txt\.example''',
+]

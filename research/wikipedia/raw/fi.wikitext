@@ -1,0 +1,210 @@
+{{Hyvä}}
+[[Tiedosto:Voynich.png|pienoiskuva|oikea|Voynichin käsikirjoitus on tehty tunnistamattomilla kirjaimilla.]]
+'''Voynichin käsikirjoitus''' on [[Kuvitus|kuvitettu]] [[koodeksi]], jonka sisältöä ei ymmärretä. Tuntematon kirjoittaja on käyttänyt sen tekemiseen tunnistamatonta [[Kirjoitusjärjestelmä|kirjoitusta]] ja käsittämätöntä [[Kielitiede|kieltä]]. Kuvat esittävät esimerkiksi [[Kasvi|kasveja]], kylpeviä naisia ja [[taivaankappale]]ita. [[Radiohiiliajoitus|Radiohiiliajoituksen]] perusteella tiedetään, että [[käsikirjoitus]] tehtiin [[Keski-Eurooppa|Keski-Euroopassa]] 1400-luvun alussa. Käsikirjoitus on saanut nimensä bibliofiili [[Wilfrid Voynich]]iltä, joka vuonna 1912 osti kirjan [[rooma]]laisen jesuiittakollegion kirjastosta ja toi sen julkisuuteen. Nykyään kirjaa säilytetään [[Yalen yliopisto]]n harvinaisten kirjojen kirjastossa.
+
+Tyylillisistä seikoista päätellen kirja on tehty [[Pohjois-Italia]]ssa tai [[Saksan kieli|saksalaisen kielialueen]] eteläosissa. [[Keskiaika|Keskiajan]] mittapuulla kirja tehtiin halvalla, mutta käytännössä sen raaka-aineet olivat silti niin kalliit, ettei tekijä voinut olla täysin varaton. Hän oli myös oppinut, sillä hän kykeni jäljittelemään kasvi- ja tähtitieteellisten kirjojen tyyliä. Edullisista materiaaleista huolimatta pergamentin valmistus sekä kuvien ja tekstin sommittelu on tehty huolella. Kirja on niin pitkä, että pelkästään tekstin ja kuvien fyysiseen tuottamiseen meni kuukausia tai vuosia. Piirrokset ovat kömpelöitä, joten kirjuri mahdollisesti kuvitti teoksensa itse. Väritys ja sivunumerointi ovat myöhäisemmältä ajalta, eivätkä niiden tekijät todennäköisesti ymmärtäneet kirjan sisältöä. Myös [[Kirjansidonta|sidonta]] on tekstiä myöhäisempi, sillä sivujen järjestys poikkeaa alkuperäisestä.
+
+Kirjaa on tutkittu monin eri menetelmin, mutta kaikki käännösyritykset ovat epäonnistuneet. Todennäköisimmin teksti on luonteeltaan [[Lääketiede|lääkinnällinen]] tai [[Alkemia|alkemistinen]]. Yksinkertaisimman olettaman mukaan kirja on kirjoitettu jollakin [[Luonnollinen kieli|luonnollisella kielellä]], jonka merkitsemiseen on käytetty keksittyä aakkostoa. [[Kryptologia|Salaus]] saattaa kuitenkin olla huomattavasti monimutkaisempi ja perustua esimerkiksi merkkijärjestyksen sekoittamiseen tai kesken tekstin vaihtuvaan koodiin. Joidenkin mukaan Voynichin käsikirjoitus on [[Keinotekoinen kieli|keinotekoista kieltä]], [[Mielenterveys|psyykkisen sairauden]] aikaansaannos tai yksinkertaisesti [[huijaus]] vailla syvällisempää merkitystä.
+
+== Kuvaus kirjasta ==
+
+=== Ulkonäkö ===
+
+Voynichin [[käsikirjoitus]] on 22,5 cm korkea ja 16 cm leveä [[koodeksi]]. [[Pergamentti]]folioita on yhteensä 102, sivuja noin 234<ref name="Britannica">{{Verkkoviite | Osoite=https://www.britannica.com/topic/Voynich-manuscript | Tekijä=Blumberg, Naomi | Nimeke=Voynich manuscript | Julkaisu=Encyclopædia Britannica | Ajankohta=29.11.2016 | Viitattu=31.12.2021 | Kieli={{en}} }}</ref>–240.<ref name="CM"/> Kukin pergamentinpala taitettiin kerran, joten jokaisesta arkista syntyi kaksi lehteä eli neljä sivua. Taitetuista arkeista sidottiin vihkoja ja vihkoista kirja. Pergamentin raaka-aineiden laatu on ollut heikko tai keskinkertainen. Sivuissa on reikiä ja repeämiä sekä merkkejä niiden korjaamisesta, mikä on tyypillistä kaikille paitsi kaikkein laadukkaimmille [[Keskiajan kirjallisuus|keskiaikaisille kirjoille]]. Pergamentti on kuitenkin valmistettu huolellisesti ja taidolla.<ref name="Origin"/>
+
+Sivujen nykyinen järjestys ei ole alkuperäinen.<ref name="CM"/> Tavallisten aukeamien lisäksi kirjassa on 11 auki taiteltavaa isompaa sivua, joihin on piirretty [[Astrologia|astrologisia]] tai [[Astronomia|astronomisia]] kaavioita. Avautuvat sivut ovat [[keskiaika]]isissa käsikirjoituksissa hyvin harvinaisia.<ref name="TNYR"/> [[Kirjansidonta|Sidonta]] on valkoista [[veliini]]ä ja itse [[kirja]]a myöhäisempi. [[Renessanssi]]ajan mittapuulla veliinisidonta oli edullinen ratkaisu.<ref name="TNYR"/> [[Hyönteiset|Hyönteisten]] pergamenttiin tekemistä rei’istä päätellen alkuperäiset kannet olivat puuta.<ref name="Origin"/>
+
+=== Kuvitus ===
+
+Kirjassa on paljon isoja värikuvia.<ref name="Britannica"/> Alkuperäisessä kirjassa oli todennäköisesti vain ääriviivat ja tekstiä; väritys lisättiin vasta myöhemmin. Käytetyt värit olivat edullisia. Kirjassa ei enää ole keltaisia kuvia, sillä eloperäinen keltainen väri on haalistumisen myötä muuttunut [[Beige|beigeksi]]. Maalin laadun vaihtelut vastaavat nykyistä sivujärjestystä, joten väritys lisättiin vasta, kun sivujärjestys oli jo mennyt sekaisin. Värittäjä tuskin ymmärsi kirjan sisältöä, sillä hän olisi muuten palauttanut vanhan järjestyksen.<ref name="Origin"/>
+
+Kuvituksen perusteella kirja on tapana jakaa kuuteen osaan:<ref name="Britannica"/>
+
+* ''Kasvitieteellinen luku'': 113 yksityiskohtaista värikuvaa erilaisista [[Kasvi|kasveista]] ja [[Yrtti|yrteistä]], joiden ympärille on sommiteltu tekstiä.<ref name="Britannica"/> Jokaisesta kasvista kuvataan [[Juuri|juuret]], [[varsi]], [[Kukka|kukat]] ja [[Lehti (kasvitiede)|lehdet]]. Piirrokset ovat isoja mutta tyylillisesti melko kömpelöitä.<ref name="TNYR"/> Osa kuvista esittää todellisia kasveja (muun muassa [[Lummekasvit|lumpeenkukkaa]]) mutta suurin osa ei.<ref name="CM"/> Kasviluku on kirjan pisin.<ref name="TNYR"/>
+* ''Tähtitieteellinen luku'': [[aurinko]]a, [[kuu]]ta, [[tähti]]ä ja [[eläinrata]]a esittäviä kuvia.<ref name="Britannica"/> Osan sivuista voi taitella auki.<ref name="TNYR"/>
+* ''Biologinen luku'': alastomia naisia, jotka kylpevät vihreää tai sinistä nestettä täynnä olevissa altaissa.<ref name="TNYR"/> Neste virtaa putkia pitkin.<ref name="Britannica"/> Alastomuudesta huolimatta naisia ei ole erotisoitu. Jotkut arvelevat, että kuvat ovat symbolinen esitys [[Ihmisen lisääntyminen|lisääntymisestä]] tai muista [[Ihmisen anatomia|ruumiintoiminnoista]].<ref name="TNYR"/>
+* ''Kosmologinen luku'': pyöreitä kuvioita, joiden sisään on kuvattu tähtiä ja muita geometrisia muotoja.<ref name="Britannica"/> Osan sivuista voi taitella auki.<ref name="TNYR"/>
+* ''Lääketieteellinen luku'': lisää kasveja ja yrttejä, oletettavasti lääkinnällisiä. Toisin kuin kasviluvussa, lääketieteellisessä luvussa on kuvia myös erilaisista purnukoista ja muista säilytysastioista, ja samalla sivulla voi olla useiden yrttien kuvia.<ref name="Britannica"/>
+* ''Reseptiluku'': lyhyitä tekstejä, joista kukin alkaa koristeellisella luettelomerkillä. Tekstien arvellaan olevan reseptejä.<ref name="Britannica"/> Luvussa ei ole kuvitusta.<ref name="TNYR"/>
+
+; Näyte jokaisesta luvusta
+
+<gallery heights="175" widths="175">
+Tiedosto:Voynich Manuscript (32).jpg
+Tiedosto:Voynich Manuscript (121).jpg
+Tiedosto:Voynich Manuscript (135).jpg
+Tiedosto:Voynich Manuscript (158).jpg
+Tiedosto:Voynich Manuscript (161).jpg
+Tiedosto:Voynich Manuscript (194).jpg
+</gallery>
+
+=== Tuntematon kirjoitus ===
+
+Voynichin käsikirjoituksen [[kirjoitusjärjestelmä]]ä ei tunneta muista lähteistä, eikä kirjoituksen kielestä ole varmuutta.<ref name="Britannica"/> Kirjoitus etenee vasemmalta oikealle.<ref name="Verge">{{Verkkoviite | Osoite=https://www.theverge.com/2018/2/1/16959454/voynich-manuscript-mystery-ai-decoded-debunked |Tekijä=Vincent, James | Nimeke=AI didn’t decode the cryptic Voynich manuscript — it just added to the mystery | Julkaisu=The Verge | Ajankohta=1.2.2018 | Viitattu=1.1.2022 | Kieli={{en}} }}</ref> Kirjoitusjärjestelmä koostuu tulkitsijasta riippuen noin 25–30 erillisestä merkistä.<ref name="Verge"/> Osa merkeistä esiintyy vain sivun, kappaleen, rivin tai sanan alussa tai lopussa. Jotkut merkeistä esiintyvät vain toisen kirjaimen yhteydessä, kun taas jotkut voivat esiintyä perätysten kaksi tai kolmekin kertaa.<ref name="CM"/>
+
+Teksti ja kuvat ovat huolellisesti sommitellut. Toisinaan kasvin oksien välissä on tekstiä, joka sopii tyhjään tilaan täydellisesti. Jotkut ovat tämän perusteella arvioineet, että teksti on merkityksetöntä tilantäytettä. Toisaalta mallina saattoi olla huolellisesti valmisteltu luonnos.<ref name="Origin"/> [[Käsiala]] on selkeää ja kaunista.<ref name="Verge"/> Käsiala muuttuu tekstin aikana, mikä saattaa johtua useista eri kirjureista tai yhden kirjurin käsialan luonnollisesta muutoksesta ajan myötä. Tilastollinen analyysi osoittaa, että käsialan vaihtuessa myös tekstin sisältö tai rakenne jollain tapaa muuttuu.<ref name="Origin"/> Vasenta marginaalia lukuun ottamatta tekstin reunoja ei ole rajattu tiukasti, eivätkä tekstirivit ole suoria. Tämä osaltaan voimistaa vaikutelmaa melko halvalla tehdystä kirjasta.<ref name="Origin"/>
+
+Tutkijat ovat kehittäneet useita [[translitteraatio]]menetelmiä, joissa kukin Voynichin käsikirjoituksen kirjoitusmerkki korvataan jollakin latinalaisen aakkoston merkillä. Kullekin merkille pyritään löytämään mahdollisimman samannäköinen vastine. Eroavaisuuksia tuottavat paitsi tutkijoiden poikkeavat mieltymykset myös tulkintaerot siitä, montako kirjoitusmerkkiä käsikirjoituksessa oikeastaan on. Lisäksi kirjassa esiintyy joukko harvinaisia merkkejä, ja toisinaan kirjaimet saattavat [[ligatuuri]]n tavoin sulautua toisiinsa.<ref name="trans">Zandbergen, René: [http://www.voynich.nu/transcr.html Text Analysis — Transliteration of the Text]. ''The Voynich Manuscript'' 19.6.2021. Viitattu 2.1.2022. {{en}}</ref>
+
+[[Tiedosto:Voynich EVA.svg|pienoiskuva|keski|800 px|Esimerkki Voynich-[[translitteraatio]]sta. Voynich-merkkien muunnelmia merkitään isoin ja pienin [[Latinalaiset aakkoset|latinalaisin kirjaimin]].]]
+
+=== Muu kirjoitus ===
+
+[[Roomalaiset numerot|Roomalaisin numeroin]] tehty [[sivunumero]]inti on muuta tekstiä myöhäisemmältä ajalta.<ref name="TNYR"/> Sivunumeroinnissa on aukkoja, mikä viittaa siihen, että sitomisen ja sivunumeroiden lisäämisen jälkeen kirjasta poistettiin osittain tai kokonaan 14 foliota. Leikkausjäljet ovat paikoitellen edelleen nähtävissä. Kaksi sivua on poistettu niin, että taitetun pergamentin toinen puolisko on yhä jäljellä. Muut sivut puuttuvat vihkojen keskeltä tai sitten kokonainen vihko puuttuu. Koska juokseva sivunumerointi etenee virheettömästi, sivut ja vihkot järjestettiin uudelleen melko pian käsikirjoituksen laatimisen jälkeen ja ennen nykyistä sidontaa.<ref name="Origin"/>
+
+Värityksen alta erottuu lähes näkymätöntä tekstiä: yksittäisiä [[Latinalaiset aakkoset|latinalaisen aakkoston]] kirjaimia ja [[Saksan kieli|saksan sana]] ''rot'' (’punainen’). Merkinnät on mahdollisesti tehnyt jo alkuperäinen kirjuri, ja ne on todennäköisesti tarkoitettu ohjeeksi värittäjälle. Eräällä sivulla on neljä riviä tekstiä, joka on kirjoitettu ”voynich-kielen”, saksan ja [[latina]]a muistuttavan [[siansaksa]]n sekoituksella. Teksti on kirjoitettu sivun sisään (ei marginaaliin), joten sekin saattaa olla alkuperäisen kirjurin työtä. Käsiala on saksalaistyylistä. Toisaalla kirjassa on latinalaisia aakkosia, jotka mahdollisesti muodostavat saksalta kuulostavat sanat ”der Musdel”. Samassa yhteydessä on voynichinkielistä tekstiä, joka ei ratkaisevasti eroa muusta kirjasta, joten tämäkin kohta saattaa olla alkuperäinen. On kuitenkin vaikea sanoa, mitä ”der Musdel” oikeastaan tarkoittaa.<ref name="Origin"/>
+
+Eläinrataa käsittelevän osan marginaaleihin on tehty [[oksitaani]]nkielisiä merkintöjä, joiden tyyli muistuttaa [[Toulon]]ista löydettyjä tekstejä.<ref name="CM"/> Toisten mukaan teksti on [[Ranskan kieli|ranskaa]]. Todennäköisesti joku myöhempi omistaja on merkinnyt [[kuukausi]]en nimet osaamallaan kielellä.<ref name="Origin"/>
+
+=== Sivujärjestys ===
+
+Sivujärjestyksen tahattomaan muuttumiseen viittaa useampi seikka. Alun ja jälkipuoliskon kasviluvut eivät eroa toisistaan merkittävästi, joten ne oli mahdollisesti tarkoitettu yhtenäiseksi osaksi. Ensimmäisen kasviluvun aikana käsiala näyttäisi vaihtelevan mielivaltaisesti. Biologisessa luvussa on kuvia, joissa neste virtaa sivulta toiselle; jos pergamenttiarkki olisi sijoitettu vihkon keskelle, vierekkäiset sivut muodostaisivat yhtenäisen kuvan. Myös vihkojen järjestys näyttäisi jossain kohtaa muuttuneen, mihin viittaa lääkeluvun kuvitusten poukkoilu aiheesta toiseen. Sivujen ja vihkojen numerointi vastaa kuitenkin nykyistä järjestystä.<ref name="Origin"/>
+
+== Käsikirjoituksen vaiheet ==
+
+=== Syntyvaiheet ===
+
+Voynichin käsikirjoituksen tekijää ja kirjoituspaikkaa ei tunneta. [[Radiohiiliajoitus]]ten perusteella käsikirjoitus tehtiin [[Keski-Eurooppa|Keski-Euroopassa]] vuosien 1404–1438 tienoilla.<ref name="Britannica"/>
+
+Kirjan ominaisuuksista voidaan päätellä sen summittaiset syntyvaiheet. Aivan ensimmäiseksi pergamentti taiteltiin folioiksi. Kuvittaja piirsi kuvien ääriviivat, minkä jälkeen kirjuri sommitteli kuvien ympärille tekstin välttäen päällekkäisyyksiä. Ääriviivat ja teksti tehtiin musteella. Ei tiedetä, olivatko kirjuri ja kuvittaja sama henkilö. On mahdotonta arvioida, tehtiinkö yhden folion kaikki kuvat kerralla vai etenikö kuvittaja sivusta sivuun. Kirjoitusta on niin paljon, että uutterallakin kirjurilla olisi mennyt kirjan kirjoittamiseen useita kuukausia tai jopa vuosia. Erikseen on vielä huomioitava kirjan suunnitteluun käytetty aika.<ref name="Origin"/>
+
+Kirjan valmistuttua sivujen järjestys meni sekaisin. Koska ne koottiin väärään järjestykseen, kokoaja oli todennäköisesti joku muu kuin alkuperäinen tekijä. Sivut sidottiin vihkoiksi ja vihkot numerointiin, vihkot sidottiin kirjaksi ja sivut numeroitiin.<ref name="Origin"/> Sivunumerointi on 1400-luvun käsialaa, joten se lienee lisätty ennen vuotta 1500.<ref name="CM"/> Väritys lienee sivunumerointia myöhäisempi, tai ainakaan kaikkia kuvia ei ollut vielä väritetty. Myöhemmin sidonta purettiin ja väritys lisättiin tai viimeisteltiin. Puuttuvat pergamenttiarkit katosivat todennäköisesti juuri tässä vaiheessa. Värityksen valmistuttua kirja sidottiin uudestaan. Myöhemmin kirjasta leikattiin vielä irti kaksi lehteä.<ref name="Origin"/>
+
+Kuvituksessa on luotu harmaan sävyjä piirtämällä [[Rasteri|vieretysten samansuuntaisia viivoja]]. (Vastaavaa tekniikkaa käytti esimerkiksi [[Leonardo da Vinci]].) Tämä viittaa siihen, että jos kirja on [[saksa]]lainen, se tehtiin aikaisintaan vuonna 1410; jos se on [[firenze]]läinen, aikaisintaan vuonna 1440; tai jos se tehtiin muualla, niin aikaisintaan vuonna 1450. Astrologisiin kaavioihin tehdyt ranskan- tai oksitaaninkieliset lisäykset viittaavat siihen, että kirja on jossain vaiheessa käynyt [[Ranska|Lounais-Ranskassa]].<ref name="CM"/> Kuvien väritysohjeet sisältävät saksankielisen sanan ''[[Punainen|rot]]'' ja kirja sisältää mahdollisesti alkuperäisiä tekstejä, joiden käsiala on saksalaistyyppistä, joten kirjoittaja saattoi puhua äidinkielenään saksaa.<ref name="Origin"/>
+
+Kirjaan piirretyt linnat muistuttavat [[Verona]]ssa suosittua arkkitehtuuria, mutta keskiajan kuvitukset eivät useinkaan olleet erityisen uskollisia kohteelleen. Toisaalta kuvittaja saattoi piirtää synnyinseuduistaan muistuttavia kuvia, jotka eivät välttämättä kerro kirjan tekopaikasta mitään. [[Jousimies (Eläinradan merkki)|Eläinradan jousimiestä]] kuvaavassa piirroksessa on [[Varsijousi|varsijousella]] aseistautunut ihmishahmo, joka muistuttaa 1400-luvun Saksassa laadittujen käsikirjoitusten kuvituksia ja saman aikakauden hautakuvia. Kasviluvun kuvat muistuttavat 1460-luvun [[Pohjois-Italia|pohjoisitalialaista]] renessanssioppineiden laatimia yrttioppaita.<ref name="Origin"/>
+
+Italialaiset ja saksalaiset vaikutteet viittaavat siihen, että Voynichin käsikirjoitus laadittiin jossain [[Alpit|Alppien]] suunnalla. Mahdollista on sekin, että käsikirjoituksen teki vaikkapa [[Italia]]an muuttanut saksalainen.<ref name="Origin"/>
+
+=== Tunnetut omistajat ===
+
+[[Tiedosto:Jacobus Sinapius.jpg|pienoiskuva|pysty|oikea|[[Jacobus Sinapius]] (1575–1622) oli Voynichin käsikirjoituksen ensimmäinen varmasti tunnettu omistaja.]]
+Vuosina 1576–1611 hallinnut [[Pyhä saksalais-roomalainen keisarikunta|pyhä Rooman keisari]] [[Rudolf II]] lienee ollut kirjan ensimmäinen tunnettu omistaja, mutta tästäkään ei ole varmuutta. [[Jan Marek Marci]] väitti [[Georg Baresch]]ille vuonna 1665 lähettämässään kirjeessä, että Rudolf II oli ostanut kirjan [[John Dee]]ltä 600 [[Dukaatti|dukaatilla]]. Rudolfin hovissa vaikuttanut kemisti ja lääketuntija Jacobus Horcicky de Tepenec eli [[Jacobus Sinapius]] on kirjan ensimmäinen varmuudella tunnettu omistaja, sillä hänen nimensä on kirjoitettu ensimmäiselle sisäsivulle. Seuraava tunnettu omistaja oli Baresch, jolle Marci kirjeessään kertoi käsikirjoituksen vaiheista. Bareschin jälkeen kirjan omisti Marci ja tämän kuoltua vuonna 1667, [[jesuiitta]]pappi [[Athanasius Kircher]].<ref name="Britannica"/>
+
+Kircheriltä kirja siirtyi muiden jesuiittojen haltuun ja mahdollisesti kävi eri puolilla Eurooppaa<ref name="CM"/> ennen kuin päätyi [[Collegio Romano]]on, mistä vanhojen kirjojen välittäjä [[Wilfrid Voynich]] osti sen vuonna 1912.<ref name="Britannica"/> Sivujen välistä Voynich löysi vuodelle 1665 päivätyn kirjeen, jossa kirjan kerrottiin olevan 1200-luvulla eläneen [[Roger Bacon]]in tuotantoa.<ref name="Guy">Guy, Jacques: Why all the nonsense over an undeciphered text? Folly follows the script. ''The Times Higher Education Supplement'', 17.9.2004, s. 25. Viitattu 2.1.2022. {{en}}</ref> Voynich esitteli kirjaa julkisesti ja palkkasi [[Pennsylvanian yliopisto]]n professorin [[William Newbold]]in kääntämään sitä. Vuonna 1921 Voynich ja Newbold pitivät käsikirjoituksen tiimoilta useita yleisöluentoja.<ref name="Britannica"/> Newboldin käännösyritykset päättyivät itsepetokseen. Hän uskoi Baconin tehneen kirjan ja kuvitteli, että todellinen merkitys oli piilotettu kirjainta pienempiin yksityiskohtiin. Näiden vetojen hän väitti muistuttavan [[Kreikan kieli|kreikan]]- tai latinankielistä [[Pikakirjoitus|pikakirjoitusta]]. Koska merkit oli mahdollista nähdä vain [[Mikroskooppi|mikroskoopilla]], Newbold päätteli Baconin rakentaneen kyseisen laitteen ensimmäisenä ihmisenä maailmassa.<ref name="Guy"/>
+
+Voynich kuoli 1930.<ref name=":0"/> Kirja siirtyi hänen vaimolleen Ethelille, joka jätti sen kirjakauppias Anne Nillille,<ref name="CM"/> joka puolestaan myi sen [[New York|newyorkilaiselle]] kirjakauppiaalle [[Hans P. Kraus]]ille 1961.<ref name="Britannica"/><ref name="CM"/> Kahdeksan vuotta myöhemmin Kraus lahjoitti kirjan harvinaisiin kirjoihin erikoistuneelle [[Beinecke Rare Book & Manuscript Library|Beinecke-kirjastolle]].<ref name="Britannica"/>
+
+Käsikirjoitus on vielä 2000-luvullakin pysynyt aktiivisen mielenkiinnon kohteena. Aiheesta on julkaistu lukuisia kirjoja ja tieteellisiä tutkimuksia, ja sitä on käsitelty myös kaunokirjallisuudessa.<ref name="Britannica"/> Kirjan vuosisatoja jatkunut mysteeri on luonut sen ympärille tarunhohtoista auraa, mikä on synnyttänyt monenlaisia [[Näennäistiede|näennäistieteellisiä]] selityksiä.<ref name="CM"/> Ensimmäinen [[näköispainos]] julkaistiin 2005.<ref>''Le Code Voynich'', koko käsikirjoitus sekä lisäksi lyhyt ranskankielinen esittely, toimittanut Jean-Claude Gawsewitch, 2005. {{ISBN|2-35013-022-3}}.</ref> Muitakin näköispainoksia on ilmestynyt.<ref>Esimerkiksi {{Kirjaviite | Nimeke=The Voynich Manuscript | Julkaisija=Echo Point Books & Media | Vuosi=2015 | Isbn=978-1-62654-216-7}}</ref>
+
+=== Aikajana ===
+
+Käsikirjoituksen fyysinen tutkiminen antaa viitteitä sen historiasta ennen vuotta 1500. Vuoden 1600 jälkeiset tapahtumat puolestaan tunnetaan aikalaislähteistä melko hyvin. 1500-luvun suhteen kirjasta sen sijaan ei tiedetä juuri mitään. Myöskään Rudolf II:n ja Jacobus de Tepeneczin omistajuudesta ei ole täyttä varmuutta, kuten ei myöskään vuosista, jolloin kirja oli heidän hallussaan.<ref name="CM">Pelling, Nick: [http://ciphermysteries.com/the-voynich-manuscript Voynich Manuscript]. ''Cipher Mysteries''. Viitattu 1.1.2022. {{en}}</ref><ref name=":0">Wilfrid ja Ethel Voynichin kuolinvuosien suhteen ks. [https://web.archive.org/web/20110721002708/http://main2.amu.edu.pl/~rafalp/WWW/HERM/VMS/biografie-old.html Biographical information on E. L. Voynich and W. M. Voynich]. Arkistoitu 21.7.2011. Viitattu 1.1.2022. {{en}}</ref>
+
+<timeline>
+Preset  =TimeHorizontal_AutoPlaceBars_UnitYear
+ImageSize=width:1000 barincrement:20
+
+PlotArea =left:20 right:20 bottom:20
+
+Define $bold=fontsize:M shift:(7,-1)
+
+Colors   =
+ id:canvas  value:rgb(0.97,0.97,0.97)
+ id:grid2   value:gray(0.88)
+ id:creation value:rgb(0.5,1,0.2)
+ id:unknown  value:gray(0.99)
+ id:owners  value:rgb(1,0.8,0.1)
+ id:collegio value:rgb(1,0.95,0.1)
+ id:frascati value:rgb(0.7,1,0.1)
+ id:voynich  value:rgb(1,0.3,0.1)
+ id:modern  value:rgb(0.8,1,1)
+ id:yale   value:rgb(0.4,0.8,1)
+ id:years  value:gray(0.5)
+
+BackgroundColors=canvas:canvas
+
+Period  =from:1400 till:2025
+ScaleMajor=unit:year increment:100 start:1400 
+ScaleMinor=unit:year increment:25 start:1425 gridcolor:grid2
+AlignBars =justify
+
+BarData=
+ barset:owners
+ bar:period
+
+PlotData =
+# set defaults
+ width:15 fontsize:M textcolor:black align:left anchor:from shift:(2,-4) color:owners
+ barset:owners
+ from:1404 till:1438 color:creation text:Kirjoitus
+ from:1438 till:1600 color:unknown text:Tuntematon
+ from:1600 till:1610 text:[[Rudolf II]]
+ from:1610 till:1620 text:[[Jacobus Sinapius|Jacobus de Tepenecz]]
+ from:1620 till:1630 color:unknown text:Tuntematon
+ from:1630 till:1645 text:[[Georg Baresch]]
+ from:1645 till:1665 text:[[Jan Marek Marci]]
+ from:1665 till:1912 text:[[Athanasius Kircher]] ja myöhemmin muut jesuiitat.
+ from:1912 till:1930 color:modern text:[[Wilfrid Voynich]]
+ from:1930 till:1960 color:modern text:Ethel Voynich
+ from:1960 till:1961 color:modern text:Anne Nill
+ from:1961 till:1969 color:modern text:[[H. P. Kraus]]
+ from:1969 till:2022 color:yale text:[[Beinecke Rare Book and Manuscript Library|Yalen yliopisto]]
+</timeline>
+
+== Tutkimus ==
+
+=== Ajoitus ===
+
+Vuonna 2009 tehdyn radiohiiliajoituksen perusteella käsikirjoitus on tehty Keski-Euroopassa 1400-luvun alussa.<ref name="Britannica"/> [[Arizonan yliopisto]]n tutkijat kertoivat ajoittaneensa pergamentin vuosiin 1404–1438. Ajoitus perustui neljään näytteeseen satunnaisesti valituilta sivuilta.<ref name="Day">{{Verkkoviite|Osoite=https://web.archive.org/web/20140308053345/http://www.telegraph.co.uk/science/science-news/8532458/The-Voynich-Manuscript-will-we-ever-be-able-to-read-this-book.html | Tekijä=Day, Michael | Nimeke=The Voynich Manuscript: will we ever be able to read this book? | Julkaisu=The Telegraph|Ajankohta=24.5.2011 | Viitattu=29.5.2011 | Kieli={{en}} }}</ref> Tutkimuksessa ajoitettiin vain pergamentti, joten on periaatteessa mahdollista, että teksti ja kuvat ovat myöhäisemmältä ajalta. Todennäköisesti ne ovat kuitenkin saman ikäiset kuin pergamenttikin.<ref name="CM"/> [[Chicago]]ssa jo ennen radiohiiliajoitusta tehty musteanalyysi viittaa siihen, että kirja kirjoitettiin pergamentin ollessa vielä melko tuoretta.<ref name="Day"/>
+
+Osa kirjan kuvista muistuttaa [[Auringonkukka|auringonkukkia]] ja muita [[Amerikka|uuden maailman]] kasveja. Tämän perusteella jotkut olettivat aiemmin, että kirja oli tehty vuoden 1493 jälkeen. Radiohiilikokeiden perusteella näin myöhäinen ajoitus on kuitenkin epätodennäköinen, ja kaikki kirjan valmistukseen käytettävät materiaalit tunnettiin 1400-luvun Euroopassa.<ref name="Origin"/>
+
+=== Tekijä ===
+
+Pitkään arveltiin, että Voynichin käsikirjoituksen teki 1200-luvulla vaikuttanut [[englanti]]lainen tiedemies [[Roger Bacon]]. Toisten mukaan se oli Wilfrid Voynichin omakätinen väärennös.<ref name="Britannica"/><ref name="Origin"/> Muita ehdokkaita ovat olleet englantilaiset okkultistit John Dee ja [[Edward Kelley]].<ref name="Origin"/> Radiohiiliajoituksen perusteella mikään mainituista vaihtoehdoista ei ole uskottava.<ref name="Britannica"/><ref name="Day"/>
+
+Keskiajan kuvitettujen käsikirjoitusten tekemiseen osallistui yleensä usea henkilö: kirjailija tai [[kirjuri]], kuvittaja, pergamentintekijä ja kirjansitoja. Kaksi jälkimmäisenä mainittua valmistivat sopivat materiaalit mutteivät välttämättä tienneet, mihin niitä käytettiin. Kirjureita ja kuvittajia saattoi olla useampi. Toisaalta sama henkilö saattoi sekä kirjoittaa että piirtää.<ref name="Origin">Zandbergen, René: [http://www.voynich.nu/origin.html The origin of the Voynich MS]. ''The Voynich Manuscript'' 26.7.2017. Viitattu 2.1.2022. {{en}}</ref>
+
+Pergamentti oli kallista, joten Voynichin käsikirjoituksen tekijä lienee ollut melko varakas tai hänellä oli rikas suojelija. Tekijä oli sivistynyt, sillä hän kykeni jäljittelemään myöhäiskeskiajan kasvi- ja tähtitieteellistä kirjallisuutta. Kirja tuskin oli kuitenkaan rikkaan asiakkaan teettämä tilaustyö, sillä teos on keskiaikaisten kirjojen mittapuulla tehty halvalla ja kömpelösti.<ref name="Origin"/>
+
+Kirjoituksen käsiala vaihtelee, minkä eräät ovat tulkinneet merkiksi useista kirjoittajista. Jos teksti on yhden henkilön kirjoittama, hänen käsialansa saattoi työn aikana vähitellen muuttua, jolloin käsialan yllättävä vaihtelu johtuisi sivujärjestyksen muuttumisesta. Koska piirrokset ovat teknisesti kehnoja, on mahdollista, että kirjuri kuvitti teoksensa itse. Väritys on todennäköisesti jonkun muun tekemä. Väritys on lisätty sivujen mentyä jo sekaisin, eikä värittäjä vaikuta ymmärtäneen kirjan sisältöä. Työn laatu on niin huono, että jotkut arvelevat värittäjän olleen lapsen. Toisaalta keskiajalta tunnetaan muita, aivan yhtä huonosti kuvitettuja teoksia.<ref name="Origin"/>
+
+=== Kääntäminen ===
+
+Voynichin käsikirjoitusta on yritetty tuloksetta kääntää jo noin neljänsadan vuoden ajan.<ref name="TNYR">{{Verkkoviite | Osoite=https://www.nybooks.com/articles/2017/04/20/voynich-manuscript-secret-knowledge-or-hoax/ | Tekijä=Duffy, Eamon | Nimeke=Secret Knowledge — or a Hoax? | Julkaisu=The New York Review | Ajankohta=20.4.2017 | Viitattu=1.1.2022 | Kieli={{en}} }}</ref> Kirjaa ovat tutkineet niin [[Kielitiede|kielitieteiljät]], [[Kryptologia|kryptografit]], [[Matematiikka|matemaatikot]], [[Kirjallisuustiede|kirjallisuudentutkijat]] kuin keskiaikaan erikoistuneet [[Historiantutkimus|historioitsijatkin]].<ref name="Agnese">D’Agnese, Joseph: [https://www.wired.com/2004/09/rugg/ Scientific Method Man Gordon Rugg cracked the 400-year-old mystery of the Voynich manuscript. Next up: everything from Alzheimer’s to the origins of the universe]. ''Wired'' 9.1.2004. Viitattu 2.1.2022. {{en}}</ref> [[Kielitiede|Kielitieteilijä]] [[Jacques Guy|Jacques Guyn]] mukaan teoksen kiinnostavuus ei perustu sen asiasisältöön vaan [[Salakirjoitus|salakirjoitukseen]]. Jos kirja joskus onnistutaan kääntämään, sen sisältö osoittautunee sangen latteaksi.<ref name="Guy"/> Luultavasti teksti on luonteeltaan lääkinnällinen tai [[Alkemia|alkemistinen]].<ref name="Verge"/>
+
+Tekstistä tehty [[Tilastotiede|tilastoanalyysi]] osoittaa sen sisältävän [[Luonnollinen kieli|luonnollisille kielille]] ominaisia rakenteita. Esimerkiksi sanojen esiintymistiheys noudattaa [[Zipfin laki]]a, mikä viittaa siihen, ettei kirjoitus koostu satunnaisista merkeistä.<ref name=":1"/> Keskimittaiset sanat ovat yleisempiä kuin hyvin lyhyet tai hyvin pitkät. Erilaiset sanat ja tavut jakautuvat kirjan osien välillä epätasaisesti.<ref name="Landini">{{Lehtiviite | Tekijä=Landini, Gabriel | Otsikko=Evidence of linguistic structure in the Voynich manuscript using spectral analysis | Julkaisu=Cryptologia | Ajankohta=lokakuu 2001 | Vuosikerta=25 | Numero=4 | Sivut=275–295 | www=https://www.tandfonline.com/doi/abs/10.1080/0161-110191889932 | Viitattu=30.7.2009 | Kieli={{en}} }}</ref> Tekstissä on tosin myös luonnollisille kielille vieraita piirteitä, kuten tiettyjen tavujen ja sanojen jatkuvaa toistoa.<ref name="Agnese"/><ref name="ororor"/>
+
+Erään hypoteesin mukaan Voynichin käsikirjoitus saattaisi olla varhainen harjoitelma [[Keinotekoinen kieli|keinotekoisten kielten]] saralla. Mahdollisuutta ei voi sulkea pois, mutta käsikirjoituksen iän huomioiden se on epätodennäköinen.<ref name="Origin"/>
+
+=== Salakirjoitus ===
+
+Useimmat tutkijat uskovat, että kirja on kirjoitettu yksinkertaisella salakirjoituksella, jossa olemassaolevan [[Aakkoset|aakkoston]] jokainen kirjain korvataan keksityllä symbolilla. Kirjoituksen kieleksi on ehdotettu esimerkiksi [[Arabian kieli|arabiaa]], [[heprea]]a, [[italia]]a, latinaa, [[nahuatl]]ia ja [[Romanikieli|romanikieltä]]. Yksittäiset ihmiset ja tutkimusryhmät ovat väittäneet kääntäneensä kirjan, mutta eivät ole saaneet muita vakuutetuksi siitä, että juuri heidän käännöksensä on oikea. Ei ole löytynyt sellaista kieltä, jolle Voynichin käsikirjoituksen teksti luontevasti kääntyisi. Siksi osa tutkijoista olettaa, että kirjainten järjestys on jollain tapaa sekoitettu. Tällöin ongelmaksi muodostuu se, että mitä enemmän käännösmenetelmä antaa kääntäjälle tulkinnanvaraa, sitä suurempi on virheellisen käännöksen riski.<ref name="Verge"/>
+
+Nick Pellingin mukaan osa käsikirjoituksen merkeistä muistuttaa [[pikakirjoitus]]ta. Tiettyjen merkkien erikoistunut käyttö (esimerkiksi vain sivun alussa) puolestaan muistuttaa renessanssiajan salakirjoituksista. Tekstin ”sisäinen rakenne” on Pellingin mielestä jopa vahvempi kuin tavallisten kielten kohdalla. Siksi hän arvelee tekstin sisältävän useita erilaisia salausmenetelmiä.<ref name="CM"/> Tekstissä on pitkiä toisteisia merkkijonoja, kuten ”oror or” ja ”or or oro r”, jotka Pellingin mukaan muistuttavat [[Roomalaiset numerot|roomalaisia numeroita]] (vrt. III eli 3, XXX eli 30 jne.). Kääntäjien hämäämiseksi tekstissä käytetään lyhenteitä, yleisimpiä merkkejä muunnellaan kosmeettisin muutoksin, ja yksittäisen äänteen tai numeron merkitsemiseen voidaan käyttää useita näennäisesti erillisiä symboleja. Osaa symboleista toistetaan useita kertoja lukijan hämäämiseksi, kun taas osa symboleista on merkityksellisiä vain muiden symbolien yhteen liitettyinä. Lopuksi tekstiin lisätään ylimääräisiä [[Välilyönti|sanavälejä]], joilla peitetään koodin toisteisuus.<ref name="ororor">Pelling, Nick: [http://ciphermysteries.com/2009/08/27/voynich-cipher-structure Voynich cipher structure…] ''Cipher Mysteries'' 27.8.2009. Viitattu 2.1.2022. {{en}}</ref> ”Onko ’voynich’ kieli, pikakirjoitusjärjestelmä, salakirjoitus vaiko kaikkien kolmen huolellisesti sommiteltu sekamelska? Sitä ei tällä hetkellä osaa kukaan sanoa.”<ref name="CM"/>
+
+=== Huijaus ===
+
+Joidenkin tutkijoiden mukaan Voynichin käsikirjoitus on [[huijaus]], eikä tekstillä ole mielekästä merkitystä. Salaperäinen kirja saattoi olla statussymboli, jonka kirjoittaja laati tehdäkseen muihin vaikutuksen.<ref name="Origin"/> Benedek Lángin mukaan ”jotkut Voynich-tutkijat” uskovat, että tuntematon huijari teki ”kauniin koodeksin” täynnä kummallisia piirroksia myydäkseen sen ”salaperäisenä ja arvokkaana kirjana”. Láng ei kuitenkaan itse ota kantaa käsikirjoituksen tarkoitukseen ja sisältöön.<ref name="Lang">Láng, Benedek: [https://www.tandfonline.com/doi/abs/10.1080/01611191003605587 Why Don’t We Decipher an Outdated Cipher System? The Codex of Rohonc]. ''Cryptologia'', vsk 34, nro 2, 2010 (s. 119). Viitattu 2.1.2022. {{en}}</ref>
+
+[[Tietojenkäsittelytiede|Tietojenkäsittelytieteilijä]] [[Gordon Rugg]] on osoittanut, että verrattain yksinkertaiset [[Taulukko (esitysmuoto)|kirjain ja -sanataulukot]] ja [[algoritmi]]t kykenevät tuottamaan sisällötöntä tekstiä, jonka tilastolliset ominaisuudet muistuttavat luonnollisia kieliä. Ruggin mukaan menetelmät olivat riittävän helppoja ja nopeita, jotta keskiaikainen huijari olisi kyennyt tuottamaan niiden avulla Voynichin käsikirjoituksen laajuisen tekstin.<ref name=":1">Rugg, Gordon & Taylor, Gavin: [https://www.tandfonline.com/doi/abs/10.1080/01611194.2016.1206753?journalCode=ucry20 Hoaxing statistical features of the Voynich Manuscript]. ''Cryptologia'', 41. vsk, nro 3, 2017. Viitattu 2.1.2022. {{en}}</ref> Ruggin mallissa keksitään joukko [[Prefiksi|etuliitteitä]], [[Sanavartalo|sanavartaloita]] ja [[Suffiksi|jälkiliitteitä]], jotka asetellaan taulukkoon. Sen jälkeen kartonkiin tai pahviin leikataan kolme reikää ja reikäinen paperi asetetaan taulukon päälle siten, että kerrallaan on aina näkyvissä yksi etuliite, yksi sanavartalo ja yksi jälkiliite. Syntyneet sanat kirjoitetaan muistiin, ja aina välillä kartonki vaihdetaan uuteen, jottei teksti ala liiaksi toistaa itseään.<ref name="Agnese"/> Jacques Guy on toisaalta huomauttanut, että miltei kuka tahansa kykenee keksimään joltain todelliselta kieleltä kuulostavaa siansaksaa. Tämä ei kuitenkaan tarkoita, että kyseisellä kielellä laadittu kirjallisuus olisi itsessään siansaksaa.<ref name="Guy"/>
+
+Italialainen taiteilija [[Luigi Serafini (taiteilija)|Luigi Serafini]] julkaisi vuonna 1981 kirjan ''[[Codex Seraphinianus]]'', joka Voynichin käsikirjoituksen tavoin sisälsi outoja piirroksia ja käsittämätöntä kirjoitusta. Ihailijat epäonnistuivat salakirjoituksen kääntämisessä ja vuonna 2009 Serafini paljasti laatineensa tekstin niin, että se muistutti pintapuolisesti oikeaa kirjoitusta muttei tarkoittanut mitään.<ref>Simmons, Ian: [https://www.newscientist.com/letter/mg23230961-400-1-editors-pick-compare-mystery-and-a-known-fake/ Editor’s pick: Compare mystery and a known fake]. ''New Scientist'' 19.10.2016. Viitattu 2.1.2022. {{en}}</ref>
+
+=== Sairaus tai kielilläpuhe ===
+
+Erään hypoteesin mukaan Voynichin käsikirjoitus on kirjoitettu [[Mielisairaus|mielisairauden]] vallassa. Oletus on tuoreehko, mutta sen suosio on viime vuosikymmeninä kasvanut.<ref name="Origin"/>
+
+== Katso myös ==
+
+* [[Copialen käsikirjoitus]]
+* [[Eenokin kieli]]
+* [[Kuvitteellinen kieli]]
+* ''[[Lingua ignota]]''
+* [[Rohoncin koodeksi]]
+
+== Lähteet ==
+{{Viitteet|Sarakkeet}}
+
+== Aiheesta muualla ==
+{{Commonscat-rivi|Voynich manuscript}}
+* [http://www.voynich.net/ Voynich.net: Laaja sivusto käsikirjoituksesta]. {{en}}
+* [https://archive.org/details/TheVoynichManuscript/ Voynichin käsikirjoitus] Archive.org -verkkosivustolla.
+
+[[Luokka:02 Kirjastotoimi, kirjastotiede, informatiikka]]
+[[Luokka:Kirjat]]
+[[Luokka:Käsikirjoitukset]]
+[[Luokka:Salakirjoitustekniikka]]
+[[Luokka:Selvittämättömät tekstit ja symbolit]]
+[[Luokka:Seulonnan keskeiset artikkelit]]
